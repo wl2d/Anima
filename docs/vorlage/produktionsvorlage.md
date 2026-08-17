@@ -11,8 +11,8 @@ Thema produziert, füllt diese Vorlage aus und ändert nichts an ihrer Struktur.
 |---|---|---|
 | Erklärfigur | Klaro, mit Model Sheet | **Übernommen.** Ersetzt die Arbeitsfigur „Doc Klar" vollständig. |
 | Szenenstruktur Kurzvideo, Kapitelstruktur Premium | Konzeptstand ChatGPT | **Übernommen**, Timings neu gerechnet. |
-| Erzählwelt „Der Apparat" | Konzeptstand Claude | **Übernommen als Set-Sprache**, nicht als Figurenensemble. |
-| Nebenfiguren (Frau Paragraf, Bote 7, Die Frist) | Konzeptstand Claude | **Reduziert.** Werden zu Requisiten und Kamerahandlungen: eine Hand am Schalter, die Rohrpostkapsel, ein aufziehender Kalender. Grund unten. |
+| Erzählwelt „Der Apparat" | Konzeptstand Claude | **Verworfen.** Zu düster und zu nah an der alten Serie. Ersetzt durch die helle, kulissenfreie Bildwelt aus Klaros Model Sheet. |
+| Nebenfiguren (Frau Paragraf, Bote 7, Die Frist) | Konzeptstand Claude | **Gestrichen.** Ihre Funktionen übernehmen einfache Objekte: der orangefarbene Rahmen, der Umschlag mit Vervielfältigung, der Zeitstrahl. Grund unten. |
 | Unseriöse Rechnungen nach der Anmeldung | Konzeptstand Claude | **Ergänzt** als eigener Beat in Kapitel 6 und als Testfrage 5. |
 | „Die teuerste Zahl im Formular" | Konzeptstand Claude | **Ergänzt** als Abbinder-Hook auf die Folgeepisode. |
 | Stand-Datum, Fachprüfung, Änderungslog | Konzeptstand Claude | **Übernommen** als Pflichtfelder im JSON. |
@@ -23,11 +23,12 @@ Thema produziert, füllt diese Vorlage aus und ändert nichts an ihrer Struktur.
 Jede zusätzliche Figur muss über hunderte Shots hinweg identisch aussehen. Bei Klaro rechtfertigt
 das Model Sheet diesen Aufwand, weil er die Marke trägt. Bei einer Sachbearbeiterin, die in einer
 Szene vorkommt, rechtfertigt er ihn nicht — dort kostet Inkonsistenz mehr, als die Figur einbringt.
-Deshalb: **eine Hand am Schalter statt einer zweiten Figur.** Dieselbe Regel gilt für Beispielpersonen
-wie Tom und Anna — sie werden gesprochen und als Objektgruppen gezeigt, nie als Figuren gerendert.
+Deshalb: **ein orangefarbener Rahmen um die kritische Zeile statt einer zweiten Figur.** Dieselbe
+Regel gilt für Beispielpersonen wie Tom und Anna — sie werden gesprochen und als Objektgruppen
+gezeigt, nie als Figuren gerendert.
 
 Das ist eine Regel, keine Ausnahme für den Piloten: **Nur Klaro ist eine Figur. Alles andere ist
-Requisite, Raum oder Licht.**
+Objekt oder Licht.**
 
 ---
 
@@ -53,36 +54,48 @@ belehrend, nie zynisch.
 
 ---
 
-## 3. Weltbibel „Der Apparat"
+## 3. Bildwelt: hell und aufgeräumt
 
-Die Verwaltung als bewohnte Maschinenstadt: warm, altmodisch, nie stillstehend. Anträge reisen als
-Kapseln durch Messing-Rohrpost. Ämter sind Werkstätten mit Schaltern und Emailleschildern. Nichts
-darin ist böse, alles ist stur — genau das macht es erklärbar.
+**Kein Ort, keine Architektur, keine Kulisse.** Klaro steht frei auf warmem Off-White — genau wie auf
+seinem Model Sheet. Objekte fliegen ein, erklären ihre Sache und verschwinden wieder. Freundlich,
+modern, ruhig. Höchstens drei Dinge gleichzeitig im Bild.
 
-### Set-Bibliothek
+Das spart Geld und Nerven: Wer keine Räume baut, muss sie auch nicht über hundert Folgen konsistent
+halten. Und es hält die Haltung sauber — wir erklären eine Sache, statt eine Behördenwelt zu
+inszenieren, über die man sich aufregen soll.
 
-Diese sechs Räume decken praktisch jedes Thema ab. Sie werden einmal gebaut und immer wieder benutzt.
-Ab Thema 2 sinken die Bildkosten deutlich, weil nichts Neues erfunden werden muss.
+### Objekt-Bibliothek
 
-| Set | Dramaturgische Funktion |
+Diese sechs Bausteine decken praktisch jedes Thema ab. Sie werden einmal definiert und immer wieder
+benutzt.
+
+| Baustein | Dramaturgische Funktion |
 |---|---|
-| **Amtsfassade** mit Rohrpostleitungen | Einstieg, Ortsbestimmung, Abbinder |
-| **Schalterhalle** mit Holztresen | Antrag stellen, Ablehnung, Rückfrage |
-| **Türenreihe** | Weichen, Entscheidungen, Kapitelübersicht |
-| **Rohrpostkapsel und Verteiler** | Ein Vorgang, mehrere Empfänger |
-| **Schubladenwand** | Listen, Aufzählungen, Nachweise |
-| **Ortsschilderwand** | Regionale Unterschiede, Zuständigkeit |
+| **Der freie Raum** | Direkte Ansprache, Einstieg, Abbinder |
+| **Schwebende Objekte** | Unterlagen, Aufzählungen, Beispiele |
+| **Die Weiche** — zwei helle Pfeile am Boden | Entscheidungen, Abgrenzungen |
+| **Das Tablet als Fenster** | Suchwege, Formulare, „so machst du das" |
+| **Der Zeitstrahl** | Abläufe, Fristen, was wann kommt |
+| **Die Verteilung** — ein Blatt wird zu vieren | Ein Vorgang, mehrere Empfänger |
 
 ### Farben
 
 | Rolle | Wert |
 |---|---|
-| Petrol (Klaros Overshirt, Wände) | `#2E5A54` |
-| Signal-Orange (Klaros Brille, Fristen, Hervorhebung) | `#C25508` |
-| Papier | `#E7EAE7` |
+| Grund (warmes Off-White) | `#F5F2EC` |
+| Petrol (Klaros Overshirt) | `#2E5A54` |
+| Signal-Orange (Klaros Brille, Hervorhebung) | `#C25508` |
+| Neutralgrau (alle Objekte) | `#D8DAD6` |
 | Tinte | `#191D1B` |
 
-Orange ist reserviert. Es markiert das, worauf es in der Szene ankommt — sonst nichts.
+**Nur Klaros Petrol und Orange sind Farbe. Alles andere ist helles Neutralgrau.** Orange markiert das,
+worauf es in der Szene ankommt — sonst nichts.
+
+### Ausdrücklich nicht
+
+Keine Amtsflure, keine Aktenschränke, keine Stempel, keine Maschinen oder Rohre, keine gedeckte
+Bürokratie-Ästhetik, keine düstere Stimmung, keine überfüllten Bilder. Diese Verbote stehen als
+Negativ-Prompt in jedem Szenenauftrag.
 
 ### Die wichtigste Bildregel
 
@@ -94,8 +107,8 @@ Formular kein Schönheitsfehler, sondern ein Glaubwürdigkeitsschaden.
 
 ### Sounddesign
 
-Rohrpost-Zischen, Stempel-Klack, Schubladen-Klacken. Diese drei Geräusche sind das akustische
-Erkennungszeichen der Reihe und kommen in jeder Folge vor.
+Weiche Pops, wenn ein Objekt einfliegt. Ein leises Whoosh bei Übergängen. Ein heller, freundlicher Ton
+bei jeder Bestätigung. Sparsam eingesetzt — das Sounddesign begleitet, es spielt sich nicht vor.
 
 ---
 
@@ -154,14 +167,14 @@ Empfänger.
 ## 6. Prompt-Baukasten für Higgsfield
 
 Jeder Szenen-Prompt wird aus vier Bausteinen zusammengesetzt. Die Platzhalter `[KLARO_BASE]` und
-`[APPARAT_BASE]` werden in n8n vor dem Absenden ersetzt — im JSON stehen sie als Platzhalter, damit
+`[STAGE_BASE]` werden in n8n vor dem Absenden ersetzt — im JSON stehen sie als Platzhalter, damit
 eine Änderung an der Figur nicht in 27 Szenen einzeln nachgezogen werden muss.
 
 ```
-[KLARO_BASE]            → figur.charakter_prompt_en
---- SHOT: …             → Kameraeinstellung, Handlung, Emotion, Bewegung
---- SET: [APPARAT_BASE] → welt.beschreibung + Bildregel „alle Schilder leer"
---- Format              → Vertical 9:16 (Kurzvideo) | Widescreen 16:9 (Premium)
+[KLARO_BASE]          → figur.charakter_prompt_en
+--- SHOT: …           → Kameraeinstellung, Handlung, Emotion, Bewegung
+--- SET: [STAGE_BASE] → helle Bühne + Bildregel „alle Schilder leer"
+--- Format            → Vertical 9:16 (Kurzvideo) | Widescreen 16:9 (Premium)
 ```
 
 Dazu immer der Negativ-Prompt aus `figur.negativ_prompt`:
@@ -169,7 +182,9 @@ Dazu immer der Negativ-Prompt aus `figur.negativ_prompt`:
 ```
 no text, no letters, no numbers, no signage lettering, no logos, no watermark,
 no long white beard, no lab coat, no childish or classroom environment,
-no clutter, no extra people unless specified, no distorted hands
+no office interior, no corridors, no machinery, no pipes, no rubber stamps,
+no filing cabinets, no dark or gloomy mood, no clutter,
+no extra people unless specified, no distorted hands
 ```
 
 **Kompositionsregel:** Unteres Drittel freihalten. Bei 9:16 zusätzlich das obere Sechstel, weil
@@ -255,7 +270,7 @@ Higgsfield-Aufträge — wird daraus erzeugt.
 meta              pilot_id, thema, titel, reihe, staffel, episode, stand, status
 lernziel          hauptziel, teilziele[], eine_naechste_handlung
 figur             charakter_prompt_de/en, referenzbild, negativ_prompt, verbote[], spielweise[]
-welt              beschreibung, set_bibliothek[], farben, regel_schilder
+bildwelt          beschreibung, objekt_bibliothek[], farben, farbregel, verbote[]
 kurzvideo         format, laenge_sek, szenen[], untertitel[]
 premiumvideo      format, laenge_sek, kapitel[] → szenen[], untertitel_regel
 checkliste        titel, hinweis, abschnitte[] → punkte[]
@@ -316,6 +331,6 @@ dauerhaft von kostenlosen Videos unterscheidet.
 3. Vorlage ausfüllen: 7 Kurzvideo-Szenen, 7 Premium-Kapitel.
 4. Für Szene 6 des Kurzvideos den einen überraschenden Punkt bestimmen. Wenn es keinen gibt, ist das
    Thema noch nicht verstanden.
-5. Sets aus der Bibliothek wählen. Kein neues Set ohne guten Grund.
+5. Bausteine aus der Objekt-Bibliothek wählen. Kein neuer Baustein ohne guten Grund.
 6. Timeline rechnen, nicht schätzen.
 7. Fachprüfung, dann Produktion.

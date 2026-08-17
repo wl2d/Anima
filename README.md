@@ -2,7 +2,7 @@
 
 Medien-Familie rund um ein Versprechen: **Lernen und Alltag verständlich machen.** Vier Bausteine,
 Printables als Umsatzbasis, Videos als Reichweiten- und Vertrauensmotor. Erklärfigur ist **Klaro**,
-die Erzählwelt der Erwachsenen-Reihe heißt **Der Apparat**.
+die Bildwelt ist hell und kulissenfrei.
 
 Kurzformate auf TikTok, Instagram und YouTube Shorts sind frei zugänglich. Verkauft werden
 Download-Materialien ab 4,90 €; das Abo für 4,99 € im Monat ist das Angebot für Mehrfachbedarf,

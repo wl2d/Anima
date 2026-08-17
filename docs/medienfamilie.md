@@ -4,7 +4,7 @@ Zusammenführung von zwei Papieren:
 
 - **Ideenblatt „Lernen & Alltag verständlich machen"** — MA Lionsgroup Service GmbH, Stand 18.06.2026.
   Vier Bausteine, Printables als Umsatzbasis, YouTube als Reichweitenmotor.
-- **Konzept Erwachsenen-Format „Der Apparat"** — Klaro, Portal, Abo, Pilot 01 „Gewerbe anmelden".
+- **Konzept Erwachsenen-Format** — Klaro, Portal, Abo, Pilot 01 „Gewerbe anmelden".
 
 Stand: 08/2026 · Fassung 0.1
 
@@ -57,7 +57,7 @@ Ergänzt um das, was das Anima-Konzept dazugibt:
 | 1 | **Lern- & Alltags-Printables** | Eltern, Schüler, junge Erwachsene | auf Linie B | **Die Umsatzbasis.** Animas Checklisten und Werkzeuge *sind* Linie B. |
 | 2 | **Life-Skills: Alltag erklärt** | 16–25 | **ja** | Animas kostenlose Ebene für die jüngere Hälfte. Gleiche Figur, gleicher Ton, breitere Themen. |
 | 3 | **Schulthemen einfach erklärt** | Klassen 5–10 | **nein** | Eigenständig. Berührt Anima nicht. |
-| 4 | **Wissensserie mit Herz** | Erwachsene | **ja** | **Das ist „Der Apparat".** Pilot 01 gehört hierher. |
+| 4 | **Wissensserie mit Herz** | Erwachsene | **ja** | **Das ist die Klaro-Reihe.** Pilot 01 gehört hierher. |
 
 ### Warum Baustein 3 ohne Klaro läuft
 
@@ -69,7 +69,7 @@ Regel, die Animas Bildproduktion trägt: **nur eine Figur, über alle Folgen kon
 ### Warum Baustein 2 und 4 dieselbe Figur teilen
 
 Beide sprechen Erwachsene an, beide erklären, wie ein System funktioniert. Ein Kanal „Life-Skills"
-mit Klaro und eine Serie „Der Apparat" mit Klaro sind kein Widerspruch, sondern zwei Formatlängen
+mit Klaro und die langen Erklärstrecken mit Klaro sind kein Widerspruch, sondern zwei Formatlängen
 derselben Marke: kurz und breit gegenüber lang und tief.
 
 ---
@@ -152,11 +152,11 @@ Zusammenführung ist die naheliegende Marke nicht die Serie, sondern die Figur.
 | Ebene | Name | Gilt für |
 |---|---|---|
 | Figur und Dachmarke | **Klaro** | Baustein 2 und 4, Linie B der Printables |
-| Serie unter dem Dach | **Der Apparat** | Baustein 4, Behörden- und Verwaltungsthemen |
+| Reihen unter dem Dach | **Gründen und Selbstständigkeit**, **Geld und Steuern**, **Wohnen und Verträge** … | Baustein 4. Schlichte, suchbare Namen statt poetischer Reihentitel |
 | Eigenständig | Schulthemen | Baustein 3, Linie A der Printables |
 
-Praktisch heißt das: „Klaro erklärt" als Kanalname, „Der Apparat" als Reihe darin, „Klaro Checkliste"
-als Produktname im Shop. Eine Figur, die auf einem PDF-Deckblatt genauso funktioniert wie im Video,
+Praktisch heißt das: „Klaro erklärt" als Kanalname, die Themenreihen schlicht darunter, „Klaro
+Checkliste" als Produktname im Shop. Eine Figur, die auf einem PDF-Deckblatt genauso funktioniert wie im Video,
 ist mehr wert als drei getrennte Marken — und sie ist bereits bezahlt.
 
 Baustein 3 bleibt bewusst außen vor. Schüler und ihre Eltern suchen nach dem Fach, nicht nach einer
@@ -252,7 +252,7 @@ Eigener Shop mit höchster Marge. Abo als Angebot für Mehrfachbedarf, inklusive
 Fristenassistent. Affiliate-Partner auswählen und offenlegen.
 
 **Phase 4 — Ausbau (ab Monat 9)**
-Weitere Reihen unter dem Apparat-Dach. YouTube-Werbeerlöse, sobald die Schwellen erreicht sind.
+Weitere Reihen unter dem Klaro-Dach. YouTube-Werbeerlöse, sobald die Schwellen erreicht sind.
 Mehrsprachige Fassungen. B2B-Lizenzen an Gründungszentren und Träger.
 
 ---
