@@ -1,4 +1,4 @@
-# Anima — Konzept Erwachsenen-Format
+# Kuno — Konzept Erwachsenen-Format
 
 **„Es war einmal … das Leben" für Erwachsene, die durch den deutschen Behördendschungel müssen.**
 
@@ -27,7 +27,7 @@ nicht (RDG § 2, StBerG § 4). Das prägt Redaktion, Produktdesign und Community
 
 ## 1. Die Produktidee in drei Sätzen
 
-Anima erklärt Erwachsenen die Systeme, in denen sie leben — Behörden, Steuern, Verträge, Gesundheit,
+Kuno erklärt Erwachsenen die Systeme, in denen sie leben — Behörden, Steuern, Verträge, Gesundheit,
 Vorsorge — in animierten Reihen mit einer wiederkehrenden Figur und einer durchgehenden Bildwelt.
 
 Kurzformate auf TikTok, Instagram und YouTube Shorts liefern das **Was** und das **Warum** kostenlos.
@@ -45,7 +45,7 @@ Ausführungshilfe**: ein Pfad statt einer Playlist, mit Stand-Datum und Werkzeug
 Die Serie war für Kinder gemacht und sieht heute entsprechend alt aus. Wir bauen keine Welt, in der
 man sich zurechtfinden muss.
 
-> **Kein Ort, keine Architektur, keine Kulisse.** Klaro steht frei auf warmem Off-White — genau wie
+> **Kein Ort, keine Architektur, keine Kulisse.** Kuno steht frei auf warmem Off-White — genau wie
 > auf seinem Model Sheet. Objekte fliegen ein, erklären ihre Sache und verschwinden wieder.
 > Freundlich, modern, ruhig. Höchstens drei Dinge gleichzeitig im Bild.
 
@@ -59,20 +59,20 @@ Sechs Bausteine decken praktisch jedes Thema ab:
 
 | Baustein | Funktion |
 |---|---|
-| **Der freie Raum** | Klaro allein auf hellem Grund. Standard für die direkte Ansprache. |
+| **Der freie Raum** | Kuno allein auf hellem Grund. Standard für die direkte Ansprache. |
 | **Schwebende Objekte** | Karten, Blätter, Symbole fliegen ein und wieder aus. Für Unterlagen und Aufzählungen. |
 | **Die Weiche** | Zwei helle Pfeile am Boden, links und rechts. Für Entscheidungen. |
-| **Das Tablet als Fenster** | Klaro zeigt etwas auf dem Tablet, die Kamera geht nah heran. Für Suchwege und Formulare. |
+| **Das Tablet als Fenster** | Kuno zeigt etwas auf dem Tablet, die Kamera geht nah heran. Für Suchwege und Formulare. |
 | **Der Zeitstrahl** | Eine leichte horizontale Linie mit Markierungen. Für Abläufe und Fristen. |
 | **Die Verteilung** | Ein Blatt vervielfältigt sich und fliegt zu mehreren Symbolkacheln. Für: ein Vorgang, mehrere Empfänger. |
 
-### Die Figur: Klaro
+### Die Figur: Kuno
 
-**Es gibt genau eine Figur.** Klaro, etwa 45, dunkles zurückgekämmtes Haar mit silberner Strähne,
+**Es gibt genau eine Figur.** Kuno, etwa 45, dunkles zurückgekämmtes Haar mit silberner Strähne,
 kurzer Bart, runde orangefarbene Brille, petrolfarbenes Overshirt, orangefarbene Sneaker. Freundlich,
 kompetent, trocken-humorvoll. Er erklärt das Prinzip hinter der Regel — warum es sie gibt, nicht nur
 dass es sie gibt. Die verbindliche Fassung steht in der
-[Produktionsvorlage](vorlage/produktionsvorlage.md#2-figurenbibel-klaro).
+[Produktionsvorlage](vorlage/produktionsvorlage.md#2-figurenbibel-kuno).
 
 Alles andere ist **Objekt oder Licht**, keine zweite Figur:
 
@@ -87,13 +87,13 @@ Alles andere ist **Objekt oder Licht**, keine zweite Figur:
 Marke zu bauen. Ein Format mit Gesicht wird abonniert; ein Format ohne Gesicht wird gescrollt.
 
 **Warum nur eine?** Weil jede weitere Figur über hunderte Shots hinweg identisch aussehen muss. Bei
-Klaro rechtfertigt das Model Sheet diesen Aufwand, weil er die Marke trägt. Bei einer Nebenfigur, die
+Kuno rechtfertigt das Model Sheet diesen Aufwand, weil er die Marke trägt. Bei einer Nebenfigur, die
 in einer Szene vorkommt, kostet Inkonsistenz mehr, als die Figur einbringt.
 
 ### Look & Ton
 
 - Warmes Off-White als Grund. Weiche Schatten, viel Luft, nichts Gebautes.
-- **Nur Klaros Petrol und Orange sind Farbe**, alles andere helles Neutralgrau. Orange markiert das,
+- **Nur Kunos Petrol und Orange sind Farbe**, alles andere helles Neutralgrau. Orange markiert das,
   worauf es in der Szene ankommt — sonst nichts.
 - Erwachsen heißt: reduziert, nicht kindlich. Und freundlich, nicht düster.
 - Ton: freundlich, leicht trocken, nie zynisch. Die Zuschauerin hat gerade ein echtes Problem.
@@ -123,7 +123,7 @@ Zahlungsanlass, kürzeste Zeit von „Problem" zu „gelöst" — und damit die 
 
 ## 4. Pilotstaffel: „Gründen und Selbstständigkeit — Der erste eigene Laden"
 
-10 Episoden à 6–9 Minuten. Klaro führt durch den kompletten Weg von der ersten Prüffrage bis ins
+10 Episoden à 6–9 Minuten. Kuno führt durch den kompletten Weg von der ersten Prüffrage bis ins
 zweite Geschäftsjahr. Jede Episode ist einzeln verständlich, aber die Reihenfolge ist die reale
 Prozessreihenfolge — das ist der Produktwert.
 
@@ -310,7 +310,7 @@ Pro Episode, mit KI-gestützter Pipeline und kleinem Kernteam:
 2. **Skript** — Struktur: Problem → warum es die Regel gibt → Schritte → der eine typische Fehler → nächste Handlung
 3. **Storyboard** in der etablierten Bildwelt (Figurenbibel, Objekt-Bibliothek)
 4. **Animation** — ab Staffel 2 sinken die Kosten deutlich, weil Locations und Figurenposen stehen
-5. **Vertonung** — eine feste Stimme für Klaro. Stimmkonstanz ist Markenkapital; wenn synthetisch,
+5. **Vertonung** — eine feste Stimme für Kuno. Stimmkonstanz ist Markenkapital; wenn synthetisch,
    dann mit lizenzierter, dauerhaft verfügbarer Stimme und Kennzeichnung
 6. **Free-Cutdown** — aus jeder Episode entstehen 4–6 vertikale Clips. Die Long-Form-Produktion
    finanziert das Short-Form-Marketing mit
@@ -379,13 +379,13 @@ Mehrsprachigkeit (§12). B2B-Lizenzprodukt. Native Apps, sofern die Marge sie tr
 
 ## 14. Nächste Entscheidungen
 
-Klaro und der Pilotumfang stehen. Offen ist:
+Kuno und der Pilotumfang stehen. Offen ist:
 
 1. **Fachprüfung** — welcher Berufsträger, welches Modell (pauschal pro Episode oder Retainer).
    Blockiert die Produktion: Ohne Belege darf das Skript nicht in die Bildproduktion.
 2. **Stimme** — echte Sprecherin oder lizenzierte synthetische Stimme. Beeinflusst Kosten und Kadenz
    erheblich und muss über alle Folgen identisch bleiben.
-3. **Portalname, Logo, Schrift** — die Farbwelt steht bereits über Klaro fest (Petrol und Signal-Orange).
+3. **Portalname, Logo, Schrift** — die Farbwelt steht bereits über Kuno fest (Petrol und Signal-Orange).
 4. **Objekt-Bibliothek** — die sechs Bausteine einmal festlegen, bevor Episode 1 gerendert wird.
    Nicht danach.
 

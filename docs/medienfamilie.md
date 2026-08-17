@@ -1,10 +1,10 @@
-# Medien-Familie: Anima und die vier Bausteine
+# Medien-Familie: die vier Bausteine
 
 Zusammenführung von zwei Papieren:
 
 - **Ideenblatt „Lernen & Alltag verständlich machen"** — MA Lionsgroup Service GmbH, Stand 18.06.2026.
   Vier Bausteine, Printables als Umsatzbasis, YouTube als Reichweitenmotor.
-- **Konzept Erwachsenen-Format** — Klaro, Portal, Abo, Pilot 01 „Gewerbe anmelden".
+- **Konzept Erwachsenen-Format** — Kuno, Portal, Abo, Pilot 01 „Gewerbe anmelden".
 
 Stand: 08/2026 · Fassung 0.1
 
@@ -13,7 +13,7 @@ Stand: 08/2026 · Fassung 0.1
 ## 1. Die beiden Papiere widersprechen sich an einer Stelle
 
 Das Ideenblatt sagt: *„ohne teure Abos"* und *„teure Lernhilfe-Abos frustrieren und bringen oft
-wenig"*. Das Anima-Konzept baut ein Abo für 4,99 € im Monat.
+wenig"*. Das Erwachsenen-Konzept baut ein Abo für 4,99 € im Monat.
 
 Das ist kein Formulierungsproblem, das ist ein echter Zielkonflikt — und er löst sich auf, sobald man
 trennt, **wofür** jemand zahlt:
@@ -25,7 +25,7 @@ trennt, **wofür** jemand zahlt:
 | Preis | 3–6 € | 4,99 € / Monat |
 | Risiko | keins — kein Churn, keine Erwartung an Nachschub | Kündigung, sobald das Problem gelöst ist |
 
-Der Punkt, den beide Papiere unabhängig voneinander gefunden haben: Das Anima-Konzept nennt in
+Der Punkt, den beide Papiere unabhängig voneinander gefunden haben: Das Erwachsenen-Konzept nennt in
 § 11 den Einmalkauf als Ventil gegen das Retention-Problem („Staffelpass"). Das Ideenblatt macht
 genau diesen Einmalkauf zum **Hauptgeschäft**. Das Ideenblatt hat hier recht.
 
@@ -44,32 +44,32 @@ Das Ideenblatt formuliert es bereits richtig:
 
 > Aufmerksamkeit (Video) → Vertrauen (echte Hilfe) → Kauf (passendes Material)
 
-Ergänzt um das, was das Anima-Konzept dazugibt:
+Ergänzt um das, was das Erwachsenen-Konzept dazugibt:
 
 > …und **Aktualität** ist das, was den Kauf rechtfertigt, wenn es das Video kostenlos gibt.
 
 ---
 
-## 3. Die vier Bausteine — und wo Klaro darin steht
+## 3. Die vier Bausteine — und wo Kuno darin steht
 
-| # | Baustein | Zielgruppe | Klaro? | Verhältnis zu Anima |
+| # | Baustein | Zielgruppe | Kuno? | Verhältnis zur Kuno-Reihe |
 |---|---|---|---|---|
-| 1 | **Lern- & Alltags-Printables** | Eltern, Schüler, junge Erwachsene | auf Linie B | **Die Umsatzbasis.** Animas Checklisten und Werkzeuge *sind* Linie B. |
-| 2 | **Life-Skills: Alltag erklärt** | 16–25 | **ja** | Animas kostenlose Ebene für die jüngere Hälfte. Gleiche Figur, gleicher Ton, breitere Themen. |
-| 3 | **Schulthemen einfach erklärt** | Klassen 5–10 | **nein** | Eigenständig. Berührt Anima nicht. |
-| 4 | **Wissensserie mit Herz** | Erwachsene | **ja** | **Das ist die Klaro-Reihe.** Pilot 01 gehört hierher. |
+| 1 | **Lern- & Alltags-Printables** | Eltern, Schüler, junge Erwachsene | auf Linie B | **Die Umsatzbasis.** Unsere Checklisten und Werkzeuge *sind* Linie B. |
+| 2 | **Life-Skills: Alltag erklärt** | 16–25 | **ja** | Die kostenlose Ebene für die jüngere Hälfte. Gleiche Figur, gleicher Ton, breitere Themen. |
+| 3 | **Schulthemen einfach erklärt** | Klassen 5–10 | **nein** | Eigenständig. Berührt die Kuno-Reihe nicht. |
+| 4 | **Wissensserie mit Herz** | Erwachsene | **ja** | **Das ist die Kuno-Reihe.** Pilot 01 gehört hierher. |
 
-### Warum Baustein 3 ohne Klaro läuft
+### Warum Baustein 3 ohne Kuno läuft
 
 Ein 13-Jähriger, der Bruchrechnen sucht, braucht keinen 45-jährigen Mann im Amt. Das Ideenblatt
 beschreibt Baustein 3 als didaktische Erklärung mit Beispiel und Übung — dafür genügen Stimme,
 Bildschirm und saubere Grafik. Das ist billiger, schneller und passt besser. Es schützt außerdem die
-Regel, die Animas Bildproduktion trägt: **nur eine Figur, über alle Folgen konsistent.**
+Regel, die die Bildproduktion trägt: **nur eine Figur, über alle Folgen konsistent.**
 
 ### Warum Baustein 2 und 4 dieselbe Figur teilen
 
 Beide sprechen Erwachsene an, beide erklären, wie ein System funktioniert. Ein Kanal „Life-Skills"
-mit Klaro und die langen Erklärstrecken mit Klaro sind kein Widerspruch, sondern zwei Formatlängen
+mit Kuno und die langen Erklärstrecken mit Kuno sind kein Widerspruch, sondern zwei Formatlängen
 derselben Marke: kurz und breit gegenüber lang und tief.
 
 ---
@@ -123,19 +123,19 @@ dieselbe Prüfung, die das Printable freigibt. Ein Prüfvorgang, zwei Produkte, 
 
 ---
 
-## 6. Was die Klaro-Arbeit an der Reihenfolge des Ideenblatts ändert
+## 6. Was die Kuno-Arbeit an der Reihenfolge des Ideenblatts ändert
 
 Das Ideenblatt stellt Baustein 4 bewusst nach hinten: *„Animationsintensiv und anspruchsvoll bei der
 Figuren-Konstanz. Wir starten damit, wenn die einfacheren Bausteine bereits tragen."*
 
-Diese Begründung ist inzwischen zum Teil eingelöst. Klaro hat ein Model Sheet, die Figurenbibel steht,
+Diese Begründung ist inzwischen zum Teil eingelöst. Kuno hat ein Model Sheet, die Figurenbibel steht,
 der Prompt-Baukasten mit Platzhaltern steht, und die Regel „nur eine Figur, alles andere ist
 Requisite" beseitigt genau das Konsistenzrisiko, das den Baustein nach hinten geschoben hat.
 
 Was **nicht** eingelöst ist, ist die wirtschaftliche Begründung: Animation kostet weiterhin ein
 Vielfaches eines PDFs, und Printables brauchen keine Animation.
 
-> **Empfehlung:** Baustein 4 rückt nach vorn, aber nicht an die erste Stelle. Der Klaro-Pilot läuft wie
+> **Empfehlung:** Baustein 4 rückt nach vorn, aber nicht an die erste Stelle. Der Kuno-Pilot läuft wie
 > entschieden weiter. Parallel und **früher fertig** ist das Printable aus demselben Thema. Damit
 > trägt Pilot 01 Umsatz, bevor der erste Frame gerendert ist — und die Animation muss sich nicht als
 > Erstes beweisen.
@@ -144,18 +144,44 @@ Baustein 1 bleibt der Start. Baustein 4 wird sein erster Beweis.
 
 ---
 
-## 7. Marke: Klaro als Dach
+## 7. Marke: Kuno als Dach
+
+### Warum die Figur nicht mehr Klaro heißt
+
+Der Arbeitsname **Klaro** ist mehrfach belegt. Ein Web-Screen findet unter anderem die KLARO GmbH
+(Bayreuth), die klaro media GmbH, das Open-Source-Consent-Tool *Klaro!* — und **KLARO Pausenspaß**,
+ein Bewegungsprogramm im Kinder- und Bildungsumfeld. Der letzte Treffer ist der kritische: Er liegt
+in derselben Branche, in die wir hineingehen.
+
+Auch das ganze Wortfeld drumherum ist besetzt. **kapiert.de** gehört Westermann und bedient exakt
+Klassen 5–10 in Mathe, Deutsch und Englisch — also punktgenau Baustein 3. Namen, die „klar",
+„verstanden" oder „kapiert" bedeuten, sind im deutschen Bildungsmarkt praktisch vergeben.
+
+Deshalb der Wechsel auf einen **Vornamen statt eines Bedeutungsworts**: **Kuno**. Im Screen für
+Bildung und Erklärvideos ohne Treffer, zwei Silben, behält den warmen -o-Klang des Arbeitsnamens, und
+die Figur selbst muss nicht neu gezeichnet werden — nur der Name ändert sich.
+
+> **Was noch fehlt:** Das oben ist ein Web-Screen, **keine Markenrecherche**. Verbindlich wird die
+> Sache erst durch eine Recherche im DPMAregister und beim EUIPO in den einschlägigen Nizza-Klassen
+> (voraussichtlich 9, 16 und 41) plus anwaltliche Bewertung der Verwechslungsgefahr. Das gehört
+> erledigt, **bevor** Geld in Logo, Domains, Kanalnamen oder Shop-Auftritt fließt — nicht danach.
+
+### Kein dritter Name
+
+Die Figur ist die Marke. Es gibt keinen zusätzlichen Portal- oder Projektnamen; Herausgeber bleibt
+die MA Lionsgroup Service GmbH. Ein Name weniger heißt: einer weniger zu schützen, einer weniger zu
+erklären, und alles zahlt auf dasselbe Konto ein.
 
 Das Ideenblatt hält Baustein 4 für den Kandidaten einer *„eigenen Serienmarke"*. Nach der
 Zusammenführung ist die naheliegende Marke nicht die Serie, sondern die Figur.
 
 | Ebene | Name | Gilt für |
 |---|---|---|
-| Figur und Dachmarke | **Klaro** | Baustein 2 und 4, Linie B der Printables |
+| Figur und Dachmarke | **Kuno** | Baustein 2 und 4, Linie B der Printables |
 | Reihen unter dem Dach | **Gründen und Selbstständigkeit**, **Geld und Steuern**, **Wohnen und Verträge** … | Baustein 4. Schlichte, suchbare Namen statt poetischer Reihentitel |
 | Eigenständig | Schulthemen | Baustein 3, Linie A der Printables |
 
-Praktisch heißt das: „Klaro erklärt" als Kanalname, die Themenreihen schlicht darunter, „Klaro
+Praktisch heißt das: „Kuno erklärt" als Kanalname, die Themenreihen schlicht darunter, „Kuno
 Checkliste" als Produktname im Shop. Eine Figur, die auf einem PDF-Deckblatt genauso funktioniert wie im Video,
 ist mehr wert als drei getrennte Marken — und sie ist bereits bezahlt.
 
@@ -205,13 +231,13 @@ einsammeln — auf Etsy gehört die Kundin sonst Etsy.
 
 ## 9. Haltung und Recht — die beiden Papiere sagen dasselbe
 
-Das Ideenblatt formuliert den Markenkern in einem Satz, der besser ist als alles im Anima-Konzept:
+Das Ideenblatt formuliert den Markenkern in einem Satz, der besser ist als alles in unserem Papier:
 
 > **„Wir erklären, wie etwas funktioniert, nicht, was jemand denken soll."**
 
 Dieser Satz wird die redaktionelle Leitlinie für alle vier Bausteine. Er deckt sich exakt mit der
-Abgrenzung, die Anima aus rechtlichen Gründen ohnehin braucht: allgemeine Information ja,
-Einzelfallberatung nein (RDG § 2, StBerG § 4). Was das Ideenblatt aus Haltung tut, tut Anima aus
+Abgrenzung, die wir aus rechtlichen Gründen ohnehin brauchen: allgemeine Information ja,
+Einzelfallberatung nein (RDG § 2, StBerG § 4). Was das Ideenblatt aus Haltung tut, tun wir aus
 Haftungsgründen — das Ergebnis ist dasselbe und wird dadurch nur belastbarer.
 
 Zusammengeführte Regeln:
@@ -243,7 +269,7 @@ weitere Linie-B-Bündel aus derselben Themenwelt (erste Wohnung, erste Steuererk
 Linie-A-Bündel für Baustein 3. Newsletter ab dem ersten Verkauf.
 
 **Phase 2 — Reichweite (Monat 2–4)**
-Klaro-Pilot 01 produzieren wie entschieden: Kurzvideo und Premiumvideo. Kanal „Klaro erklärt" starten,
+Kuno-Pilot 01 produzieren wie entschieden: Kurzvideo und Premiumvideo. Kanal „Kuno erklärt" starten,
 Kurzformate auf TikTok, Instagram und Shorts. Baustein 3 parallel mit einfachen Formaten ohne Figur.
 Jedes Video verweist auf das passende Printable.
 
@@ -252,7 +278,7 @@ Eigener Shop mit höchster Marge. Abo als Angebot für Mehrfachbedarf, inklusive
 Fristenassistent. Affiliate-Partner auswählen und offenlegen.
 
 **Phase 4 — Ausbau (ab Monat 9)**
-Weitere Reihen unter dem Klaro-Dach. YouTube-Werbeerlöse, sobald die Schwellen erreicht sind.
+Weitere Reihen unter dem Kuno-Dach. YouTube-Werbeerlöse, sobald die Schwellen erreicht sind.
 Mehrsprachige Fassungen. B2B-Lizenzen an Gründungszentren und Träger.
 
 ---
@@ -261,7 +287,7 @@ Mehrsprachige Fassungen. B2B-Lizenzen an Gründungszentren und Träger.
 
 1. **Fachprüfung** — blockiert Printable *und* Video. Jetzt die dringendste Entscheidung, weil sie
    nach der Zusammenführung zwei Produkte gleichzeitig freigibt.
-2. **Marke** — Klaro als Dachmarke bestätigen oder verwerfen. Betrifft Kanalnamen, Shop und
+2. **Marke** — Kuno als Dachmarke bestätigen oder verwerfen. Betrifft Kanalnamen, Shop und
    Printable-Deckblätter gleichzeitig.
 3. **Preis Linie B** — 4,90 € je Bündel oder gestaffelt nach Umfang. Empfehlung: ein Preis, keine
    Staffelung. Preisvergleiche kosten Käufe.

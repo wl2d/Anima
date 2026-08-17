@@ -1,6 +1,6 @@
 # Gewerbe anmelden – einfach erklärt
 
-**Drehbuch · Gründen und Selbstständigkeit, Staffel 1, Episode 3 · Erklärfigur Klaro**
+**Drehbuch · Gründen und Selbstständigkeit, Staffel 1, Episode 3 · Erklärfigur Kuno**
 
 > Erzeugt aus `produktionspaket.json`. Nicht von Hand ändern — Änderungen gehören ins JSON, dann `python3 tools/drehbuch.py` erneut ausführen.
 
@@ -24,7 +24,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Klaro steht frei auf warmem Off-White, Tablet locker in der linken Hand, schaut direkt in die Kamera. Weit dahinter schweben zwei sehr einfache helle Formen leicht unscharf. |
+| Bild | Kuno steht frei auf warmem Off-White, Tablet locker in der linken Hand, schaut direkt in die Kamera. Weit dahinter schweben zwei sehr einfache helle Formen leicht unscharf. |
 | Kamera | Statische Halbtotale, sehr langsamer Push-in (ca. 5 %) |
 | Emotion | einladend, entspannt, leicht schmunzelnd |
 | Einblendung | „Gewerbe anmelden – einfach erklärt" · oberes Drittel · ab 1.5 s |
@@ -33,7 +33,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: medium shot, Klaro standing free on a warm off-white ground, tablet held loosely in his left hand, looking straight into camera, welcoming and relaxed with a slight smile. Two very simple pale shapes float far behind him, softly out of focus. Very slow push-in. --- SET: [STAGE_BASE] Vertical 9:16.
+[KUNO_BASE] --- SHOT: medium shot, Kuno standing free on a warm off-white ground, tablet held loosely in his left hand, looking straight into camera, welcoming and relaxed with a slight smile. Two very simple pale shapes float far behind him, softly out of focus. Very slow push-in. --- SET: [STAGE_BASE] Vertical 9:16.
 ```
 
 </details>
@@ -44,7 +44,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Zwei helle Pfeile erscheinen am Boden, einer nach links, einer nach rechts. Über jedem schwebt ein kleines leeres Schildchen. Klaro steht dazwischen und schaut von einem zum anderen. |
+| Bild | Zwei helle Pfeile erscheinen am Boden, einer nach links, einer nach rechts. Über jedem schwebt ein kleines leeres Schildchen. Kuno steht dazwischen und schaut von einem zum anderen. |
 | Kamera | Statisch, leichter Schwenk mit seinem Blick |
 | Emotion | prüfend, fragend, aufmerksam |
 | Einblendung | „1 · Gewerbe oder freier Beruf?" · unteres Drittel · ab 7.5 s |
@@ -56,7 +56,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: medium shot, two pale arrows appear on the ground pointing left and right, a small blank label card hovering above each. Klaro stands between them, glancing from one to the other then back into camera, thoughtful and questioning. --- SET: [STAGE_BASE] Vertical 9:16.
+[KUNO_BASE] --- SHOT: medium shot, two pale arrows appear on the ground pointing left and right, a small blank label card hovering above each. Kuno stands between them, glancing from one to the other then back into camera, thoughtful and questioning. --- SET: [STAGE_BASE] Vertical 9:16.
 ```
 
 </details>
@@ -67,8 +67,8 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Klaro tippt auf seinem Tablet. Daneben schwebt eine einfache helle Kartenkachel; ein Ortsmarker darauf leuchtet warm orange auf. |
-| Kamera | Statisch, Fokus wechselt von Tablet auf Klaro |
+| Bild | Kuno tippt auf seinem Tablet. Daneben schwebt eine einfache helle Kartenkachel; ein Ortsmarker darauf leuchtet warm orange auf. |
+| Kamera | Statisch, Fokus wechselt von Tablet auf Kuno |
 | Emotion | hilfsbereit, praktisch |
 | Einblendung | „2 · Zuständiges Gewerbeamt finden" · unteres Drittel · ab 16.5 s |
 | Takt | 10 s · 26 Wörter · 2.60 W/s |
@@ -79,7 +79,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: medium shot, Klaro taps his tablet; beside him floats a simple pale map tile with a location pin that lights up in warm orange. Helpful, practical. Rack focus from tablet to Klaro. --- SET: [STAGE_BASE] Vertical 9:16.
+[KUNO_BASE] --- SHOT: medium shot, Kuno taps his tablet; beside him floats a simple pale map tile with a location pin that lights up in warm orange. Helpful, practical. Rack focus from tablet to Kuno. --- SET: [STAGE_BASE] Vertical 9:16.
 ```
 
 </details>
@@ -90,7 +90,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Drei einfache Objekte fliegen nacheinander mit weichem Schwung ein: eine leere Ausweiskarte, ein leeres Blatt Papier, ein orangefarbenes Häkchen. Klaro deutet ruhig auf jedes. |
+| Bild | Drei einfache Objekte fliegen nacheinander mit weichem Schwung ein: eine leere Ausweiskarte, ein leeres Blatt Papier, ein orangefarbenes Häkchen. Kuno deutet ruhig auf jedes. |
 | Kamera | Statisch, Objekte fahren ins Bild |
 | Emotion | sachlich, ordnend |
 | Einblendung | „3 · Unterlagen vorbereiten" · unteres Drittel · ab 26.5 s |
@@ -102,7 +102,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: medium shot, three simple objects float in one after another with a soft swing: a blank ID card with no printing, an empty sheet of paper, an orange check mark. Klaro points calmly at each in turn, matter-of-fact and orderly. --- SET: [STAGE_BASE] Vertical 9:16.
+[KUNO_BASE] --- SHOT: medium shot, three simple objects float in one after another with a soft swing: a blank ID card with no printing, an empty sheet of paper, an orange check mark. Kuno points calmly at each in turn, matter-of-fact and orderly. --- SET: [STAGE_BASE] Vertical 9:16.
 ```
 
 </details>
@@ -113,7 +113,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Klaro legt das leere Blatt in einen schwebenden hellen Umschlag. Der Umschlag gleitet leichtfüßig aus dem Bild. Zurück kommt ein leeres Blatt mit einem warm leuchtenden Häkchen, das Klaro kurz hochhält. |
+| Bild | Kuno legt das leere Blatt in einen schwebenden hellen Umschlag. Der Umschlag gleitet leichtfüßig aus dem Bild. Zurück kommt ein leeres Blatt mit einem warm leuchtenden Häkchen, das Kuno kurz hochhält. |
 | Kamera | Statisch, kurzer Whip-Pan mit der Kapsel |
 | Emotion | bestätigend, zufrieden |
 | Einblendung | „4 · Anmelden und Gebühr zahlen" · unteres Drittel · ab 37.5 s |
@@ -126,7 +126,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: medium shot, Klaro places the blank sheet into a floating pale envelope; the envelope glides lightly out of frame and a blank sheet with a warmly glowing check mark returns. He holds it up briefly, satisfied and reassuring. --- SET: [STAGE_BASE] Vertical 9:16.
+[KUNO_BASE] --- SHOT: medium shot, Kuno places the blank sheet into a floating pale envelope; the envelope glides lightly out of frame and a blank sheet with a warmly glowing check mark returns. He holds it up briefly, satisfied and reassuring. --- SET: [STAGE_BASE] Vertical 9:16.
 ```
 
 </details>
@@ -137,7 +137,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Halbtotale. Das Blatt vervielfältigt sich mit einem weichen Impuls in vier gleiche helle Karten, die zu vier kleinen leeren Symbolkacheln fliegen. Jede Kachel leuchtet nacheinander warm auf. Klaro schaut mit hoch. |
+| Bild | Halbtotale. Das Blatt vervielfältigt sich mit einem weichen Impuls in vier gleiche helle Karten, die zu vier kleinen leeren Symbolkacheln fliegen. Jede Kachel leuchtet nacheinander warm auf. Kuno schaut mit hoch. |
 | Kamera | Langsamer Rückzug in die Totale |
 | Emotion | überrascht-aufklärend, Augenbrauen hoch |
 | Einblendung | „5 · Wer erfährt sonst noch davon?" · unteres Drittel · ab 46.5 s |
@@ -149,7 +149,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: wide-medium shot, the sheet multiplies with a soft pulse into four identical pale cards that fly out to four small blank symbol tiles; each tile lights up warmly one after another. Klaro looks up with the viewer, eyebrows raised, revealing something surprising. Slow pull-back. --- SET: [STAGE_BASE] Vertical 9:16.
+[KUNO_BASE] --- SHOT: wide-medium shot, the sheet multiplies with a soft pulse into four identical pale cards that fly out to four small blank symbol tiles; each tile lights up warmly one after another. Kuno looks up with the viewer, eyebrows raised, revealing something surprising. Slow pull-back. --- SET: [STAGE_BASE] Vertical 9:16.
 ```
 
 </details>
@@ -160,7 +160,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Klaro hält das Tablet leicht in die Kamera. Auf dem Display eine leere Liste mit Häkchen-Kästchen. Er nickt einmal. |
+| Bild | Kuno hält das Tablet leicht in die Kamera. Auf dem Display eine leere Liste mit Häkchen-Kästchen. Er nickt einmal. |
 | Kamera | Statische Nahaufnahme |
 | Emotion | freundlich abschließend |
 | Einblendung | „Vollständige Anleitung im Portal" · unteres Drittel · ab 56.5 s |
@@ -169,7 +169,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: close-medium shot, Klaro tilts his tablet slightly towards camera showing a blank checklist with empty tick boxes and no writing, nods once, friendly and conclusive. Static. --- SET: [STAGE_BASE] Vertical 9:16.
+[KUNO_BASE] --- SHOT: close-medium shot, Kuno tilts his tablet slightly towards camera showing a blank checklist with empty tick boxes and no writing, nods once, friendly and conclusive. Static. --- SET: [STAGE_BASE] Vertical 9:16.
 ```
 
 </details>
@@ -186,7 +186,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Klaro steht frei auf hellem Grund. Die Kamera fährt langsam zurück; um ihn herum schweben in weitem Abstand einige sehr einfache helle Formen. |
+| Bild | Kuno steht frei auf hellem Grund. Die Kamera fährt langsam zurück; um ihn herum schweben in weitem Abstand einige sehr einfache helle Formen. |
 | Kamera | Langsame Rückfahrt von der Halbtotale in die Totale |
 | Emotion | ruhig, souverän |
 | Einblendung | „Gewerbe anmelden – die vollständige Anleitung" · Mitte · ab 3.8 s |
@@ -198,7 +198,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: Klaro stands free on a bright ground; the camera slowly dollies back and a few very simple pale shapes float around him at a wide distance. Calm, self-assured. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: Kuno stands free on a bright ground; the camera slowly dollies back and a few very simple pale shapes float around him at a wide distance. Calm, self-assured. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -209,7 +209,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Hinter Klaro erscheinen sieben kleine helle Kacheln in einer lockeren Reihe, alle leer. Er spricht direkt in die Kamera. |
+| Bild | Hinter Kuno erscheinen sieben kleine helle Kacheln in einer lockeren Reihe, alle leer. Er spricht direkt in die Kamera. |
 | Kamera | Statische Halbtotale |
 | Emotion | freundlich, klar, ohne erhobenen Zeigefinger |
 | Einblendung | „Orientierung, keine Rechts- oder Steuerberatung" · unteres Drittel · ab 17 s |
@@ -218,7 +218,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: seven small pale tiles appear behind Klaro in a loose row, all completely blank; he speaks directly into camera, friendly and clear. Static medium shot. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: seven small pale tiles appear behind Kuno in a loose row, all completely blank; he speaks directly into camera, friendly and clear. Static medium shot. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -231,7 +231,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Klaro steht zwischen den zwei Pfeilen aus dem Kurzvideo. Beide Schildchen leer. |
+| Bild | Kuno steht zwischen den zwei Pfeilen aus dem Kurzvideo. Beide Schildchen leer. |
 | Kamera | Statisch, langsamer Push-in |
 | Emotion | erklärend, ruhig |
 | Einblendung | „Kapitel 1 · Gewerbe oder freier Beruf?" · unteres Drittel · ab 31 s |
@@ -243,7 +243,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: Klaro stands between the two pale ground arrows from the short video, both label cards blank, explaining calmly to camera. Slow push-in. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: Kuno stands between the two pale ground arrows from the short video, both label cards blank, explaining calmly to camera. Slow push-in. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -254,7 +254,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Zwei Objektgruppen schweben nebeneinander ein: links ein Versandkarton mit Laptop, rechts ein Skizzenblock mit Stift. Klaro deutet nacheinander darauf. Keine zusätzlichen Figuren. |
+| Bild | Zwei Objektgruppen schweben nebeneinander ein: links ein Versandkarton mit Laptop, rechts ein Skizzenblock mit Stift. Kuno deutet nacheinander darauf. Keine zusätzlichen Figuren. |
 | Kamera | Leichter Schwenk von links nach rechts über den Tresen |
 | Emotion | anschaulich, zugewandt |
 | Einblendung | „Beispiel: Tom · Onlineshop | Beispiel: Anna · prüfen lassen" · unteres Drittel · ab 48 s |
@@ -266,7 +266,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: two object groups float in side by side: left a shipping box with a laptop, right a sketchpad with a pen. Klaro points at each in turn, vivid and warm. No additional characters. Slight pan left to right. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: two object groups float in side by side: left a shipping box with a laptop, right a sketchpad with a pen. Kuno points at each in turn, vivid and warm. No additional characters. Slight pan left to right. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -277,7 +277,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Klaro hebt beide Hände in einer offenen Geste. Einer der beiden Pfeile verblasst leise. |
+| Bild | Kuno hebt beide Hände in einer offenen Geste. Einer der beiden Pfeile verblasst leise. |
 | Kamera | Statische Halbnahe |
 | Emotion | ernst, aber freundlich |
 | Einblendung | „Im Zweifel vorher klären lassen" · unteres Drittel · ab 64.6 s |
@@ -286,7 +286,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: Klaro raises both hands in an open gesture; one of the two ground arrows quietly fades away. Serious but friendly. Static medium close-up. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: Kuno raises both hands in an open gesture; one of the two ground arrows quietly fades away. Serious but friendly. Static medium close-up. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -299,7 +299,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Eine sehr leichte, helle Waage schwebt neben Klaro. Auf der einen Schale eine kleine Tasche, auf der anderen ein Notizblock. |
+| Bild | Eine sehr leichte, helle Waage schwebt neben Kuno. Auf der einen Schale eine kleine Tasche, auf der anderen ein Notizblock. |
 | Kamera | Statisch |
 | Emotion | aufklärend |
 | Einblendung | „Kapitel 2 · Haupt- oder Nebengewerbe" · unteres Drittel · ab 77 s |
@@ -311,7 +311,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: a very light, pale balance scale floats beside Klaro, a small bag on one pan and a notepad on the other. He explains, clarifying. Static. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: a very light, pale balance scale floats beside Kuno, a small bag on one pan and a notepad on the other. He explains, clarifying. Static. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -334,7 +334,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: three objects float in one after another: a stapled sheet with no printing, a blank card in credit-card format, an orange exclamation mark. Klaro gestures to each. Matter-of-fact, careful. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: three objects float in one after another: a stapled sheet with no printing, a blank card in credit-card format, an orange exclamation mark. Kuno gestures to each. Matter-of-fact, careful. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -347,8 +347,8 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Mehrere helle Kartenkacheln schweben in lockerer Anordnung. Klaro tippt auf dem Tablet, eine Kachel nach der anderen hellt kurz auf, dann bleibt eine warm erleuchtet. |
-| Kamera | Langsamer Schwenk über die Wand, endet auf Klaro |
+| Bild | Mehrere helle Kartenkacheln schweben in lockerer Anordnung. Kuno tippt auf dem Tablet, eine Kachel nach der anderen hellt kurz auf, dann bleibt eine warm erleuchtet. |
+| Kamera | Langsamer Schwenk über die Wand, endet auf Kuno |
 | Emotion | klärend |
 | Einblendung | „Kapitel 3 · Zuständig ist deine Gemeinde" · unteres Drittel · ab 112 s |
 | Takt | 17 s · 38 Wörter · 2.24 W/s |
@@ -359,7 +359,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: several pale map tiles float in a loose arrangement; Klaro taps his tablet, tiles brighten one after another, then one stays warmly lit. Slow pan across them ending on Klaro. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: several pale map tiles float in a loose arrangement; Kuno taps his tablet, tiles brighten one after another, then one stays warmly lit. Slow pan across them ending on Kuno. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -370,7 +370,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Nahaufnahme des Tablets in Klaros Hand: eine leere Suchleiste, darunter leere Ergebniszeilen. Danach zurück auf Klaro. |
+| Bild | Nahaufnahme des Tablets in Kunos Hand: eine leere Suchleiste, darunter leere Ergebniszeilen. Danach zurück auf Kuno. |
 | Kamera | Nahaufnahme Tablet, dann Schnitt auf Halbnahe |
 | Emotion | hilfsbereit, konkret |
 | Einblendung | „"[Deine Stadt] + Gewerbeanmeldung"" · unteres Drittel · ab 129 s |
@@ -379,7 +379,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: close-up of the tablet in Klaro's hand showing an empty search bar and blank result rows with no text at all, then cut back to a medium close-up of Klaro, helpful and concrete. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: close-up of the tablet in Kuno's hand showing an empty search bar and blank result rows with no text at all, then cut back to a medium close-up of Kuno, helpful and concrete. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -392,7 +392,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Klaro hält ein leeres Formularblatt hoch. Ein orangefarbener Rahmen legt sich um eine einzelne leere Zeile darauf. |
+| Bild | Kuno hält ein leeres Formularblatt hoch. Ein orangefarbener Rahmen legt sich um eine einzelne leere Zeile darauf. |
 | Kamera | Statische Halbnahe auf den Tresen |
 | Emotion | aufmerksam machend |
 | Einblendung | „Kapitel 4 · Tätigkeit beschreiben" · unteres Drittel · ab 145.6 s |
@@ -401,7 +401,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: Klaro holds up a blank form; an orange frame settles around one single empty line on it, drawing attention. Static medium shot. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: Kuno holds up a blank form; an orange frame settles around one single empty line on it, drawing attention. Static medium shot. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -412,7 +412,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Zwei leere Papierstreifen schweben nebeneinander. Der linke schrumpft zu einem winzigen Fetzen, der rechte wird zu einem sehr schmalen Band. Klaro schaut skeptisch. |
+| Bild | Zwei leere Papierstreifen schweben nebeneinander. Der linke schrumpft zu einem winzigen Fetzen, der rechte wird zu einem sehr schmalen Band. Kuno schaut skeptisch. |
 | Kamera | Statisch |
 | Emotion | erklärend, mit trockenem Humor |
 | Einblendung | „zu vage ✕   ·   zu eng ✕" · unteres Drittel · ab 158 s |
@@ -421,7 +421,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: two blank paper strips float side by side; the left shrinks to a tiny scrap, the right narrows into a very thin band. Klaro looks sceptical, dry humour. Static. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: two blank paper strips float side by side; the left shrinks to a tiny scrap, the right narrows into a very thin band. Kuno looks sceptical, dry humour. Static. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -432,7 +432,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Ein dritter Papierstreifen erscheint in ruhiger, guter Breite und legt sich zwischen die beiden anderen. Ein warmes Häkchen erscheint daneben. Klaro nickt. |
+| Bild | Ein dritter Papierstreifen erscheint in ruhiger, guter Breite und legt sich zwischen die beiden anderen. Ein warmes Häkchen erscheint daneben. Kuno nickt. |
 | Kamera | Statisch, leichter Push-in |
 | Emotion | bestätigend |
 | Einblendung | „"Erstellung und Pflege von Webseiten sowie Grafik- und Fotografiedienstleistungen"" · Mitte · ab 174.6 s |
@@ -444,7 +444,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: a third blank paper strip appears at a good calm width and settles between the other two; a warm check mark appears beside it. Klaro nods, affirming. Slight push-in. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: a third blank paper strip appears at a good calm width and settles between the other two; a warm check mark appears beside it. Kuno nods, affirming. Slight push-in. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -457,7 +457,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Ein großes leeres Formularblatt schwebt frontal. Nacheinander leuchten sieben leere Zeilen warm auf, während Klaro sie aufzählt. |
+| Bild | Ein großes leeres Formularblatt schwebt frontal. Nacheinander leuchten sieben leere Zeilen warm auf, während Kuno sie aufzählt. |
 | Kamera | Frontal statisch, Zeilen leuchten auf Stichwort |
 | Emotion | beruhigend, führend |
 | Einblendung | „Kapitel 5 · Das Formular Zeile für Zeile" · unteres Drittel · ab 187 s |
@@ -469,7 +469,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: a large blank form floats frontally; seven empty ruled lines light up warmly one after another while Klaro counts them off, reassuring and guiding. Static frontal. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: a large blank form floats frontally; seven empty ruled lines light up warmly one after another while Kuno counts them off, reassuring and guiding. Static frontal. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -492,7 +492,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: several blank document folders float in loosely, one bearing a small orange seal. Klaro beside them, careful. Slow lateral move. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: several blank document folders float in loosely, one bearing a small orange seal. Kuno beside them, careful. Slow lateral move. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -503,7 +503,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Klaro legt das Formular in den hellen Umschlag, der aus dem Bild gleitet. Ein leeres Blatt mit warmem Häkchen kommt zurück; er fotografiert es mit dem Tablet. |
+| Bild | Kuno legt das Formular in den hellen Umschlag, der aus dem Bild gleitet. Ein leeres Blatt mit warmem Häkchen kommt zurück; er fotografiert es mit dem Tablet. |
 | Kamera | Statisch, kurzer Whip-Pan mit der Kapsel |
 | Emotion | abschließend, praktisch |
 | Einblendung | „Gewerbeschein sofort digitalisieren" · unteres Drittel · ab 223 s |
@@ -515,7 +515,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: Klaro places the form into the pale envelope which glides out of frame; a blank sheet with a warm check mark returns and he photographs it with his tablet. Practical, conclusive. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: Kuno places the form into the pale envelope which glides out of frame; a blank sheet with a warm check mark returns and he photographs it with his tablet. Practical, conclusive. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -528,7 +528,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Halbtotale. Das Blatt vervielfältigt sich mit weichem Impuls in vier helle Karten, die in verschiedene Richtungen davonschweben. Klaro steht ruhig darunter. |
+| Bild | Halbtotale. Das Blatt vervielfältigt sich mit weichem Impuls in vier helle Karten, die in verschiedene Richtungen davonschweben. Kuno steht ruhig darunter. |
 | Kamera | Langsame Rückfahrt in die Totale |
 | Emotion | aufdeckend, mit Nachdruck |
 | Einblendung | „Kapitel 6 · Eine Anmeldung, mehrere Empfänger" · unteres Drittel · ab 241 s |
@@ -540,7 +540,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: wide-medium shot, the sheet multiplies with a soft pulse into four pale cards drifting off in different directions; Klaro stands calmly beneath. Revealing, emphatic. Slow pull-back. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: wide-medium shot, the sheet multiplies with a soft pulse into four pale cards drifting off in different directions; Kuno stands calmly beneath. Revealing, emphatic. Slow pull-back. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -551,7 +551,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Vier leere Symbolkacheln leuchten nacheinander auf. Danach erscheinen rechts davon drei weitere leere Kacheln als eigene Gruppe. Klaro deutet zwischen den beiden Gruppen hin und her. |
+| Bild | Vier leere Symbolkacheln leuchten nacheinander auf. Danach erscheinen rechts davon drei weitere leere Kacheln als eigene Gruppe. Kuno deutet zwischen den beiden Gruppen hin und her. |
 | Kamera | Statisch, Aufleuchten auf Stichwort |
 | Emotion | strukturiert, ruhig |
 | Einblendung | „Kommt auf dich zu · Musst du selbst anstoßen" · unteres Drittel · ab 260 s |
@@ -563,7 +563,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: four blank symbol tiles light up one after another; then three further blank tiles appear to the right as a separate group. Klaro gestures between the two groups, structured and calm. Static. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: four blank symbol tiles light up one after another; then three further blank tiles appear to the right as a separate group. Kuno gestures between the two groups, structured and calm. Static. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -574,7 +574,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Ein Brief mit einem auffälligen orangefarbenen Stempelfleck schwebt in Klaros Hand. Er dreht ihn um, hebt eine Augenbraue und schiebt ihn beiseite. |
+| Bild | Ein Brief mit einem auffälligen orangefarbenen Stempelfleck schwebt in Kunos Hand. Er dreht ihn um, hebt eine Augenbraue und schiebt ihn beiseite. |
 | Kamera | Halbnahe, statisch |
 | Emotion | warnend, aber gelassen |
 | Einblendung | „Vorsicht: Angebot ist keine Rechnung" · unteres Drittel · ab 279 s |
@@ -586,7 +586,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: a letter with a conspicuous orange stamp mark floats into Klaro's hand; he turns it over, raises an eyebrow and pushes it aside. Warning but relaxed. No readable lettering anywhere. Static medium close-up. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: a letter with a conspicuous orange stamp mark floats into Kuno's hand; he turns it over, raises an eyebrow and pushes it aside. Warning but relaxed. No readable lettering anywhere. Static medium close-up. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -599,7 +599,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Sieben kleine helle Kacheln schweben locker um Klaro herum, alle leer. |
+| Bild | Sieben kleine helle Kacheln schweben locker um Kuno herum, alle leer. |
 | Kamera | Statische Totale |
 | Emotion | verständnisvoll |
 | Einblendung | „Kapitel 7 · Die sieben häufigsten Fehler" · unteres Drittel · ab 297.1 s |
@@ -608,7 +608,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: seven small pale tiles float loosely around Klaro, all blank; understanding expression. Static wide-medium. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: seven small pale tiles float loosely around Kuno, all blank; understanding expression. Static wide-medium. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -619,7 +619,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Klaro zählt an der Hand ab. Bei jedem Punkt bekommt eine der sieben Kacheln ein warmes Häkchen und rückt leicht nach hinten. |
+| Bild | Kuno zählt an der Hand ab. Bei jedem Punkt bekommt eine der sieben Kacheln ein warmes Häkchen und rückt leicht nach hinten. |
 | Kamera | Halbnahe, statisch, Schnitte auf den Takt |
 | Emotion | zügig, klar, ohne Drama |
 | Einblendung | „1–7 (Liste, in der Montage aufbauend eingeblendet)" · rechte Bildhälfte · ab 308 s |
@@ -631,7 +631,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: Klaro counts on his fingers; with each point one of the seven tiles receives a warm check mark and drifts slightly back. Brisk, clear, no drama. Static medium close-up, composed with generous empty space on the right half of frame for a caption list added in post. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: Kuno counts on his fingers; with each point one of the seven tiles receives a warm check mark and drifts slightly back. Brisk, clear, no drama. Static medium close-up, composed with generous empty space on the right half of frame for a caption list added in post. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>
@@ -644,7 +644,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 
 | | |
 |---|---|
-| Bild | Klaro geht ein paar Schritte auf die Kamera zu. Hinter ihm schwebt eine einzelne neue helle Kachel ein und leuchtet warm. |
+| Bild | Kuno geht ein paar Schritte auf die Kamera zu. Hinter ihm schwebt eine einzelne neue helle Kachel ein und leuchtet warm. |
 | Kamera | Langsamer Push-in, endet in der Halbnahen |
 | Emotion | warm, vorausblickend |
 | Einblendung | „Nächste Folge: Fragebogen zur steuerlichen Erfassung" · unteres Drittel · ab 340 s |
@@ -653,7 +653,7 @@ Der Clip muss für sich allein einen Wert haben. Kein absichtlich abgeschnittene
 <details><summary>Higgsfield-Prompt</summary>
 
 ```
-[KLARO_BASE] --- SHOT: Klaro takes a few steps towards camera; behind him a single new pale tile floats in and glows warmly. Warm, forward-looking. Slow push-in ending in a medium close-up. --- SET: [STAGE_BASE] Widescreen 16:9.
+[KUNO_BASE] --- SHOT: Kuno takes a few steps towards camera; behind him a single new pale tile floats in and glows warmly. Warm, forward-looking. Slow push-in ending in a medium close-up. --- SET: [STAGE_BASE] Widescreen 16:9.
 ```
 
 </details>

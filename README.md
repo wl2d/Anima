@@ -1,12 +1,18 @@
-# Anima
+# Kuno
 
 Medien-Familie rund um ein Versprechen: **Lernen und Alltag verständlich machen.** Vier Bausteine,
-Printables als Umsatzbasis, Videos als Reichweiten- und Vertrauensmotor. Erklärfigur ist **Klaro**,
-die Bildwelt ist hell und kulissenfrei.
+Printables als Umsatzbasis, Videos als Reichweiten- und Vertrauensmotor. Erklärfigur und Dachmarke
+ist **Kuno**, die Bildwelt ist hell und kulissenfrei. Herausgeber: MA Lionsgroup Service GmbH.
 
 Kurzformate auf TikTok, Instagram und YouTube Shorts sind frei zugänglich. Verkauft werden
 Download-Materialien ab 4,90 €; das Abo für 4,99 € im Monat ist das Angebot für Mehrfachbedarf,
 nicht der Standardweg.
+
+> **Namensstand.** Der frühere Arbeitsname *Klaro* ist mehrfach belegt (u. a. KLARO GmbH, klaro media
+> GmbH, KLARO Pausenspaß im Bildungsumfeld) und wurde durch **Kuno** ersetzt. Das beruht auf einem
+> Web-Screen, **nicht** auf einer Markenrecherche — DPMA und EUIPO in den einschlägigen Nizza-Klassen
+> plus anwaltliche Bewertung stehen aus und gehören erledigt, bevor Geld in Logo, Domains oder Shop
+> fließt. Das Repository heißt aus historischen Gründen noch `Anima`; dahinter steht kein Konzept.
 
 ## Aufbau
 

@@ -7,7 +7,7 @@
     "titel": "Gewerbe anmelden – einfach erklärt",
     "land": "DE",
     "sprache": "de",
-    "erklaerfigur": "Klaro",
+    "erklaerfigur": "Kuno",
     "zielgruppe": "Erwachsene ohne Vorkenntnisse, die zum ersten Mal selbstständig arbeiten möchten",
     "reihe": "Gründen und Selbstständigkeit",
     "staffel": 1,
@@ -19,7 +19,9 @@
     "bausteine": [
       "4 – Wissensserie (Video)",
       "1 – Printables, Linie B (Starterpaket)"
-    ]
+    ],
+    "marke": "Kuno",
+    "herausgeber": "MA Lionsgroup Service GmbH"
   },
   "lernziel": {
     "hauptziel": "Die Zuschauerin kann nach dem Video selbst entscheiden, ob sie ein Gewerbe anmelden muss, weiß, wo und wie sie das tut, und kennt die Schritte, die unmittelbar danach auf sie zukommen.",
@@ -34,11 +36,11 @@
     "eine_naechste_handlung": "Auf der Website der eigenen Stadt oder Gemeinde nach 'Gewerbeanmeldung' suchen und die dort geforderte Unterlagenliste mit der Checkliste abgleichen."
   },
   "figur": {
-    "name": "Klaro",
-    "charakter_prompt_de": "Klaro, eine sympathische männliche Erklärfigur im Alter von etwa 45 Jahren. Dunkles, zurückgekämmtes Haar mit einer markanten silbernen Strähne, kurzer gepflegter Bart, runde orangefarbene Brille, petrolfarbenes Overshirt, cremefarbenes Oberteil, dunkle Hose, orangefarbene Sneaker und eine Smartwatch. Hochwertige stilisierte 3D-Animationsoptik, freundlich, kompetent, humorvoll und für erwachsene Zuschauer gestaltet. Gesicht, Kleidung, Körperbau und Farben müssen in allen Szenen unverändert bleiben.",
-    "charakter_prompt_en": "Klaro, a likeable male explainer character, around 45 years old. Dark swept-back hair with a distinct silver streak, short groomed beard, round orange glasses, open teal overshirt, cream henley shirt, dark trousers, orange sneakers, smartwatch on the left wrist. High-quality stylized 3D animation look; warm, competent, lightly humorous, made for an adult audience. Face, clothing, build and colours identical in every single shot.",
+    "name": "Kuno",
+    "charakter_prompt_de": "Kuno, eine sympathische männliche Erklärfigur im Alter von etwa 45 Jahren. Dunkles, zurückgekämmtes Haar mit einer markanten silbernen Strähne, kurzer gepflegter Bart, runde orangefarbene Brille, petrolfarbenes Overshirt, cremefarbenes Oberteil, dunkle Hose, orangefarbene Sneaker und eine Smartwatch. Hochwertige stilisierte 3D-Animationsoptik, freundlich, kompetent, humorvoll und für erwachsene Zuschauer gestaltet. Gesicht, Kleidung, Körperbau und Farben müssen in allen Szenen unverändert bleiben.",
+    "charakter_prompt_en": "Kuno, a likeable male explainer character, around 45 years old. Dark swept-back hair with a distinct silver streak, short groomed beard, round orange glasses, open teal overshirt, cream henley shirt, dark trousers, orange sneakers, smartwatch on the left wrist. High-quality stylized 3D animation look; warm, competent, lightly humorous, made for an adult audience. Face, clothing, build and colours identical in every single shot.",
     "prompt_sprache_hinweis": "Der deutsche Charaktertext ist die verbindliche Fassung für Redaktion und Freigabe. An Higgsfield wird die englische Fassung übergeben, weil Bildmodelle englische Prompts deutlich stabiler umsetzen.",
-    "referenzbild": "assets/klaro/klaro-modelsheet.png",
+    "referenzbild": "assets/kuno/kuno-modelsheet.png",
     "negativ_prompt": "no text, no letters, no numbers, no signage lettering, no logos, no watermark, no long white beard, no lab coat, no childish or classroom environment, no office interior, no corridors, no machinery, no pipes, no rubber stamps, no filing cabinets, no dark or gloomy mood, no clutter, no extra people unless specified, no distorted hands",
     "verbote": [
       "keine Ähnlichkeit mit Maestro aus 'Es war einmal … das Leben'",
@@ -53,9 +55,10 @@
       "nie belehrend, nie zynisch"
     ],
     "prompt_bausteine": {
-      "KLARO_BASE": "figur.charakter_prompt_en",
-      "STAGE_BASE": "a bright, calm, uncluttered stage — warm off-white background, soft diffuse shadows, no architecture, no rooms, no furniture unless named. Only Klaro's teal and orange appear as colour accents; everything else is light neutral grey. Modern explainer-video look, friendly and clear. At most three objects on screen at once. All cards, sheets, labels, IDs and screens completely blank — no lettering anywhere. Clean composition with generous empty space in the lower third for captions added in post."
-    }
+      "STAGE_BASE": "a bright, calm, uncluttered stage — warm off-white background, soft diffuse shadows, no architecture, no rooms, no furniture unless named. Only Kuno's teal and orange appear as colour accents; everything else is light neutral grey. Modern explainer-video look, friendly and clear. At most three objects on screen at once. All cards, sheets, labels, IDs and screens completely blank — no lettering anywhere. Clean composition with generous empty space in the lower third for captions added in post.",
+      "KUNO_BASE": "figur.charakter_prompt_en"
+    },
+    "namensherkunft": "Ersetzt den Arbeitsnamen Klaro. Klaro ist mehrfach belegt – unter anderem KLARO GmbH, klaro media GmbH, das Consent-Tool Klaro! und KLARO Pausenspaß im Kinder- und Bildungsumfeld. Kuno blieb im Web-Screen für Bildung und Erklärvideos frei. Verbindliche Klärung steht aus: DPMA- und EUIPO-Recherche in den einschlägigen Nizza-Klassen plus anwaltliche Prüfung."
   },
   "kurzvideo": {
     "format": "9:16",
@@ -77,14 +80,14 @@
         "bis_sek": 7,
         "sprechertext": "Du willst dich selbstständig machen? Dann steht am Anfang meist ein Behördengang. Keine Panik – wir gehen ihn zusammen.",
         "emotion": "einladend, entspannt, leicht schmunzelnd",
-        "bild": "Klaro steht frei auf warmem Off-White, Tablet locker in der linken Hand, schaut direkt in die Kamera. Weit dahinter schweben zwei sehr einfache helle Formen leicht unscharf.",
+        "bild": "Kuno steht frei auf warmem Off-White, Tablet locker in der linken Hand, schaut direkt in die Kamera. Weit dahinter schweben zwei sehr einfache helle Formen leicht unscharf.",
         "kamera": "Statische Halbtotale, sehr langsamer Push-in (ca. 5 %)",
         "texteinblendung": {
           "text": "Gewerbe anmelden – einfach erklärt",
           "position": "oberes Drittel",
           "zeitpunkt_sek": 1.5
         },
-        "higgsfield_prompt": "[KLARO_BASE] --- SHOT: medium shot, Klaro standing free on a warm off-white ground, tablet held loosely in his left hand, looking straight into camera, welcoming and relaxed with a slight smile. Two very simple pale shapes float far behind him, softly out of focus. Very slow push-in. --- SET: [STAGE_BASE] Vertical 9:16.",
+        "higgsfield_prompt": "[KUNO_BASE] --- SHOT: medium shot, Kuno standing free on a warm off-white ground, tablet held loosely in his left hand, looking straight into camera, welcoming and relaxed with a slight smile. Two very simple pale shapes float far behind him, softly out of focus. Very slow push-in. --- SET: [STAGE_BASE] Vertical 9:16.",
         "fachpruefung_offen": []
       },
       {
@@ -94,14 +97,14 @@
         "bis_sek": 16,
         "sprechertext": "Erste Frage: Ist deine Tätigkeit überhaupt ein Gewerbe? Manche selbstständigen Tätigkeiten zählen zu den freien Berufen. Die meldest du nicht beim Gewerbeamt an.",
         "emotion": "prüfend, fragend, aufmerksam",
-        "bild": "Zwei helle Pfeile erscheinen am Boden, einer nach links, einer nach rechts. Über jedem schwebt ein kleines leeres Schildchen. Klaro steht dazwischen und schaut von einem zum anderen.",
+        "bild": "Zwei helle Pfeile erscheinen am Boden, einer nach links, einer nach rechts. Über jedem schwebt ein kleines leeres Schildchen. Kuno steht dazwischen und schaut von einem zum anderen.",
         "kamera": "Statisch, leichter Schwenk mit seinem Blick",
         "texteinblendung": {
           "text": "1 · Gewerbe oder freier Beruf?",
           "position": "unteres Drittel",
           "zeitpunkt_sek": 7.5
         },
-        "higgsfield_prompt": "[KLARO_BASE] --- SHOT: medium shot, two pale arrows appear on the ground pointing left and right, a small blank label card hovering above each. Klaro stands between them, glancing from one to the other then back into camera, thoughtful and questioning. --- SET: [STAGE_BASE] Vertical 9:16.",
+        "higgsfield_prompt": "[KUNO_BASE] --- SHOT: medium shot, two pale arrows appear on the ground pointing left and right, a small blank label card hovering above each. Kuno stands between them, glancing from one to the other then back into camera, thoughtful and questioning. --- SET: [STAGE_BASE] Vertical 9:16.",
         "fachpruefung_offen": [
           "Formulierung 'zählen zu den freien Berufen' gegen die geprüfte Quelle abgleichen; keine Aufzählung von Katalogberufen im Clip."
         ]
@@ -113,14 +116,14 @@
         "bis_sek": 26,
         "sprechertext": "Ist es ein Gewerbe, gehst du zum Gewerbeamt deiner Stadt oder Gemeinde. Viele Ämter bieten das inzwischen auch online an – such einfach nach deinem Wohnort.",
         "emotion": "hilfsbereit, praktisch",
-        "bild": "Klaro tippt auf seinem Tablet. Daneben schwebt eine einfache helle Kartenkachel; ein Ortsmarker darauf leuchtet warm orange auf.",
-        "kamera": "Statisch, Fokus wechselt von Tablet auf Klaro",
+        "bild": "Kuno tippt auf seinem Tablet. Daneben schwebt eine einfache helle Kartenkachel; ein Ortsmarker darauf leuchtet warm orange auf.",
+        "kamera": "Statisch, Fokus wechselt von Tablet auf Kuno",
         "texteinblendung": {
           "text": "2 · Zuständiges Gewerbeamt finden",
           "position": "unteres Drittel",
           "zeitpunkt_sek": 16.5
         },
-        "higgsfield_prompt": "[KLARO_BASE] --- SHOT: medium shot, Klaro taps his tablet; beside him floats a simple pale map tile with a location pin that lights up in warm orange. Helpful, practical. Rack focus from tablet to Klaro. --- SET: [STAGE_BASE] Vertical 9:16.",
+        "higgsfield_prompt": "[KUNO_BASE] --- SHOT: medium shot, Kuno taps his tablet; beside him floats a simple pale map tile with a location pin that lights up in warm orange. Helpful, practical. Rack focus from tablet to Kuno. --- SET: [STAGE_BASE] Vertical 9:16.",
         "fachpruefung_offen": [
           "Wortwahl 'Stadt oder Gemeinde' vs. Betriebssitz prüfen – im Clip bewusst vereinfacht, im Premiumvideo präzisiert."
         ]
@@ -132,14 +135,14 @@
         "bis_sek": 37,
         "sprechertext": "Mitbringen musst du in der Regel deinen Ausweis und eine genaue Beschreibung deiner Tätigkeit. Bei manchen Gewerben kommen Nachweise oder eine Erlaubnis dazu – das sagt dir dein Amt.",
         "emotion": "sachlich, ordnend",
-        "bild": "Drei einfache Objekte fliegen nacheinander mit weichem Schwung ein: eine leere Ausweiskarte, ein leeres Blatt Papier, ein orangefarbenes Häkchen. Klaro deutet ruhig auf jedes.",
+        "bild": "Drei einfache Objekte fliegen nacheinander mit weichem Schwung ein: eine leere Ausweiskarte, ein leeres Blatt Papier, ein orangefarbenes Häkchen. Kuno deutet ruhig auf jedes.",
         "kamera": "Statisch, Objekte fahren ins Bild",
         "texteinblendung": {
           "text": "3 · Unterlagen vorbereiten",
           "position": "unteres Drittel",
           "zeitpunkt_sek": 26.5
         },
-        "higgsfield_prompt": "[KLARO_BASE] --- SHOT: medium shot, three simple objects float in one after another with a soft swing: a blank ID card with no printing, an empty sheet of paper, an orange check mark. Klaro points calmly at each in turn, matter-of-fact and orderly. --- SET: [STAGE_BASE] Vertical 9:16.",
+        "higgsfield_prompt": "[KUNO_BASE] --- SHOT: medium shot, three simple objects float in one after another with a soft swing: a blank ID card with no printing, an empty sheet of paper, an orange check mark. Kuno points calmly at each in turn, matter-of-fact and orderly. --- SET: [STAGE_BASE] Vertical 9:16.",
         "fachpruefung_offen": [
           "'in der Regel' beibehalten – Unterlagenliste ist kommunal unterschiedlich."
         ]
@@ -151,14 +154,14 @@
         "bis_sek": 46,
         "sprechertext": "Dann füllst du die Anmeldung aus, zahlst die Gebühr deiner Kommune – und bekommst deinen Gewerbeschein. Heb ihn gut auf.",
         "emotion": "bestätigend, zufrieden",
-        "bild": "Klaro legt das leere Blatt in einen schwebenden hellen Umschlag. Der Umschlag gleitet leichtfüßig aus dem Bild. Zurück kommt ein leeres Blatt mit einem warm leuchtenden Häkchen, das Klaro kurz hochhält.",
+        "bild": "Kuno legt das leere Blatt in einen schwebenden hellen Umschlag. Der Umschlag gleitet leichtfüßig aus dem Bild. Zurück kommt ein leeres Blatt mit einem warm leuchtenden Häkchen, das Kuno kurz hochhält.",
         "kamera": "Statisch, kurzer Whip-Pan mit der Kapsel",
         "texteinblendung": {
           "text": "4 · Anmelden und Gebühr zahlen",
           "position": "unteres Drittel",
           "zeitpunkt_sek": 37.5
         },
-        "higgsfield_prompt": "[KLARO_BASE] --- SHOT: medium shot, Klaro places the blank sheet into a floating pale envelope; the envelope glides lightly out of frame and a blank sheet with a warmly glowing check mark returns. He holds it up briefly, satisfied and reassuring. --- SET: [STAGE_BASE] Vertical 9:16.",
+        "higgsfield_prompt": "[KUNO_BASE] --- SHOT: medium shot, Kuno places the blank sheet into a floating pale envelope; the envelope glides lightly out of frame and a blank sheet with a warmly glowing check mark returns. He holds it up briefly, satisfied and reassuring. --- SET: [STAGE_BASE] Vertical 9:16.",
         "fachpruefung_offen": [
           "Keine Gebührenhöhe nennen – regional unterschiedlich.",
           "Begriff 'Gewerbeschein' vs. 'Anmeldebestätigung' redaktionell festlegen."
@@ -171,14 +174,14 @@
         "bis_sek": 56,
         "sprechertext": "Und jetzt kommt der Teil, den kaum jemand erwartet: Mit dieser einen Anmeldung erfahren gleich mehrere Stellen von dir. Finanzamt, Kammer, Berufsgenossenschaft.",
         "emotion": "überrascht-aufklärend, Augenbrauen hoch",
-        "bild": "Halbtotale. Das Blatt vervielfältigt sich mit einem weichen Impuls in vier gleiche helle Karten, die zu vier kleinen leeren Symbolkacheln fliegen. Jede Kachel leuchtet nacheinander warm auf. Klaro schaut mit hoch.",
+        "bild": "Halbtotale. Das Blatt vervielfältigt sich mit einem weichen Impuls in vier gleiche helle Karten, die zu vier kleinen leeren Symbolkacheln fliegen. Jede Kachel leuchtet nacheinander warm auf. Kuno schaut mit hoch.",
         "kamera": "Langsamer Rückzug in die Totale",
         "texteinblendung": {
           "text": "5 · Wer erfährt sonst noch davon?",
           "position": "unteres Drittel",
           "zeitpunkt_sek": 46.5
         },
-        "higgsfield_prompt": "[KLARO_BASE] --- SHOT: wide-medium shot, the sheet multiplies with a soft pulse into four identical pale cards that fly out to four small blank symbol tiles; each tile lights up warmly one after another. Klaro looks up with the viewer, eyebrows raised, revealing something surprising. Slow pull-back. --- SET: [STAGE_BASE] Vertical 9:16.",
+        "higgsfield_prompt": "[KUNO_BASE] --- SHOT: wide-medium shot, the sheet multiplies with a soft pulse into four identical pale cards that fly out to four small blank symbol tiles; each tile lights up warmly one after another. Kuno looks up with the viewer, eyebrows raised, revealing something surprising. Slow pull-back. --- SET: [STAGE_BASE] Vertical 9:16.",
         "fachpruefung_offen": [
           "Welche Stellen im Clip genannt werden dürfen, gegen die geprüfte Quelle abgleichen. Formulierung bewusst ohne 'automatisch' oder 'immer'."
         ]
@@ -190,14 +193,14 @@
         "bis_sek": 60,
         "sprechertext": "Die vollständige Anleitung mit allen Schritten findest du im Portal.",
         "emotion": "freundlich abschließend",
-        "bild": "Klaro hält das Tablet leicht in die Kamera. Auf dem Display eine leere Liste mit Häkchen-Kästchen. Er nickt einmal.",
+        "bild": "Kuno hält das Tablet leicht in die Kamera. Auf dem Display eine leere Liste mit Häkchen-Kästchen. Er nickt einmal.",
         "kamera": "Statische Nahaufnahme",
         "texteinblendung": {
           "text": "Vollständige Anleitung im Portal",
           "position": "unteres Drittel",
           "zeitpunkt_sek": 56.5
         },
-        "higgsfield_prompt": "[KLARO_BASE] --- SHOT: close-medium shot, Klaro tilts his tablet slightly towards camera showing a blank checklist with empty tick boxes and no writing, nods once, friendly and conclusive. Static. --- SET: [STAGE_BASE] Vertical 9:16.",
+        "higgsfield_prompt": "[KUNO_BASE] --- SHOT: close-medium shot, Kuno tilts his tablet slightly towards camera showing a blank checklist with empty tick boxes and no writing, nods once, friendly and conclusive. Static. --- SET: [STAGE_BASE] Vertical 9:16.",
         "fachpruefung_offen": []
       }
     ],
@@ -316,14 +319,14 @@
             "bis_sek": 13,
             "sprechertext": "Ein Gewerbe anzumelden dauert oft weniger als eine halbe Stunde. Was davor und danach passiert, kostet die meisten Leute deutlich mehr Zeit. Genau darum geht es hier.",
             "emotion": "ruhig, souverän",
-            "bild": "Klaro steht frei auf hellem Grund. Die Kamera fährt langsam zurück; um ihn herum schweben in weitem Abstand einige sehr einfache helle Formen.",
+            "bild": "Kuno steht frei auf hellem Grund. Die Kamera fährt langsam zurück; um ihn herum schweben in weitem Abstand einige sehr einfache helle Formen.",
             "kamera": "Langsame Rückfahrt von der Halbtotale in die Totale",
             "texteinblendung": {
               "text": "Gewerbe anmelden – die vollständige Anleitung",
               "position": "Mitte",
               "zeitpunkt_sek": 3.8
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: Klaro stands free on a bright ground; the camera slowly dollies back and a few very simple pale shapes float around him at a wide distance. Calm, self-assured. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: Kuno stands free on a bright ground; the camera slowly dollies back and a few very simple pale shapes float around him at a wide distance. Calm, self-assured. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": [
               "Zeitangabe 'weniger als eine halbe Stunde' streichen oder belegen."
             ]
@@ -334,14 +337,14 @@
             "bis_sek": 27,
             "sprechertext": "Ich zeige dir in sieben Schritten, wie die Anmeldung wirklich läuft – und welche Fehler am häufigsten passieren. Eins vorweg: Das ist Orientierung, keine Rechts- oder Steuerberatung. Dein Einzelfall gehört zu einer Fachperson.",
             "emotion": "freundlich, klar, ohne erhobenen Zeigefinger",
-            "bild": "Hinter Klaro erscheinen sieben kleine helle Kacheln in einer lockeren Reihe, alle leer. Er spricht direkt in die Kamera.",
+            "bild": "Hinter Kuno erscheinen sieben kleine helle Kacheln in einer lockeren Reihe, alle leer. Er spricht direkt in die Kamera.",
             "kamera": "Statische Halbtotale",
             "texteinblendung": {
               "text": "Orientierung, keine Rechts- oder Steuerberatung",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 17
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: seven small pale tiles appear behind Klaro in a loose row, all completely blank; he speaks directly into camera, friendly and clear. Static medium shot. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: seven small pale tiles appear behind Kuno in a loose row, all completely blank; he speaks directly into camera, friendly and clear. Static medium shot. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": []
           }
         ]
@@ -358,14 +361,14 @@
             "bis_sek": 44,
             "sprechertext": "Nicht jede selbstständige Arbeit ist ein Gewerbe. Daneben gibt es die freien Berufe – und die melden sich nicht beim Gewerbeamt an. Diese Weiche steht ganz am Anfang, und wer sie falsch nimmt, korrigiert später mühsam.",
             "emotion": "erklärend, ruhig",
-            "bild": "Klaro steht zwischen den zwei Pfeilen aus dem Kurzvideo. Beide Schildchen leer.",
+            "bild": "Kuno steht zwischen den zwei Pfeilen aus dem Kurzvideo. Beide Schildchen leer.",
             "kamera": "Statisch, langsamer Push-in",
             "texteinblendung": {
               "text": "Kapitel 1 · Gewerbe oder freier Beruf?",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 31
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: Klaro stands between the two pale ground arrows from the short video, both label cards blank, explaining calmly to camera. Slow push-in. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: Kuno stands between the two pale ground arrows from the short video, both label cards blank, explaining calmly to camera. Slow push-in. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": [
               "Abgrenzung Gewerbe / freier Beruf nur allgemein beschreiben, keine Katalogaufzählung."
             ]
@@ -376,14 +379,14 @@
             "bis_sek": 61,
             "sprechertext": "Zwei Beispiele. Tom verkauft Deko über einen Onlineshop. Er handelt mit Waren – das ist typischerweise ein Gewerbe. Anna arbeitet selbstständig in einem Bereich, der zu den freien Berufen zählen kann. Sie muss das klären, bevor sie irgendwo hingeht.",
             "emotion": "anschaulich, zugewandt",
-            "bild": "Zwei Objektgruppen schweben nebeneinander ein: links ein Versandkarton mit Laptop, rechts ein Skizzenblock mit Stift. Klaro deutet nacheinander darauf. Keine zusätzlichen Figuren.",
+            "bild": "Zwei Objektgruppen schweben nebeneinander ein: links ein Versandkarton mit Laptop, rechts ein Skizzenblock mit Stift. Kuno deutet nacheinander darauf. Keine zusätzlichen Figuren.",
             "kamera": "Leichter Schwenk von links nach rechts über den Tresen",
             "texteinblendung": {
               "text": "Beispiel: Tom · Onlineshop | Beispiel: Anna · prüfen lassen",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 48
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: two object groups float in side by side: left a shipping box with a laptop, right a sketchpad with a pen. Klaro points at each in turn, vivid and warm. No additional characters. Slight pan left to right. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: two object groups float in side by side: left a shipping box with a laptop, right a sketchpad with a pen. Kuno points at each in turn, vivid and warm. No additional characters. Slight pan left to right. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": [
               "Beispiele als erfunden kennzeichnen; Einordnung von Anna bewusst offen lassen."
             ]
@@ -394,14 +397,14 @@
             "bis_sek": 73,
             "sprechertext": "Die Einordnung entscheidet nicht dein Gefühl, sondern die Art deiner Tätigkeit. Im Zweifel fragst du beim Finanzamt oder bei einer Steuerberatung nach – vorher, nicht hinterher.",
             "emotion": "ernst, aber freundlich",
-            "bild": "Klaro hebt beide Hände in einer offenen Geste. Einer der beiden Pfeile verblasst leise.",
+            "bild": "Kuno hebt beide Hände in einer offenen Geste. Einer der beiden Pfeile verblasst leise.",
             "kamera": "Statische Halbnahe",
             "texteinblendung": {
               "text": "Im Zweifel vorher klären lassen",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 64.6
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: Klaro raises both hands in an open gesture; one of the two ground arrows quietly fades away. Serious but friendly. Static medium close-up. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: Kuno raises both hands in an open gesture; one of the two ground arrows quietly fades away. Serious but friendly. Static medium close-up. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": []
           }
         ]
@@ -418,14 +421,14 @@
             "bis_sek": 88,
             "sprechertext": "Ein verbreiteter Irrtum: Nebenberuflich heißt nicht anmeldefrei. Auch wenn du nur abends und am Wochenende arbeitest, kann die Anmeldung nötig sein. Was sich unterscheidet, ist nicht das Ob, sondern was daran hängt.",
             "emotion": "aufklärend",
-            "bild": "Eine sehr leichte, helle Waage schwebt neben Klaro. Auf der einen Schale eine kleine Tasche, auf der anderen ein Notizblock.",
+            "bild": "Eine sehr leichte, helle Waage schwebt neben Kuno. Auf der einen Schale eine kleine Tasche, auf der anderen ein Notizblock.",
             "kamera": "Statisch",
             "texteinblendung": {
               "text": "Kapitel 2 · Haupt- oder Nebengewerbe",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 77
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: a very light, pale balance scale floats beside Klaro, a small bag on one pan and a notepad on the other. He explains, clarifying. Static. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: a very light, pale balance scale floats beside Kuno, a small bag on one pan and a notepad on the other. He explains, clarifying. Static. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": [
               "Aussage 'kann die Anmeldung nötig sein' beibehalten, nicht verschärfen."
             ]
@@ -443,7 +446,7 @@
               "position": "unteres Drittel",
               "zeitpunkt_sek": 92
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: three objects float in one after another: a stapled sheet with no printing, a blank card in credit-card format, an orange exclamation mark. Klaro gestures to each. Matter-of-fact, careful. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: three objects float in one after another: a stapled sheet with no printing, a blank card in credit-card format, an orange exclamation mark. Kuno gestures to each. Matter-of-fact, careful. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": [
               "Aussagen zu Anzeige- und Genehmigungspflicht sowie Versicherungsstatus vollständig durch Fachprüfung belegen."
             ]
@@ -462,14 +465,14 @@
             "bis_sek": 125,
             "sprechertext": "Zuständig ist die Gemeinde, in der dein Betrieb sitzt. Nicht das Land, nicht der Bund – deine Stadt oder deine Gemeinde. Und weil jede Kommune ihr eigenes Verfahren hat, unterscheiden sich Ablauf und Gebühr von Ort zu Ort.",
             "emotion": "klärend",
-            "bild": "Mehrere helle Kartenkacheln schweben in lockerer Anordnung. Klaro tippt auf dem Tablet, eine Kachel nach der anderen hellt kurz auf, dann bleibt eine warm erleuchtet.",
-            "kamera": "Langsamer Schwenk über die Wand, endet auf Klaro",
+            "bild": "Mehrere helle Kartenkacheln schweben in lockerer Anordnung. Kuno tippt auf dem Tablet, eine Kachel nach der anderen hellt kurz auf, dann bleibt eine warm erleuchtet.",
+            "kamera": "Langsamer Schwenk über die Wand, endet auf Kuno",
             "texteinblendung": {
               "text": "Kapitel 3 · Zuständig ist deine Gemeinde",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 112
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: several pale map tiles float in a loose arrangement; Klaro taps his tablet, tiles brighten one after another, then one stays warmly lit. Slow pan across them ending on Klaro. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: several pale map tiles float in a loose arrangement; Kuno taps his tablet, tiles brighten one after another, then one stays warmly lit. Slow pan across them ending on Kuno. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": [
               "Zuständigkeit am Betriebssitz durch Fachprüfung bestätigen."
             ]
@@ -480,14 +483,14 @@
             "bis_sek": 142,
             "sprechertext": "Praktisch: Suche online nach dem Namen deiner Stadt und dem Wort Gewerbeanmeldung. Viele Kommunen bieten das komplett digital an. Auf derselben Seite steht meist, welche Unterlagen verlangt werden – und das ist die Liste, die für dich zählt.",
             "emotion": "hilfsbereit, konkret",
-            "bild": "Nahaufnahme des Tablets in Klaros Hand: eine leere Suchleiste, darunter leere Ergebniszeilen. Danach zurück auf Klaro.",
+            "bild": "Nahaufnahme des Tablets in Kunos Hand: eine leere Suchleiste, darunter leere Ergebniszeilen. Danach zurück auf Kuno.",
             "kamera": "Nahaufnahme Tablet, dann Schnitt auf Halbnahe",
             "texteinblendung": {
               "text": "\"[Deine Stadt] + Gewerbeanmeldung\"",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 129
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: close-up of the tablet in Klaro's hand showing an empty search bar and blank result rows with no text at all, then cut back to a medium close-up of Klaro, helpful and concrete. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: close-up of the tablet in Kuno's hand showing an empty search bar and blank result rows with no text at all, then cut back to a medium close-up of Kuno, helpful and concrete. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": []
           }
         ]
@@ -504,14 +507,14 @@
             "bis_sek": 154,
             "sprechertext": "Jetzt kommt das Feld, an dem es am häufigsten hakt: die Beschreibung deiner Tätigkeit. Sie klingt nach Formsache und entscheidet trotzdem darüber, ob dein Antrag durchgeht.",
             "emotion": "aufmerksam machend",
-            "bild": "Klaro hält ein leeres Formularblatt hoch. Ein orangefarbener Rahmen legt sich um eine einzelne leere Zeile darauf.",
+            "bild": "Kuno hält ein leeres Formularblatt hoch. Ein orangefarbener Rahmen legt sich um eine einzelne leere Zeile darauf.",
             "kamera": "Statische Halbnahe auf den Tresen",
             "texteinblendung": {
               "text": "Kapitel 4 · Tätigkeit beschreiben",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 145.6
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: Klaro holds up a blank form; an orange frame settles around one single empty line on it, drawing attention. Static medium shot. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: Kuno holds up a blank form; an orange frame settles around one single empty line on it, drawing attention. Static medium shot. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": []
           },
           {
@@ -520,14 +523,14 @@
             "bis_sek": 171,
             "sprechertext": "Zu vage ist schlecht. „Dienstleistungen aller Art\" sagt niemandem etwas und kommt oft zurück. Zu eng ist aber genauso unpraktisch: Wenn du nur „Erstellung von Webseiten\" schreibst und ein halbes Jahr später auch fotografierst, musst du ändern lassen.",
             "emotion": "erklärend, mit trockenem Humor",
-            "bild": "Zwei leere Papierstreifen schweben nebeneinander. Der linke schrumpft zu einem winzigen Fetzen, der rechte wird zu einem sehr schmalen Band. Klaro schaut skeptisch.",
+            "bild": "Zwei leere Papierstreifen schweben nebeneinander. Der linke schrumpft zu einem winzigen Fetzen, der rechte wird zu einem sehr schmalen Band. Kuno schaut skeptisch.",
             "kamera": "Statisch",
             "texteinblendung": {
               "text": "zu vage ✕   ·   zu eng ✕",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 158
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: two blank paper strips float side by side; the left shrinks to a tiny scrap, the right narrows into a very thin band. Klaro looks sceptical, dry humour. Static. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: two blank paper strips float side by side; the left shrinks to a tiny scrap, the right narrows into a very thin band. Kuno looks sceptical, dry humour. Static. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": []
           },
           {
@@ -536,14 +539,14 @@
             "bis_sek": 183,
             "sprechertext": "Gut ist eine Beschreibung, die erkennbar macht, was du tust, und dir trotzdem Luft lässt. Zum Beispiel: Erstellung und Pflege von Webseiten sowie Grafik- und Fotografiedienstleistungen.",
             "emotion": "bestätigend",
-            "bild": "Ein dritter Papierstreifen erscheint in ruhiger, guter Breite und legt sich zwischen die beiden anderen. Ein warmes Häkchen erscheint daneben. Klaro nickt.",
+            "bild": "Ein dritter Papierstreifen erscheint in ruhiger, guter Breite und legt sich zwischen die beiden anderen. Ein warmes Häkchen erscheint daneben. Kuno nickt.",
             "kamera": "Statisch, leichter Push-in",
             "texteinblendung": {
               "text": "\"Erstellung und Pflege von Webseiten sowie Grafik- und Fotografiedienstleistungen\"",
               "position": "Mitte",
               "zeitpunkt_sek": 174.6
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: a third blank paper strip appears at a good calm width and settles between the other two; a warm check mark appears beside it. Klaro nods, affirming. Slight push-in. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: a third blank paper strip appears at a good calm width and settles between the other two; a warm check mark appears beside it. Kuno nods, affirming. Slight push-in. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": [
               "Musterformulierung von der Fachprüfung freigeben lassen."
             ]
@@ -562,14 +565,14 @@
             "bis_sek": 203,
             "sprechertext": "Das Formular selbst ist kürzer, als die meisten erwarten. Es fragt: wer du bist, wo dein Betrieb sitzt, wann du anfängst, ob du das haupt- oder nebenberuflich machst, was du genau tust, in welcher Rechtsform du arbeitest – und ob noch jemand mit dabei ist.",
             "emotion": "beruhigend, führend",
-            "bild": "Ein großes leeres Formularblatt schwebt frontal. Nacheinander leuchten sieben leere Zeilen warm auf, während Klaro sie aufzählt.",
+            "bild": "Ein großes leeres Formularblatt schwebt frontal. Nacheinander leuchten sieben leere Zeilen warm auf, während Kuno sie aufzählt.",
             "kamera": "Frontal statisch, Zeilen leuchten auf Stichwort",
             "texteinblendung": {
               "text": "Kapitel 5 · Das Formular Zeile für Zeile",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 187
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: a large blank form floats frontally; seven empty ruled lines light up warmly one after another while Klaro counts them off, reassuring and guiding. Static frontal. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: a large blank form floats frontally; seven empty ruled lines light up warmly one after another while Kuno counts them off, reassuring and guiding. Static frontal. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": [
               "Feldliste gegen das aktuelle bundeseinheitliche Formular abgleichen."
             ]
@@ -587,7 +590,7 @@
               "position": "unteres Drittel",
               "zeitpunkt_sek": 207
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: several blank document folders float in loosely, one bearing a small orange seal. Klaro beside them, careful. Slow lateral move. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: several blank document folders float in loosely, one bearing a small orange seal. Kuno beside them, careful. Slow lateral move. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": [
               "Erlaubnispflichtige Tätigkeiten nicht aufzählen, nur als Prüffrage benennen."
             ]
@@ -598,14 +601,14 @@
             "bis_sek": 237,
             "sprechertext": "Dann unterschreibst du, zahlst die Gebühr deiner Kommune und bekommst deine Anmeldebestätigung – den Gewerbeschein. Scanne ihn dir gleich ein und leg ihn digital ab. Du wirst ihn öfter brauchen, als dir lieb ist: bei der Bank, bei Lieferanten, bei Kammern.",
             "emotion": "abschließend, praktisch",
-            "bild": "Klaro legt das Formular in den hellen Umschlag, der aus dem Bild gleitet. Ein leeres Blatt mit warmem Häkchen kommt zurück; er fotografiert es mit dem Tablet.",
+            "bild": "Kuno legt das Formular in den hellen Umschlag, der aus dem Bild gleitet. Ein leeres Blatt mit warmem Häkchen kommt zurück; er fotografiert es mit dem Tablet.",
             "kamera": "Statisch, kurzer Whip-Pan mit der Kapsel",
             "texteinblendung": {
               "text": "Gewerbeschein sofort digitalisieren",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 223
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: Klaro places the form into the pale envelope which glides out of frame; a blank sheet with a warm check mark returns and he photographs it with his tablet. Practical, conclusive. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: Kuno places the form into the pale envelope which glides out of frame; a blank sheet with a warm check mark returns and he photographs it with his tablet. Practical, conclusive. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": [
               "Keine Gebührenhöhe nennen."
             ]
@@ -624,14 +627,14 @@
             "bis_sek": 256,
             "sprechertext": "Und jetzt der Teil, den fast alle unterschätzen. Deine Anmeldung bleibt nicht beim Gewerbeamt. Von dort werden weitere Stellen über dich informiert. Deshalb kommt in den nächsten Wochen Post, mit der du nicht gerechnet hast. Das hier ist kein Endpunkt, sondern ein Startsignal.",
             "emotion": "aufdeckend, mit Nachdruck",
-            "bild": "Halbtotale. Das Blatt vervielfältigt sich mit weichem Impuls in vier helle Karten, die in verschiedene Richtungen davonschweben. Klaro steht ruhig darunter.",
+            "bild": "Halbtotale. Das Blatt vervielfältigt sich mit weichem Impuls in vier helle Karten, die in verschiedene Richtungen davonschweben. Kuno steht ruhig darunter.",
             "kamera": "Langsame Rückfahrt in die Totale",
             "texteinblendung": {
               "text": "Kapitel 6 · Eine Anmeldung, mehrere Empfänger",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 241
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: wide-medium shot, the sheet multiplies with a soft pulse into four pale cards drifting off in different directions; Klaro stands calmly beneath. Revealing, emphatic. Slow pull-back. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: wide-medium shot, the sheet multiplies with a soft pulse into four pale cards drifting off in different directions; Kuno stands calmly beneath. Revealing, emphatic. Slow pull-back. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": [
               "Welche Stellen benachrichtigt werden, exakt gegen die geprüfte Quelle formulieren."
             ]
@@ -642,14 +645,14 @@
             "bis_sek": 275,
             "sprechertext": "Das Finanzamt meldet sich wegen der steuerlichen Erfassung. Je nach Tätigkeit kommen Kammer und Berufsgenossenschaft dazu. Und einiges musst du selbst anstoßen: die Krankenkasse informieren, deine Versicherungen klären, ein Geschäftskonto und eine Buchhaltung aufsetzen – und dich damit beschäftigen, wie eine korrekte Rechnung aussieht.",
             "emotion": "strukturiert, ruhig",
-            "bild": "Vier leere Symbolkacheln leuchten nacheinander auf. Danach erscheinen rechts davon drei weitere leere Kacheln als eigene Gruppe. Klaro deutet zwischen den beiden Gruppen hin und her.",
+            "bild": "Vier leere Symbolkacheln leuchten nacheinander auf. Danach erscheinen rechts davon drei weitere leere Kacheln als eigene Gruppe. Kuno deutet zwischen den beiden Gruppen hin und her.",
             "kamera": "Statisch, Aufleuchten auf Stichwort",
             "texteinblendung": {
               "text": "Kommt auf dich zu · Musst du selbst anstoßen",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 260
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: four blank symbol tiles light up one after another; then three further blank tiles appear to the right as a separate group. Klaro gestures between the two groups, structured and calm. Static. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: four blank symbol tiles light up one after another; then three further blank tiles appear to the right as a separate group. Kuno gestures between the two groups, structured and calm. Static. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": [
               "Reihenfolge und Zuständigkeiten belegen; keine Fristen nennen ohne Beleg."
             ]
@@ -660,14 +663,14 @@
             "bis_sek": 294,
             "sprechertext": "Eins noch, weil es fast jeden trifft. Teile der Gewerbedaten sind öffentlich. Deshalb kommen kurz nach der Anmeldung oft Schreiben, die aussehen wie Rechnungen einer Behörde – für irgendwelche Register-Einträge. Das sind häufig keine Rechnungen, sondern Angebote. Lies genau, bevor du zahlst.",
             "emotion": "warnend, aber gelassen",
-            "bild": "Ein Brief mit einem auffälligen orangefarbenen Stempelfleck schwebt in Klaros Hand. Er dreht ihn um, hebt eine Augenbraue und schiebt ihn beiseite.",
+            "bild": "Ein Brief mit einem auffälligen orangefarbenen Stempelfleck schwebt in Kunos Hand. Er dreht ihn um, hebt eine Augenbraue und schiebt ihn beiseite.",
             "kamera": "Halbnahe, statisch",
             "texteinblendung": {
               "text": "Vorsicht: Angebot ist keine Rechnung",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 279
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: a letter with a conspicuous orange stamp mark floats into Klaro's hand; he turns it over, raises an eyebrow and pushes it aside. Warning but relaxed. No readable lettering anywhere. Static medium close-up. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: a letter with a conspicuous orange stamp mark floats into Kuno's hand; he turns it over, raises an eyebrow and pushes it aside. Warning but relaxed. No readable lettering anywhere. Static medium close-up. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": [
               "Formulierung 'in vielen Fällen keine Rechnungen, sondern Angebote' rechtlich absichern."
             ]
@@ -686,14 +689,14 @@
             "bis_sek": 304,
             "sprechertext": "Zum Schluss die Fehler, die am häufigsten passieren. Keiner davon ist dumm – die meisten passieren, weil niemand vorher etwas gesagt hat.",
             "emotion": "verständnisvoll",
-            "bild": "Sieben kleine helle Kacheln schweben locker um Klaro herum, alle leer.",
+            "bild": "Sieben kleine helle Kacheln schweben locker um Kuno herum, alle leer.",
             "kamera": "Statische Totale",
             "texteinblendung": {
               "text": "Kapitel 7 · Die sieben häufigsten Fehler",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 297.1
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: seven small pale tiles float loosely around Klaro, all blank; understanding expression. Static wide-medium. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: seven small pale tiles float loosely around Kuno, all blank; understanding expression. Static wide-medium. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": []
           },
           {
@@ -702,14 +705,14 @@
             "bis_sek": 336,
             "sprechertext": "Erstens: Gewerbe und freien Beruf verwechseln. Zweitens: die Tätigkeit zu ungenau beschreiben. Drittens: eine nötige Erlaubnis übersehen. Viertens: die steuerliche Erfassung liegen lassen. Fünftens: keine Rücklage für Steuern bilden. Sechstens: privates und geschäftliches Geld vermischen. Und siebtens: Rechnungen ohne die Pflichtangaben schreiben.",
             "emotion": "zügig, klar, ohne Drama",
-            "bild": "Klaro zählt an der Hand ab. Bei jedem Punkt bekommt eine der sieben Kacheln ein warmes Häkchen und rückt leicht nach hinten.",
+            "bild": "Kuno zählt an der Hand ab. Bei jedem Punkt bekommt eine der sieben Kacheln ein warmes Häkchen und rückt leicht nach hinten.",
             "kamera": "Halbnahe, statisch, Schnitte auf den Takt",
             "texteinblendung": {
               "text": "1–7 (Liste, in der Montage aufbauend eingeblendet)",
               "position": "rechte Bildhälfte",
               "zeitpunkt_sek": 308
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: Klaro counts on his fingers; with each point one of the seven tiles receives a warm check mark and drifts slightly back. Brisk, clear, no drama. Static medium close-up, composed with generous empty space on the right half of frame for a caption list added in post. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: Kuno counts on his fingers; with each point one of the seven tiles receives a warm check mark and drifts slightly back. Brisk, clear, no drama. Static medium close-up, composed with generous empty space on the right half of frame for a caption list added in post. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": [
               "Fehler 5 und 7 ohne konkrete Prozentsätze oder Pflichtangaben-Aufzählung belassen; Details gehören in die Folgeepisode."
             ]
@@ -728,14 +731,14 @@
             "bis_sek": 356,
             "sprechertext": "Dein Gewerbe ist angemeldet. Dein Unternehmen fängt jetzt erst an. Der nächste Brief, der kommt, ist der Fragebogen zur steuerlichen Erfassung – und darin steht die vielleicht teuerste Zahl, die du in deinem ersten Jahr eintragen wirst. Die schauen wir uns als Nächstes gemeinsam an.",
             "emotion": "warm, vorausblickend",
-            "bild": "Klaro geht ein paar Schritte auf die Kamera zu. Hinter ihm schwebt eine einzelne neue helle Kachel ein und leuchtet warm.",
+            "bild": "Kuno geht ein paar Schritte auf die Kamera zu. Hinter ihm schwebt eine einzelne neue helle Kachel ein und leuchtet warm.",
             "kamera": "Langsamer Push-in, endet in der Halbnahen",
             "texteinblendung": {
               "text": "Nächste Folge: Fragebogen zur steuerlichen Erfassung",
               "position": "unteres Drittel",
               "zeitpunkt_sek": 340
             },
-            "higgsfield_prompt": "[KLARO_BASE] --- SHOT: Klaro takes a few steps towards camera; behind him a single new pale tile floats in and glows warmly. Warm, forward-looking. Slow push-in ending in a medium close-up. --- SET: [STAGE_BASE] Widescreen 16:9.",
+            "higgsfield_prompt": "[KUNO_BASE] --- SHOT: Kuno takes a few steps towards camera; behind him a single new pale tile floats in and glows warmly. Warm, forward-looking. Slow push-in ending in a medium close-up. --- SET: [STAGE_BASE] Widescreen 16:9.",
             "fachpruefung_offen": []
           }
         ]
@@ -863,7 +866,7 @@
     "slug": "gewerbe-anmelden",
     "reihe": "Gründen und Selbstständigkeit",
     "meta_description": "Wie du in Deutschland ein Gewerbe anmeldest: Gewerbe oder freier Beruf, zuständiges Amt, Unterlagen, Tätigkeitsbeschreibung, Gebühr – und was direkt danach auf dich zukommt. Mit Checkliste und Wissenstest.",
-    "teaser": "Die Anmeldung selbst ist schnell erledigt. Der Unterschied liegt darin, was du vorher klärst und was du danach nicht vergisst. Klaro führt dich in sieben Schritten durch beides.",
+    "teaser": "Die Anmeldung selbst ist schnell erledigt. Der Unterschied liegt darin, was du vorher klärst und was du danach nicht vergisst. Kuno führt dich in sieben Schritten durch beides.",
     "inhalte": [
       "Kostenloses Kurzvideo, 60 Sekunden",
       "Premiumvideo, rund 5 Minuten",
@@ -885,22 +888,22 @@
   },
   "social": {
     "tiktok": {
-      "text": "Gewerbe anmelden dauert oft keine halbe Stunde. Der Teil, den keiner erwartet, kommt danach: Mit dieser einen Anmeldung erfahren gleich mehrere Stellen von dir. Klaro erklärt die 5 Schritte.",
+      "text": "Gewerbe anmelden dauert oft keine halbe Stunde. Der Teil, den keiner erwartet, kommt danach: Mit dieser einen Anmeldung erfahren gleich mehrere Stellen von dir. Kuno erklärt die 5 Schritte.",
       "hinweis": "Kein Link im Text, Link in der Bio. Keine Abo-Aufforderung im Video."
     },
     "instagram": {
-      "text": "Du willst dich selbstständig machen und weißt nicht, wo du anfängst?\n\nKlaro geht die Gewerbeanmeldung in 5 Schritten durch – und erklärt den Teil, den fast alle unterschätzen: Was nach der Anmeldung passiert.\n\nDie vollständige Anleitung mit Checkliste findest du im Portal. Link in der Bio.\n\nAllgemeine Orientierung, keine Rechts- oder Steuerberatung."
+      "text": "Du willst dich selbstständig machen und weißt nicht, wo du anfängst?\n\nKuno geht die Gewerbeanmeldung in 5 Schritten durch – und erklärt den Teil, den fast alle unterschätzen: Was nach der Anmeldung passiert.\n\nDie vollständige Anleitung mit Checkliste findest du im Portal. Link in der Bio.\n\nAllgemeine Orientierung, keine Rechts- oder Steuerberatung."
     },
     "youtube_shorts": {
       "titel": "Gewerbe anmelden – in 60 Sekunden erklärt",
-      "text": "Gewerbe oder freier Beruf? Welches Amt? Welche Unterlagen? Und was kommt danach? Klaro erklärt die Gewerbeanmeldung in 60 Sekunden. Die vollständige Anleitung mit Checkliste gibt es im Portal."
+      "text": "Gewerbe oder freier Beruf? Welches Amt? Welche Unterlagen? Und was kommt danach? Kuno erklärt die Gewerbeanmeldung in 60 Sekunden. Die vollständige Anleitung mit Checkliste gibt es im Portal."
     },
     "hashtags": [
       "#gewerbeanmeldung",
       "#selbstständigmachen",
       "#existenzgründung",
       "#nebengewerbe",
-      "#klaroerklärt"
+      "#kunoerklärt"
     ]
   },
   "quellen": {
@@ -967,7 +970,7 @@
   },
   "produktion": {
     "sprecher": {
-      "rolle": "Klaro",
+      "rolle": "Kuno",
       "tempo_woerter_pro_sek": 2.5,
       "haltung": "ruhig, freundlich, nie gehetzt; Betonung auf Verben, nicht auf Fachbegriffen",
       "hinweis": "Die Stimme muss über alle Folgen identisch bleiben. Bei synthetischer Stimme eine dauerhaft lizenzierte Stimme wählen und die Kennzeichnung im Abspann setzen."
@@ -987,7 +990,7 @@
     ]
   },
   "printable": {
-    "titel": "Gründer-Starterpaket",
+    "titel": "Kuno Starterpaket — Gewerbe anmelden",
     "linie": "B",
     "linie_bezeichnung": "Alltag",
     "preis_brutto_eur": 4.9,
@@ -1076,11 +1079,11 @@
   ],
   "bildwelt": {
     "name": "Hell und aufgeräumt",
-    "beschreibung": "Kein Ort, keine Architektur, keine Kulisse. Klaro steht frei auf warmem Off-White – genau wie auf dem Model Sheet. Objekte fliegen ein, erklären ihre Sache und verschwinden wieder. Freundlich, modern, ruhig. Wer zuschaut, soll sich nicht in einer Welt zurechtfinden müssen, sondern eine Sache verstehen.",
+    "beschreibung": "Kein Ort, keine Architektur, keine Kulisse. Kuno steht frei auf warmem Off-White – genau wie auf dem Model Sheet. Objekte fliegen ein, erklären ihre Sache und verschwinden wieder. Freundlich, modern, ruhig. Wer zuschaut, soll sich nicht in einer Welt zurechtfinden müssen, sondern eine Sache verstehen.",
     "objekt_bibliothek": [
       {
         "name": "Der freie Raum",
-        "funktion": "Klaro allein auf hellem Grund. Standard für die direkte Ansprache."
+        "funktion": "Kuno allein auf hellem Grund. Standard für die direkte Ansprache."
       },
       {
         "name": "Schwebende Objekte",
@@ -1092,7 +1095,7 @@
       },
       {
         "name": "Das Tablet als Fenster",
-        "funktion": "Klaro zeigt etwas auf dem Tablet, die Kamera geht nah heran. Für Suchwege und Formulare."
+        "funktion": "Kuno zeigt etwas auf dem Tablet, die Kamera geht nah heran. Für Suchwege und Formulare."
       },
       {
         "name": "Der Zeitstrahl",
@@ -1110,7 +1113,7 @@
       "neutral": "#D8DAD6",
       "tinte": "#191D1B"
     },
-    "farbregel": "Nur Klaros Petrol und Orange sind Farbe. Alles andere ist helles Neutralgrau. Orange markiert das, worauf es in der Szene ankommt – sonst nichts.",
+    "farbregel": "Nur Kunos Petrol und Orange sind Farbe. Alles andere ist helles Neutralgrau. Orange markiert das, worauf es in der Szene ankommt – sonst nichts.",
     "regel_schilder": "Alle Schilder, Formulare, Ausweise und Bildschirme werden LEER gerendert. Jede Beschriftung entsteht in der Montage. KI-generierte Schrift ist unzuverlässig und in einem Behördenkontext ein Glaubwürdigkeitsrisiko.",
     "verbote": [
       "keine Architektur, keine Räume, keine Amtsflure",

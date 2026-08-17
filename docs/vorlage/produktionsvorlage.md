@@ -9,9 +9,9 @@ Thema produziert, füllt diese Vorlage aus und ändert nichts an ihrer Struktur.
 
 | Element | Herkunft | Entscheidung |
 |---|---|---|
-| Erklärfigur | Klaro, mit Model Sheet | **Übernommen.** Ersetzt die Arbeitsfigur „Doc Klar" vollständig. |
+| Erklärfigur | Model Sheet aus dem Konzeptstand ChatGPT | **Übernommen**, aber umbenannt: aus „Klaro" wird **Kuno**. Klaro ist mehrfach belegt, unter anderem im Bildungsumfeld. Ersetzt auch die frühere Arbeitsfigur „Doc Klar". |
 | Szenenstruktur Kurzvideo, Kapitelstruktur Premium | Konzeptstand ChatGPT | **Übernommen**, Timings neu gerechnet. |
-| Erzählwelt „Der Apparat" | Konzeptstand Claude | **Verworfen.** Zu düster und zu nah an der alten Serie. Ersetzt durch die helle, kulissenfreie Bildwelt aus Klaros Model Sheet. |
+| Erzählwelt „Der Apparat" | Konzeptstand Claude | **Verworfen.** Zu düster und zu nah an der alten Serie. Ersetzt durch die helle, kulissenfreie Bildwelt aus Kunos Model Sheet. |
 | Nebenfiguren (Frau Paragraf, Bote 7, Die Frist) | Konzeptstand Claude | **Gestrichen.** Ihre Funktionen übernehmen einfache Objekte: der orangefarbene Rahmen, der Umschlag mit Vervielfältigung, der Zeitstrahl. Grund unten. |
 | Unseriöse Rechnungen nach der Anmeldung | Konzeptstand Claude | **Ergänzt** als eigener Beat in Kapitel 6 und als Testfrage 5. |
 | „Die teuerste Zahl im Formular" | Konzeptstand Claude | **Ergänzt** als Abbinder-Hook auf die Folgeepisode. |
@@ -20,23 +20,23 @@ Thema produziert, füllt diese Vorlage aus und ändert nichts an ihrer Struktur.
 
 ### Warum die Nebenfiguren gestrichen wurden
 
-Jede zusätzliche Figur muss über hunderte Shots hinweg identisch aussehen. Bei Klaro rechtfertigt
+Jede zusätzliche Figur muss über hunderte Shots hinweg identisch aussehen. Bei Kuno rechtfertigt
 das Model Sheet diesen Aufwand, weil er die Marke trägt. Bei einer Sachbearbeiterin, die in einer
 Szene vorkommt, rechtfertigt er ihn nicht — dort kostet Inkonsistenz mehr, als die Figur einbringt.
 Deshalb: **ein orangefarbener Rahmen um die kritische Zeile statt einer zweiten Figur.** Dieselbe
 Regel gilt für Beispielpersonen wie Tom und Anna — sie werden gesprochen und als Objektgruppen
 gezeigt, nie als Figuren gerendert.
 
-Das ist eine Regel, keine Ausnahme für den Piloten: **Nur Klaro ist eine Figur. Alles andere ist
+Das ist eine Regel, keine Ausnahme für den Piloten: **Nur Kuno ist eine Figur. Alles andere ist
 Objekt oder Licht.**
 
 ---
 
-## 2. Figurenbibel Klaro
+## 2. Figurenbibel Kuno
 
 Der folgende Text wird bei **jeder** Szene unverändert mitgegeben. Er ist die verbindliche Fassung.
 
-> Klaro, eine sympathische männliche Erklärfigur im Alter von etwa 45 Jahren. Dunkles,
+> Kuno, eine sympathische männliche Erklärfigur im Alter von etwa 45 Jahren. Dunkles,
 > zurückgekämmtes Haar mit einer markanten silbernen Strähne, kurzer gepflegter Bart, runde
 > orangefarbene Brille, petrolfarbenes Overshirt, cremefarbenes Oberteil, dunkle Hose, orangefarbene
 > Sneaker und eine Smartwatch. Hochwertige stilisierte 3D-Animationsoptik, freundlich, kompetent,
@@ -56,7 +56,7 @@ belehrend, nie zynisch.
 
 ## 3. Bildwelt: hell und aufgeräumt
 
-**Kein Ort, keine Architektur, keine Kulisse.** Klaro steht frei auf warmem Off-White — genau wie auf
+**Kein Ort, keine Architektur, keine Kulisse.** Kuno steht frei auf warmem Off-White — genau wie auf
 seinem Model Sheet. Objekte fliegen ein, erklären ihre Sache und verschwinden wieder. Freundlich,
 modern, ruhig. Höchstens drei Dinge gleichzeitig im Bild.
 
@@ -83,12 +83,12 @@ benutzt.
 | Rolle | Wert |
 |---|---|
 | Grund (warmes Off-White) | `#F5F2EC` |
-| Petrol (Klaros Overshirt) | `#2E5A54` |
-| Signal-Orange (Klaros Brille, Hervorhebung) | `#C25508` |
+| Petrol (Kunos Overshirt) | `#2E5A54` |
+| Signal-Orange (Kunos Brille, Hervorhebung) | `#C25508` |
 | Neutralgrau (alle Objekte) | `#D8DAD6` |
 | Tinte | `#191D1B` |
 
-**Nur Klaros Petrol und Orange sind Farbe. Alles andere ist helles Neutralgrau.** Orange markiert das,
+**Nur Kunos Petrol und Orange sind Farbe. Alles andere ist helles Neutralgrau.** Orange markiert das,
 worauf es in der Szene ankommt — sonst nichts.
 
 ### Ausdrücklich nicht
@@ -166,12 +166,12 @@ Empfänger.
 
 ## 6. Prompt-Baukasten für Higgsfield
 
-Jeder Szenen-Prompt wird aus vier Bausteinen zusammengesetzt. Die Platzhalter `[KLARO_BASE]` und
+Jeder Szenen-Prompt wird aus vier Bausteinen zusammengesetzt. Die Platzhalter `[KUNO_BASE]` und
 `[STAGE_BASE]` werden in n8n vor dem Absenden ersetzt — im JSON stehen sie als Platzhalter, damit
 eine Änderung an der Figur nicht in 27 Szenen einzeln nachgezogen werden muss.
 
 ```
-[KLARO_BASE]          → figur.charakter_prompt_en
+[KUNO_BASE]          → figur.charakter_prompt_en
 --- SHOT: …           → Kameraeinstellung, Handlung, Emotion, Bewegung
 --- SET: [STAGE_BASE] → helle Bühne + Bildregel „alle Schilder leer"
 --- Format            → Vertical 9:16 (Kurzvideo) | Widescreen 16:9 (Premium)
@@ -200,7 +200,7 @@ Szenenlängen werden **gerechnet, nicht geschätzt**:
 Dauer = Wörter / 2,45 + 1,5 Sekunden
 ```
 
-2,45 Wörter pro Sekunde ist Klaros ruhiges Tempo, die 1,5 Sekunden sind Atem- und Schnittpuffer.
+2,45 Wörter pro Sekunde ist Kunos ruhiges Tempo, die 1,5 Sekunden sind Atem- und Schnittpuffer.
 Ändert sich ein Sprechertext, wird die Timeline neu gerechnet — nicht schneller gesprochen. Ein zu
 schnell gesprochenes Erklärvideo ist der häufigste Grund, warum Leute abbrechen.
 
