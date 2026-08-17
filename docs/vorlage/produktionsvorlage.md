@@ -1,0 +1,297 @@
+# Produktionsvorlage
+
+**Die feste Vorlage für alle Themen.** Aus Pilot 01 („Gewerbe anmelden") abgeleitet. Wer ein neues
+Thema produziert, füllt diese Vorlage aus und ändert nichts an ihrer Struktur.
+
+---
+
+## 1. Was aus den beiden Konzeptständen zusammengeführt wurde
+
+| Element | Herkunft | Entscheidung |
+|---|---|---|
+| Erklärfigur | Klaro, mit Model Sheet | **Übernommen.** Ersetzt die Arbeitsfigur „Doc Klar" vollständig. |
+| Szenenstruktur Kurzvideo, Kapitelstruktur Premium | Konzeptstand ChatGPT | **Übernommen**, Timings neu gerechnet. |
+| Erzählwelt „Der Apparat" | Konzeptstand Claude | **Übernommen als Set-Sprache**, nicht als Figurenensemble. |
+| Nebenfiguren (Frau Paragraf, Bote 7, Die Frist) | Konzeptstand Claude | **Reduziert.** Werden zu Requisiten und Kamerahandlungen: eine Hand am Schalter, die Rohrpostkapsel, ein aufziehender Kalender. Grund unten. |
+| Unseriöse Rechnungen nach der Anmeldung | Konzeptstand Claude | **Ergänzt** als eigener Beat in Kapitel 6 und als Testfrage 5. |
+| „Die teuerste Zahl im Formular" | Konzeptstand Claude | **Ergänzt** als Abbinder-Hook auf die Folgeepisode. |
+| Stand-Datum, Fachprüfung, Änderungslog | Konzeptstand Claude | **Übernommen** als Pflichtfelder im JSON. |
+| n8n-Pipeline, JSON-Ausgabe | Konzeptstand ChatGPT | **Übernommen**, um zwei Freigabe-Gates erweitert. |
+
+### Warum die Nebenfiguren gestrichen wurden
+
+Jede zusätzliche Figur muss über hunderte Shots hinweg identisch aussehen. Bei Klaro rechtfertigt
+das Model Sheet diesen Aufwand, weil er die Marke trägt. Bei einer Sachbearbeiterin, die in einer
+Szene vorkommt, rechtfertigt er ihn nicht — dort kostet Inkonsistenz mehr, als die Figur einbringt.
+Deshalb: **eine Hand am Schalter statt einer zweiten Figur.** Dieselbe Regel gilt für Beispielpersonen
+wie Tom und Anna — sie werden gesprochen und als Objektgruppen gezeigt, nie als Figuren gerendert.
+
+Das ist eine Regel, keine Ausnahme für den Piloten: **Nur Klaro ist eine Figur. Alles andere ist
+Requisite, Raum oder Licht.**
+
+---
+
+## 2. Figurenbibel Klaro
+
+Der folgende Text wird bei **jeder** Szene unverändert mitgegeben. Er ist die verbindliche Fassung.
+
+> Klaro, eine sympathische männliche Erklärfigur im Alter von etwa 45 Jahren. Dunkles,
+> zurückgekämmtes Haar mit einer markanten silbernen Strähne, kurzer gepflegter Bart, runde
+> orangefarbene Brille, petrolfarbenes Overshirt, cremefarbenes Oberteil, dunkle Hose, orangefarbene
+> Sneaker und eine Smartwatch. Hochwertige stilisierte 3D-Animationsoptik, freundlich, kompetent,
+> humorvoll und für erwachsene Zuschauer gestaltet. Gesicht, Kleidung, Körperbau und Farben müssen in
+> allen Szenen unverändert bleiben.
+
+An Higgsfield geht die **englische Fassung** (`figur.charakter_prompt_en` im JSON). Bildmodelle setzen
+englische Prompts erheblich stabiler um; die deutsche Fassung bleibt die Grundlage für Redaktion und
+Freigabe.
+
+**Verboten:** Ähnlichkeit zu Maestro, langer weißer Bart, Laborkittel, kindliche Umgebung.
+
+**Spielweise:** ruhige Bewegungen, eine Geste pro Aussage, direkte Ansprache in die Kamera, nie
+belehrend, nie zynisch.
+
+---
+
+## 3. Weltbibel „Der Apparat"
+
+Die Verwaltung als bewohnte Maschinenstadt: warm, altmodisch, nie stillstehend. Anträge reisen als
+Kapseln durch Messing-Rohrpost. Ämter sind Werkstätten mit Schaltern und Emailleschildern. Nichts
+darin ist böse, alles ist stur — genau das macht es erklärbar.
+
+### Set-Bibliothek
+
+Diese sechs Räume decken praktisch jedes Thema ab. Sie werden einmal gebaut und immer wieder benutzt.
+Ab Thema 2 sinken die Bildkosten deutlich, weil nichts Neues erfunden werden muss.
+
+| Set | Dramaturgische Funktion |
+|---|---|
+| **Amtsfassade** mit Rohrpostleitungen | Einstieg, Ortsbestimmung, Abbinder |
+| **Schalterhalle** mit Holztresen | Antrag stellen, Ablehnung, Rückfrage |
+| **Türenreihe** | Weichen, Entscheidungen, Kapitelübersicht |
+| **Rohrpostkapsel und Verteiler** | Ein Vorgang, mehrere Empfänger |
+| **Schubladenwand** | Listen, Aufzählungen, Nachweise |
+| **Ortsschilderwand** | Regionale Unterschiede, Zuständigkeit |
+
+### Farben
+
+| Rolle | Wert |
+|---|---|
+| Petrol (Klaros Overshirt, Wände) | `#2E5A54` |
+| Signal-Orange (Klaros Brille, Fristen, Hervorhebung) | `#C25508` |
+| Papier | `#E7EAE7` |
+| Tinte | `#191D1B` |
+
+Orange ist reserviert. Es markiert das, worauf es in der Szene ankommt — sonst nichts.
+
+### Die wichtigste Bildregel
+
+> **Alle Schilder, Formulare, Ausweise und Bildschirme werden leer gerendert.
+> Jede Beschriftung entsteht in der Montage.**
+
+KI-generierte Schrift ist unzuverlässig. In einem Behördenkontext ist ein verunglücktes Wort auf einem
+Formular kein Schönheitsfehler, sondern ein Glaubwürdigkeitsschaden.
+
+### Sounddesign
+
+Rohrpost-Zischen, Stempel-Klack, Schubladen-Klacken. Diese drei Geräusche sind das akustische
+Erkennungszeichen der Reihe und kommen in jeder Folge vor.
+
+---
+
+## 4. Szenengrammatik
+
+### Kurzvideo — 7 Szenen, 60 Sekunden, 9:16
+
+Die Funktionen liegen fest. Nur die Inhalte wechseln.
+
+| # | Funktion | Dauer | Wörter |
+|---|---|---|---|
+| 1 | **Hook** — Problem benennen, Angst nehmen | 7 s | ~18 |
+| 2 | **Weiche** — die erste Prüffrage des Themas | 9 s | ~23 |
+| 3 | **Zuständigkeit** — wer, wo, online oder vor Ort | 10 s | ~25 |
+| 4 | **Unterlagen** — was man braucht | 11 s | ~28 |
+| 5 | **Handlung** — der eigentliche Vorgang | 9 s | ~22 |
+| 6 | **Der überraschende Kern** — was kaum jemand erwartet | 10 s | ~24 |
+| 7 | **Abbinder** — Verweis aufs Portal, ohne Abo-Aufforderung | 4 s | ~10 |
+
+Szene 6 ist die wichtigste. Jedes Thema braucht **einen** Punkt, den das Publikum nicht kommen sieht.
+Ohne diesen Punkt ist der Clip austauschbar. Bei „Gewerbe anmelden" ist es: eine Anmeldung, mehrere
+Empfänger.
+
+### Premiumvideo — 7 Kapitel plus Rahmen, 4–6 Minuten, 16:9
+
+| Kapitel | Funktion |
+|---|---|
+| 0 | **Einstieg** — Versprechen und Disclaimer. Der Disclaimer steht vorn, nicht im Abspann. |
+| 1 | **Brauchst du das überhaupt?** — die Grundsatzweiche |
+| 2 | **In welcher Konstellation?** — Sonderfälle, die die Hälfte betreffen |
+| 3 | **Wer ist zuständig?** — Behörde, Portal, regionale Unterschiede |
+| 4 | **Die eine Stelle, an der es hakt** — der häufigste Rückläufer, mit Gegenbeispiel |
+| 5 | **Der Vorgang** — Formular oder Antrag Zeile für Zeile |
+| 6 | **Was danach passiert** — Folgepflichten und die Falle danach |
+| 7 | **Die häufigsten Fehler** — genau sieben, rhythmisch aufgezählt |
+| 8 | **Abbinder** — eine nächste Handlung plus Hook auf die Folgeepisode |
+
+---
+
+## 5. Die fünf Redaktionsregeln
+
+1. **Eine nächste Handlung.** Jedes Video endet mit genau einer konkreten Aufgabe. Nicht „informiere
+   dich weiter", sondern: öffne diese Seite, such diesen Begriff, gleich das mit der Checkliste ab.
+2. **Keine Zahl ohne Beleg.** Gebühren, Fristen, Grenzwerte und Paragrafen stehen nur dann im Skript,
+   wenn die Fachprüfung sie belegt hat. Bis dahin gilt die Formulierung „die Gebühr deiner Kommune",
+   nicht ein erfundener Betrag.
+3. **Regionale Unterschiede immer benennen.** Deutschland ist kommunal organisiert. Wer das
+   verschweigt, produziert Widerspruch in den Kommentaren und Frust beim Amt.
+4. **Abgrenzung zur Beratung steht vorn.** Orientierung ja, Einzelfallberatung nein — im Video, auf
+   der Portalseite und unter der Checkliste.
+5. **Der Free-Clip ist kein abgeschnittener Teaser.** Er muss für sich allein nützlich sein. Der
+   Abbinder verweist auf die Vollständigkeit, nicht auf eine zurückgehaltene Antwort.
+
+---
+
+## 6. Prompt-Baukasten für Higgsfield
+
+Jeder Szenen-Prompt wird aus vier Bausteinen zusammengesetzt. Die Platzhalter `[KLARO_BASE]` und
+`[APPARAT_BASE]` werden in n8n vor dem Absenden ersetzt — im JSON stehen sie als Platzhalter, damit
+eine Änderung an der Figur nicht in 27 Szenen einzeln nachgezogen werden muss.
+
+```
+[KLARO_BASE]            → figur.charakter_prompt_en
+--- SHOT: …             → Kameraeinstellung, Handlung, Emotion, Bewegung
+--- SET: [APPARAT_BASE] → welt.beschreibung + Bildregel „alle Schilder leer"
+--- Format              → Vertical 9:16 (Kurzvideo) | Widescreen 16:9 (Premium)
+```
+
+Dazu immer der Negativ-Prompt aus `figur.negativ_prompt`:
+
+```
+no text, no letters, no numbers, no signage lettering, no logos, no watermark,
+no long white beard, no lab coat, no childish or classroom environment,
+no clutter, no extra people unless specified, no distorted hands
+```
+
+**Kompositionsregel:** Unteres Drittel freihalten. Bei 9:16 zusätzlich das obere Sechstel, weil
+TikTok und Instagram dort ihre eigenen Bedienelemente einblenden.
+
+---
+
+## 7. Timing
+
+Szenenlängen werden **gerechnet, nicht geschätzt**:
+
+```
+Dauer = Wörter / 2,45 + 1,5 Sekunden
+```
+
+2,45 Wörter pro Sekunde ist Klaros ruhiges Tempo, die 1,5 Sekunden sind Atem- und Schnittpuffer.
+Ändert sich ein Sprechertext, wird die Timeline neu gerechnet — nicht schneller gesprochen. Ein zu
+schnell gesprochenes Erklärvideo ist der häufigste Grund, warum Leute abbrechen.
+
+Ausnahme: rhythmische Aufzählungen wie die sieben Fehler dürfen bewusst langsamer laufen, weil das
+Sounddesign den Takt trägt.
+
+---
+
+## 8. Montage
+
+- Alle Schriften werden in der Montage gesetzt, nie im generierten Bild.
+- Untertitel: maximal zwei Zeilen, maximal 42 Zeichen je Zeile, Mindeststandzeit 1,2 Sekunden,
+  Umbruch an Sinngrenzen.
+- Musik: zurückhaltendes Bett, kein Beat-Druck, senkt sich unter jedem Sprechertext ab.
+- Stand-Einblendung am Ende jedes Premiumvideos: Stand, geprüft von, nächste Prüfung. Im Video, nicht
+  nur in der Beschreibung.
+
+---
+
+## 9. Ergebnis pro Thema
+
+| Ergebnis | Umfang |
+|---|---|
+| Kurzvideo | 60 s, 9:16, frei zugänglich |
+| Premiumvideo | 4–6 min, 16:9, hinter der Paywall |
+| Checkliste | 4 Abschnitte, abhakbar, mit Disclaimer |
+| Wissenstest | 5 Fragen, 3 Antworten, je eine Erklärung |
+| Portalseite | Titel, Slug, Meta-Description, Teaser, Kapitelübersicht, Stand-Anzeige |
+| Social | Text je Plattform plus 5 Hashtags |
+| Abgeleitete Clips | 5 vertikale Cutdowns aus dem Premiumvideo |
+
+Die abgeleiteten Clips sind der eigentliche Marketing-Motor: Die Langfassung finanziert das
+Short-Form mit, statt dass beides getrennt produziert wird.
+
+---
+
+## 10. JSON-Struktur
+
+Das Produktionspaket ist die einzige Quelle der Wahrheit. Alles andere — Drehbuch, Portalseite,
+Higgsfield-Aufträge — wird daraus erzeugt.
+
+```
+meta              pilot_id, thema, titel, reihe, staffel, episode, stand, status
+lernziel          hauptziel, teilziele[], eine_naechste_handlung
+figur             charakter_prompt_de/en, referenzbild, negativ_prompt, verbote[], spielweise[]
+welt              beschreibung, set_bibliothek[], farben, regel_schilder
+kurzvideo         format, laenge_sek, szenen[], untertitel[]
+premiumvideo      format, laenge_sek, kapitel[] → szenen[], untertitel_regel
+checkliste        titel, hinweis, abschnitte[] → punkte[]
+wissenstest       fragen[] → frage, antworten[], richtig, erklaerung
+portalseite       titel, slug, meta_description, teaser, kapiteluebersicht[], disclaimer
+social            tiktok, instagram, youtube_shorts, hashtags[]
+quellen           status, zu_belegen[], empfohlene_quellenarten[]
+fachpruefung      status, geprueft_von, datum, naechste_pruefung, aenderungslog[]
+produktion        sprecher, montage, abgeleitete_clips[]
+```
+
+Jede Szene:
+
+```
+id  funktion  von_sek  bis_sek  sprechertext  emotion  bild  kamera
+texteinblendung{text, position, zeitpunkt_sek}  higgsfield_prompt  fachpruefung_offen[]
+```
+
+`fachpruefung_offen` ist das wichtigste Feld. Es hält fest, welche Aussage in dieser Szene noch nicht
+belegt ist. Solange irgendwo ein Eintrag steht, geht das Paket nicht in Produktion.
+
+**Szenen-IDs:** `K-S01` bis `K-S07` für das Kurzvideo, `P-K{Kapitel}-S{Nr}` für das Premiumvideo.
+Diese IDs tragen durch die gesamte Pipeline bis in die Dateinamen der gerenderten Shots.
+
+---
+
+## 11. n8n-Pipeline
+
+Der Ablauf aus dem Konzeptstand, um zwei Sperren erweitert. Beide sind der Grund, warum das Portal
+Vertrauen aufbauen kann — automatisiert wird alles außer der Verantwortung.
+
+| # | Schritt | Sperre |
+|---|---|---|
+| 1 | Thema erhält Status „Produktion starten" | |
+| 2 | n8n liest Thema, Lernziel und Quellen aus der Datenbank | |
+| 3 | Claude erzeugt das Produktionspaket als JSON | |
+| 4 | **Fachprüfung** durch Berufsträger | **Gate A** — Paket geht nur weiter, wenn `quellen.zu_belegen` vollständig belegt und alle `fachpruefung_offen` geleert sind |
+| 5 | Redaktionelle Freigabe des Skripts | |
+| 6 | Szenen an Higgsfield, Platzhalter werden ersetzt | |
+| 7 | Sprecherstimme erzeugen | |
+| 8 | Szenen, Stimme, Musik, Untertitel montieren | |
+| 9 | Endkontrolle | **Gate B** — Sicht- und Hörprüfung auf Figurenkonsistenz und versehentliche Schrift im Bild |
+| 10 | Langfassung auf der Website veröffentlichen, `stand` und `geprueft_von` setzen | |
+| 11 | Kurzfassung an Metricool beziehungsweise die Plattformen | |
+| 12 | Links und Veröffentlichungsdaten in die Datenbank | |
+| 13 | Auswertung nach 7 und 30 Tagen: Reichweite, Klicks, neue Abos | |
+| 14 | **Wiedervorlage** zum Datum `naechste_pruefung` | Ohne diesen Schritt veraltet der Katalog genau so wie jeder YouTube-Ratgeber |
+
+Schritt 14 fehlt in den meisten Content-Pipelines und ist das Einzige, was ein bezahltes Portal
+dauerhaft von kostenlosen Videos unterscheidet.
+
+---
+
+## 12. Was beim nächsten Thema zu tun ist
+
+1. Thema und Lernziel festlegen, eine nächste Handlung definieren.
+2. Geprüfte Quellen sammeln, **bevor** geschrieben wird.
+3. Vorlage ausfüllen: 7 Kurzvideo-Szenen, 7 Premium-Kapitel.
+4. Für Szene 6 des Kurzvideos den einen überraschenden Punkt bestimmen. Wenn es keinen gibt, ist das
+   Thema noch nicht verstanden.
+5. Sets aus der Bibliothek wählen. Kein neues Set ohne guten Grund.
+6. Timeline rechnen, nicht schätzen.
+7. Fachprüfung, dann Produktion.

@@ -49,18 +49,29 @@ Das ist der emotionale Kern: Der Apparat ist nicht dein Feind, er ist ein Uhrwer
 kennt, kommt durch. Diese Haltung unterscheidet uns von der „Behörden-Wahnsinn"-Empörungsware, die
 Reichweite bringt, aber niemanden handlungsfähig macht.
 
-### Der Cast
+### Die Figur: Klaro
 
-| Figur | Rolle | Funktion im Format |
-|---|---|---|
-| **Doc Klar** | Mentor, Mitte 60, trocken, nie herablassend | Das Maestro-Äquivalent. Erklärt das Prinzip hinter der Regel — warum es die Regel gibt, nicht nur dass es sie gibt. |
-| **Jo** | Zuschauer-Stellvertreter, gründet gerade | Macht die Fehler, die alle machen. Stellt die Frage, die man sich nicht zu stellen traut. |
-| **Bote 7** | Kleiner Antrag auf Reise | Trägt die Handlung. Wir folgen einem Formular durch den Apparat — das ist die Rohrpost-Erzählung. |
-| **Die Frist** | Antagonistin, personifiziert | Kein Bösewicht, eine Naturgewalt. Tickt sichtbar. Erzeugt Dringlichkeit ohne Panikmache. |
-| **Frau Paragraf** | Sachbearbeiterin | Nicht die Karikatur. Sie erklärt, warum sie das Formular zurückgeben *muss*. Baut Respekt statt Feindbild. |
+**Es gibt genau eine Figur.** Klaro, etwa 45, dunkles zurückgekämmtes Haar mit silberner Strähne,
+kurzer Bart, runde orangefarbene Brille, petrolfarbenes Overshirt, orangefarbene Sneaker. Freundlich,
+kompetent, trocken-humorvoll. Er erklärt das Prinzip hinter der Regel — warum es sie gibt, nicht nur
+dass es sie gibt. Die verbindliche Fassung steht in der
+[Produktionsvorlage](vorlage/produktionsvorlage.md#2-figurenbibel-klaro).
 
-**Warum Figuren überhaupt?** Weil Wiedererkennung der einzige Weg ist, aus 60-Sekunden-Clips eine
+Alles andere im Apparat ist **Requisite, Raum oder Licht**, keine zweite Figur:
+
+| Element | Funktion |
+|---|---|
+| **Die Rohrpostkapsel** | Trägt die Handlung. Wir folgen einem Antrag durch den Apparat — und sehen am Verteiler, wie aus einer Anmeldung mehrere Empfänger werden. |
+| **Die Hand am Schalter** | Der Gegenpart, der ein Formular zurückschiebt. Kein Feindbild, keine Karikatur — und keine zweite Figur, die über hunderte Shots konsistent bleiben müsste. |
+| **Der aufziehende Kalender** | Fristen als Wetter. Dringlichkeit ohne Panikmache. |
+| **Objektgruppen auf dem Tresen** | Beispielpersonen werden gesprochen und als Objekte gezeigt, nie als Figuren gerendert. |
+
+**Warum überhaupt eine Figur?** Weil Wiedererkennung der einzige Weg ist, aus 60-Sekunden-Clips eine
 Marke zu bauen. Ein Format mit Gesicht wird abonniert; ein Format ohne Gesicht wird gescrollt.
+
+**Warum nur eine?** Weil jede weitere Figur über hunderte Shots hinweg identisch aussehen muss. Bei
+Klaro rechtfertigt das Model Sheet diesen Aufwand, weil er die Marke trägt. Bei einer Nebenfigur, die
+in einer Szene vorkommt, kostet Inkonsistenz mehr, als die Figur einbringt.
 
 ### Look & Ton
 
@@ -262,7 +273,7 @@ Pro Episode, mit KI-gestützter Pipeline und kleinem Kernteam:
 2. **Skript** — Struktur: Problem → warum es die Regel gibt → Schritte → der eine typische Fehler → nächste Handlung
 3. **Storyboard** in der etablierten Bildwelt (Figurenbibliothek, wiederverwendbare Sets des Apparats)
 4. **Animation** — ab Staffel 2 sinken die Kosten deutlich, weil Locations und Figurenposen stehen
-5. **Vertonung** — feste Stimmen für Doc Klar und Jo. Stimmkonstanz ist Markenkapital; wenn synthetisch,
+5. **Vertonung** — eine feste Stimme für Klaro. Stimmkonstanz ist Markenkapital; wenn synthetisch,
    dann mit lizenzierter, dauerhaft verfügbarer Stimme und Kennzeichnung
 6. **Free-Cutdown** — aus jeder Episode entstehen 4–6 vertikale Clips. Die Long-Form-Produktion
    finanziert das Short-Form-Marketing mit
@@ -329,11 +340,15 @@ Mehrsprachigkeit (§12). B2B-Lizenzprodukt. Native Apps, sofern die Marge sie tr
 
 ## 14. Nächste Entscheidungen
 
-Vier Dinge müssen entschieden werden, bevor produziert wird:
+Klaro und der Pilotumfang stehen. Offen ist:
 
-1. **Figuren und Bildwelt** — Freigabe des Casts aus §2 oder Gegenentwurf.
-2. **Stimme** — echte Sprecher oder lizenzierte synthetische Stimmen. Beeinflusst Kosten und Kadenz erheblich.
-3. **Fachprüfung** — welcher Berufsträger, welches Modell (pauschal pro Episode oder Retainer).
-4. **Pilotumfang** — eine Episode in Endqualität oder drei in reduzierter Qualität. Empfehlung: eine in
-   Endqualität, weil der Test die Frage „trägt dieses Format" beantworten soll, nicht „trägt irgendein
-   Format".
+1. **Fachprüfung** — welcher Berufsträger, welches Modell (pauschal pro Episode oder Retainer).
+   Blockiert die Produktion: Ohne Belege darf das Skript nicht in die Bildproduktion.
+2. **Stimme** — echte Sprecherin oder lizenzierte synthetische Stimme. Beeinflusst Kosten und Kadenz
+   erheblich und muss über alle Folgen identisch bleiben.
+3. **Portalname, Logo, Schrift** — die Farbwelt steht bereits über Klaro fest (Petrol und Signal-Orange).
+4. **Set-Produktion** — die sechs Sets der Apparat-Bibliothek einmal bauen, bevor Episode 1 gerendert
+   wird. Nicht danach.
+
+Der Produktionsstand liegt in [`pilot-01-gewerbe-anmelden/`](pilot-01-gewerbe-anmelden/drehbuch.md),
+die wiederverwendbare Struktur in der [Produktionsvorlage](vorlage/produktionsvorlage.md).
