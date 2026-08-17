@@ -15,7 +15,11 @@
     "naechste_episode": "Fragebogen zur steuerlichen Erfassung",
     "stand": null,
     "erstellt_am": "2026-08-17",
-    "status": "entwurf_vor_fachpruefung"
+    "status": "entwurf_vor_fachpruefung",
+    "bausteine": [
+      "4 – Wissensserie (Video)",
+      "1 – Printables, Linie B (Starterpaket)"
+    ]
   },
   "lernziel": {
     "hauptziel": "Die Zuschauerin kann nach dem Video selbst entscheiden, ob sie ein Gewerbe anmelden muss, weiß, wo und wie sie das tut, und kennt die Schritte, die unmittelbar danach auf sie zukommen.",
@@ -953,6 +957,10 @@
       {
         "aussage": "Öffentlichkeit von Teilen der Gewerbedaten und daraus folgende Angebotsschreiben",
         "quelle": null
+      },
+      {
+        "aussage": "Umsatzsteuerliche Behandlung digitaler Produkte an Verbraucher im EU-Ausland (OSS-Verfahren) vor dem ersten Verkauf",
+        "quelle": null
       }
     ],
     "empfohlene_quellenarten": [
@@ -992,5 +1000,93 @@
       "Nebenberuflich heißt nicht anmeldefrei (aus P-K2-S1)",
       "Die sieben häufigsten Fehler (aus P-K7-S2)"
     ]
-  }
+  },
+  "printable": {
+    "titel": "Gründer-Starterpaket",
+    "linie": "B",
+    "linie_bezeichnung": "Alltag",
+    "preis_brutto_eur": 4.9,
+    "format": "PDF, A4, druckoptimiert, schwarz-weiß-tauglich",
+    "vertrieb": [
+      "Gumroad",
+      "Etsy",
+      "eigener Shop"
+    ],
+    "hinweis": "Trägt denselben Stand, dieselbe Fachprüfung und denselben Beratungsvorbehalt wie das Video. Wird aus denselben Feldern erzeugt und darf inhaltlich nicht davon abweichen.",
+    "blaetter": [
+      {
+        "nr": 1,
+        "titel": "Checkliste Gewerbeanmeldung",
+        "inhalt": "Vier Abschnitte zum Abhaken: vorher klären, Unterlagen, Anmeldung, direkt danach",
+        "quelle": "checkliste"
+      },
+      {
+        "nr": 2,
+        "titel": "Formulierungshilfe Tätigkeitsbeschreibung",
+        "inhalt": "Zu vage, zu eng, brauchbar – mit Platz für die eigene Formulierung",
+        "quelle": "premiumvideo.kapitel[4]"
+      },
+      {
+        "nr": 3,
+        "titel": "Unterlagen-Übersicht zum Mitnehmen",
+        "inhalt": "Eine Seite, die man aufs Amt mitnimmt",
+        "quelle": "checkliste.abschnitte[1]"
+      },
+      {
+        "nr": 4,
+        "titel": "Was danach kommt",
+        "inhalt": "Fristen- und Aufgabenkalender für die ersten zwölf Monate",
+        "quelle": "premiumvideo.kapitel[6]"
+      },
+      {
+        "nr": 5,
+        "titel": "Selbstcheck",
+        "inhalt": "Fünf Fragen mit Auflösung auf der Rückseite",
+        "quelle": "wissenstest"
+      },
+      {
+        "nr": 6,
+        "titel": "Angebot oder Rechnung?",
+        "inhalt": "Erkennungsmerkmale der Schreiben, die kurz nach der Anmeldung kommen",
+        "quelle": "premiumvideo.kapitel[6].szenen[2]"
+      }
+    ],
+    "empfehlungsblatt": 6,
+    "empfehlungsblatt_begruendung": "Blatt 6 löst ein Problem, von dem die Käuferin vorher nicht wusste, dass sie es haben wird. Das ist der Grund, warum das Paket weiterempfohlen wird.",
+    "deckungsbeitrag_eur": {
+      "marktplatz": 3.3,
+      "eigener_shop": 3.75
+    },
+    "break_even_verkaeufe": [
+      150,
+      270
+    ]
+  },
+  "erloesquellen": [
+    {
+      "asset": "printable",
+      "quelle": "Direktverkauf 3–6 €",
+      "anlaufzeit": "sofort"
+    },
+    {
+      "asset": "premiumvideo",
+      "quelle": "Abo 4,99 €/Monat",
+      "anlaufzeit": "mittel"
+    },
+    {
+      "asset": "kurzvideo + abgeleitete Clips",
+      "quelle": "Reichweite, keine direkte Monetarisierung",
+      "anlaufzeit": "sofort"
+    },
+    {
+      "asset": "langfassung auf YouTube",
+      "quelle": "Werbeerlöse",
+      "anlaufzeit": "spät, erst nach Erreichen der Aufnahmeschwellen"
+    },
+    {
+      "asset": "portalseite + videobeschreibung",
+      "quelle": "Affiliate, gekennzeichnet",
+      "anlaufzeit": "mittel"
+    }
+  ]
 }

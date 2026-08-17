@@ -2,7 +2,11 @@
 
 **„Es war einmal … das Leben" für Erwachsene, die durch den deutschen Behördendschungel müssen.**
 
-Stand: 08/2026 · Arbeitsdokument, Version 0.1
+Stand: 08/2026 · Arbeitsdokument, Fassung 0.3
+
+> Dieses Papier beschreibt **Baustein 4** der Medien-Familie. Wie es sich zu den anderen drei
+> Bausteinen und zum Printable-Geschäft verhält, steht in [`medienfamilie.md`](medienfamilie.md) —
+> dort auch die Auflösung des Konflikts zwischen Abo und Einzelkauf.
 
 ---
 
@@ -167,13 +171,23 @@ die YouTube strukturell nicht liefern kann:
 
 ## 7. Preise und Erlösmodell
 
+> **Geändert in Fassung 0.3.** Nach der Zusammenführung mit dem Ideenblatt der Medien-Familie ist
+> nicht das Abo das Hauptgeschäft, sondern der Einzelkauf eines Printables. Begründung und Zahlen:
+> [Medien-Familie, §1 und §8](medienfamilie.md). Das Abo bleibt — als Angebot für Mehrfachbedarf,
+> nicht als Standardweg.
+
 | Produkt | Preis | Zweck |
 |---|---|---|
-| Monatsabo | **4,99 €** | Einstieg, monatlich kündbar |
-| Jahresabo | **39 €** (≈ 3,25 €/Monat) | Cashflow + Retention über den Einmal-Anlass hinaus |
-| Einzelstaffel („Staffelpass") | **12,99 €**, dauerhafter Zugriff | Fängt die Leute ab, die *nur* das Gewerbe anmelden wollen und sonst nach 4 Wochen kündigen |
+| **Printable-Bündel** | **4,90 €** je Thema | **Der Standardweg.** Kein Churn, keine Lieferpflicht, amortisiert in ~150–270 Verkäufen |
+| Monatsabo | 4,99 € | Für Mehrfachbedarf. Enthält alle Videos *und* alle Printables |
+| Jahresabo | 39 € (≈ 3,25 €/Monat) | Cashflow + Retention über den Einmal-Anlass hinaus |
 | B2B-Lizenz | ab 290 €/Jahr | Gründungszentren, IHK-Stellen, Steuerkanzleien, Jobcenter-Träger, Coworking-Spaces |
 | Partnervermittlung | Provision | Steuerberatung, Buchhaltungssoftware, Geschäftskonto — gekennzeichnet, nur nach Kriterien, die wir öffentlich machen |
+| YouTube-Werbung | RPM | Erst nach Erreichen der Aufnahmeschwellen. Die langsamste und unsicherste der Quellen |
+
+Der frühere „Staffelpass" für 12,99 € entfällt. Das Printable erfüllt dieselbe Funktion — es fängt
+die Leute ab, die nur ein Thema brauchen — kostet weniger, ist sofort lieferbar und braucht kein
+fertiges Video.
 
 Kein Werbe-Inventar im Portal. Der Grund ist inhaltlich: Wir erklären Menschen unter anderem, wie sie
 unseriöse Angebote erkennen. Bannerwerbung neben dieser Episode zerstört die Glaubwürdigkeit.
@@ -204,6 +218,11 @@ Pflegekosten sind ein Bruchteil der Erstproduktion, und jedes weitere Abo ist fa
 **Die Zahl, an der alles hängt:** die durchschnittliche Abodauer. Bei 3 Monaten liegt der LTV bei
 ~12 € und das Modell trägt nur über Masse. Bei 9 Monaten sind es ~36 € und es trägt sich selbst.
 §11 ist deshalb nicht das Nebenkapitel, sondern das Kernrisiko.
+
+> **Nachtrag Fassung 0.3.** Diese Rechnung betrachtet nur das Abo und ist damit die pessimistische
+> Sicht. Die Printable-Erlöse laufen daneben und ab Tag 1 — ein Verkauf für 4,90 € bringt ungefähr so
+> viel Deckungsbeitrag wie ein Abo-Monat, ohne Churn und ohne Lieferpflicht für den Folgemonat. Die
+> vollständige Rechnung steht in [Medien-Familie, §8](medienfamilie.md).
 
 ---
 
@@ -295,9 +314,11 @@ Regel, nicht die Ausnahme. Vier Gegenmaßnahmen, in der Reihenfolge ihrer Wirksa
 3. **Breite der Lebenslagen.** Sechs Reihen (§3) heißt: Wer wegen des Gewerbes kommt, bleibt wegen der
    Mietminderung oder der Vorsorgevollmacht. Deshalb früh in Reihe 2 und 3 investieren, statt Staffel 1
    „auszureizen".
-4. **Staffelpass als Ventil.** Wer ehrlich nur das eine Thema will, soll einmalig zahlen dürfen, statt
-   zu abonnieren und enttäuscht zu kündigen. Ein sauberer Einmalkauf ist mehr wert als ein Abo mit
-   schlechtem Gefühl.
+4. **Das Printable als Ventil — und als Regelfall.** Wer ehrlich nur das eine Thema will, soll für
+   4,90 € einmal zahlen dürfen, statt zu abonnieren und enttäuscht zu kündigen. Ein sauberer
+   Einmalkauf ist mehr wert als ein Abo mit schlechtem Gefühl. Nach der Zusammenführung mit dem
+   Ideenblatt ist das nicht mehr das Ventil am Rand, sondern der Hauptweg — was das Retention-Risiko
+   dieses Kapitels deutlich entschärft.
 
 Weitere Risiken, kurz: Plattform-Reichweite ist geliehen (deshalb Newsletter und Direktzugang ab Tag 1
 aufbauen); Gesetzesänderungen entwerten den Katalog (deshalb Pflegebudget einplanen, nicht hoffen);

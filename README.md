@@ -1,19 +1,20 @@
 # Anima
 
-Erklärvideo-Portal: animierte Serien, die Erwachsenen die Systeme erklären, in denen sie leben —
-Behörden, Steuern, Verträge, Gesundheit, Vorsorge. Erklärfigur ist **Klaro**, die Erzählwelt heißt
-**Der Apparat**.
+Medien-Familie rund um ein Versprechen: **Lernen und Alltag verständlich machen.** Vier Bausteine,
+Printables als Umsatzbasis, Videos als Reichweiten- und Vertrauensmotor. Erklärfigur ist **Klaro**,
+die Erzählwelt der Erwachsenen-Reihe heißt **Der Apparat**.
 
-Kurzformate auf TikTok, Instagram und YouTube Shorts sind frei zugänglich. Die vollständigen,
-fachlich geprüften Schritt-für-Schritt-Strecken samt Checklisten und Formularhilfen liegen im Portal
-hinter einem Abo.
+Kurzformate auf TikTok, Instagram und YouTube Shorts sind frei zugänglich. Verkauft werden
+Download-Materialien ab 4,90 €; das Abo für 4,99 € im Monat ist das Angebot für Mehrfachbedarf,
+nicht der Standardweg.
 
 ## Aufbau
 
 | Pfad | Inhalt |
 |---|---|
-| [`docs/konzept-erwachsenenformat.md`](docs/konzept-erwachsenenformat.md) | Gesamtkonzept: Erzählwelt, Reihen, Free/Paywall-Trennung, Preise, Plattform, Rechtsrahmen, Roadmap |
-| [`docs/vorlage/produktionsvorlage.md`](docs/vorlage/produktionsvorlage.md) | **Die feste Vorlage für alle Themen** — Figurenbibel, Set-Bibliothek, Szenengrammatik, Prompt-Baukasten, Redaktionsregeln, n8n-Pipeline |
+| [`docs/medienfamilie.md`](docs/medienfamilie.md) | **Dachkonzept** — die vier Bausteine, Auflösung des Konflikts Abo/Einzelkauf, ein Thema mit vier Erlösquellen, Marke, Zahlen, Roadmap |
+| [`docs/konzept-erwachsenenformat.md`](docs/konzept-erwachsenenformat.md) | Baustein 4 im Detail: Erzählwelt, Reihen, Free/Paywall-Trennung, Plattform, Rechtsrahmen |
+| [`docs/vorlage/produktionsvorlage.md`](docs/vorlage/produktionsvorlage.md) | **Die feste Vorlage für alle Themen** — Figurenbibel, Set-Bibliothek, Szenengrammatik, Printable-Aufbau, Prompt-Baukasten, n8n-Pipeline |
 | [`docs/pilot-01-gewerbe-anmelden/produktionspaket.json`](docs/pilot-01-gewerbe-anmelden/produktionspaket.json) | Pilot 01, vollständiges Produktionspaket für n8n |
 | [`docs/pilot-01-gewerbe-anmelden/drehbuch.md`](docs/pilot-01-gewerbe-anmelden/drehbuch.md) | Lesbares Drehbuch, aus dem JSON erzeugt |
 | [`tools/drehbuch.py`](tools/drehbuch.py) | Erzeugt das Drehbuch aus dem Produktionspaket |
@@ -26,15 +27,19 @@ python3 tools/drehbuch.py docs/pilot-01-gewerbe-anmelden/produktionspaket.json
 
 ## Pilot 01 — Gewerbe anmelden
 
-| | |
-|---|---|
-| Kurzvideo | 60 s, 9:16, 7 Szenen, frei zugänglich |
-| Premiumvideo | 5:56, 16:9, 7 Kapitel, 21 Szenen |
-| Dazu | Checkliste, Wissenstest, Portalseite, Social-Texte, 5 abgeleitete Clips |
-| Status | **Entwurf vor Fachprüfung** — 20 offene Prüfpunkte, keine Quellen übergeben |
+| Ergebnis | Umfang | Erlösquelle |
+|---|---|---|
+| Gründer-Starterpaket | 6 Blätter, A4 | Direktverkauf 4,90 € |
+| Premiumvideo | 5:56, 16:9, 7 Kapitel, 21 Szenen | Abo |
+| Kurzvideo | 60 s, 9:16, 7 Szenen | Reichweite |
+| Dazu | Portalseite, Social-Texte, 5 abgeleitete Clips | |
 
-Das Skript nennt bewusst keine Paragrafen, Fristen, Gebühren oder Betragsgrenzen. Jede solche Aussage
-steht als offener Prüfpunkt im JSON und muss vor der Produktion belegt oder gestrichen werden.
+**Status: Entwurf vor Fachprüfung** — 20 offene Prüfpunkte, 10 belegpflichtige Aussagen, keine
+Quellen übergeben. Das Skript nennt bewusst keine Paragrafen, Fristen, Gebühren oder Betragsgrenzen.
+Jede solche Aussage steht als offener Punkt im JSON und blockiert die Produktion.
+
+Das Printable geht in den Verkauf, **bevor der erste Frame gerendert ist** — dieselbe Fachprüfung
+gibt beides frei, und es amortisiert in Hunderten von Verkäufen statt in Tausenden von Abo-Monaten.
 
 ## Status
 

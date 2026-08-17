@@ -694,5 +694,6 @@ Klaro, a likeable male explainer character, around 45 years old. Dark swept-back
 - Felder des bundeseinheitlichen Anmeldeformulars
 - Weiterleitung der Anmeldedaten an weitere Stellen
 - Öffentlichkeit von Teilen der Gewerbedaten und daraus folgende Angebotsschreiben
+- Umsatzsteuerliche Behandlung digitaler Produkte an Verbraucher im EU-Ausland (OSS-Verfahren) vor dem ersten Verkauf
 
 Mit diesem Auftrag wurden keine geprüften Quellen übergeben. Das Skript ist deshalb bewusst so formuliert, dass es keine Paragrafen, Fristen, Gebühren oder Betragsgrenzen behauptet. Vor der Produktion muss die Fachprüfung jede unten genannte Position belegen oder die betreffende Formulierung streichen.

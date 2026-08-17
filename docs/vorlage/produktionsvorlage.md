@@ -207,18 +207,42 @@ Sounddesign den Takt trägt.
 
 ## 9. Ergebnis pro Thema
 
-| Ergebnis | Umfang |
-|---|---|
-| Kurzvideo | 60 s, 9:16, frei zugänglich |
-| Premiumvideo | 4–6 min, 16:9, hinter der Paywall |
-| Checkliste | 4 Abschnitte, abhakbar, mit Disclaimer |
-| Wissenstest | 5 Fragen, 3 Antworten, je eine Erklärung |
-| Portalseite | Titel, Slug, Meta-Description, Teaser, Kapitelübersicht, Stand-Anzeige |
-| Social | Text je Plattform plus 5 Hashtags |
-| Abgeleitete Clips | 5 vertikale Cutdowns aus dem Premiumvideo |
+| Ergebnis | Umfang | Erlösquelle |
+|---|---|---|
+| **Printable-Bündel** | 6 Blätter, A4, druckoptimiert | **Direktverkauf 4,90 €** |
+| Premiumvideo | 4–6 min, 16:9 | Abo 4,99 € / Monat |
+| Kurzvideo | 60 s, 9:16, frei zugänglich | Reichweite |
+| Abgeleitete Clips | 5 vertikale Cutdowns aus dem Premiumvideo | Reichweite |
+| Langfassung auf YouTube | 16:9 | Werbeerlöse, erst nach den Aufnahmeschwellen |
+| Portalseite | Titel, Slug, Meta-Description, Teaser, Kapitelübersicht, Stand-Anzeige | Affiliate, gekennzeichnet |
+| Social | Text je Plattform plus 5 Hashtags | Reichweite |
 
-Die abgeleiteten Clips sind der eigentliche Marketing-Motor: Die Langfassung finanziert das
-Short-Form mit, statt dass beides getrennt produziert wird.
+Zwei Dinge daran sind wichtiger, als sie aussehen.
+
+**Das Printable ist das erste fertige Produkt, nicht das letzte.** Checkliste und Wissenstest stehen
+bereits im Produktionspaket — es fehlt Layout, nicht Inhalt. Dieselbe Fachprüfung gibt Printable und
+Video frei. Deshalb steht die Regel: **Das Printable geht in den Verkauf, bevor der erste Frame
+gerendert ist.** Es amortisiert in Hunderten von Verkäufen, das Video in Tausenden von Abo-Monaten.
+
+**Die abgeleiteten Clips sind der Marketing-Motor.** Die Langfassung finanziert das Short-Form mit,
+statt dass beides getrennt produziert wird.
+
+### Printable-Aufbau
+
+Sechs Blätter, feste Funktionen — wie die Szenengrammatik:
+
+| Blatt | Funktion |
+|---|---|
+| 1 | **Checkliste** — der ganze Weg zum Abhaken |
+| 2 | **Formulierungshilfe** — das Feld, an dem es hakt, mit Platz für die eigene Fassung |
+| 3 | **Mitnahmeblatt** — eine Seite, die man zum Termin mitnimmt |
+| 4 | **Was danach kommt** — Fristen- und Aufgabenkalender |
+| 5 | **Selbstcheck** — die fünf Testfragen mit Auflösung auf der Rückseite |
+| 6 | **Das Blatt, das niemand erwartet** — die Falle, von der die Käuferin noch nichts weiß |
+
+Blatt 6 entscheidet über Weiterempfehlungen. Bei „Gewerbe anmelden" ist es das Erkennungsblatt
+„Angebot oder Rechnung?". Jedes Thema braucht sein eigenes Blatt 6 — dieselbe Anforderung wie an
+Szene 6 des Kurzvideos.
 
 ---
 
