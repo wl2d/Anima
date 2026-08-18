@@ -966,7 +966,12 @@
     "datum": null,
     "naechste_pruefung": null,
     "aenderungslog": [],
-    "freigabe_regel": "Das Produktionspaket darf erst dann an Higgsfield übergeben werden, wenn jede Position unter quellen.zu_belegen belegt ist und jedes Feld fachpruefung_offen einer Szene geleert oder die Formulierung angepasst wurde."
+    "freigabe_regel": "Das Produktionspaket darf erst dann an Higgsfield übergeben werden, wenn jede Position unter quellen.zu_belegen belegt ist und jedes Feld fachpruefung_offen einer Szene geleert oder die Formulierung angepasst wurde.",
+    "auftraege": {
+      "steuerberatung": "docs/fachpruefung/auftrag-steuerberatung.pdf",
+      "anwaltschaft": "docs/fachpruefung/auftrag-anwaltschaft.pdf",
+      "erzeugt_mit": "tools/fachpruefung.py"
+    }
   },
   "produktion": {
     "sprecher": {
