@@ -72,6 +72,20 @@ function foot(s, txt, onDark) {
   });
 }
 
+const fsx = require("fs");
+const SHOT = "/tmp/claude-0/-home-user-Anima/98239e0b-625d-5371-b101-8232217c7b32/scratchpad/";
+function bild(name) {
+  return "image/png;base64," + fsx.readFileSync(SHOT + "deck-" + name + ".png").toString("base64");
+}
+// Bildschirmfoto mit feiner Kante, damit die helle Seite nicht in den Folienrand ausblutet
+function schirm(s, name, x, y, w) {
+  const h = w * (880 / 1400);
+  s.addShape(pres.ShapeType.rect, { x: x - 0.03, y: y - 0.03, w: w + 0.06, h: h + 0.06,
+    fill: { color: "D8D2C6" } });
+  s.addImage({ data: bild(name), x, y, w, h });
+  return h;
+}
+
 // ============ 1 · Titel ============
 {
   const s = dark(PETROL_D);
@@ -710,6 +724,82 @@ function foot(s, txt, onDark) {
   });
   foot(s, "Vollständig aus bereits geschriebenen Feldern des Produktionspakets. Es fehlt Layout, nicht Inhalt.");
   s.addNotes("Vertrieb: Gumroad als Kasse, Etsy als Schaufenster, später eigener Shop mit höchster Marge. Newsletter ab dem ersten Verkauf.");
+}
+
+// ============ 17b · Website: Start ============
+{
+  const s = light();
+  kicker(s, "GEBAUT UND LOKAL LAUFFÄHIG");
+  title(s, "Die Website steht");
+  schirm(s, "index", M, 1.95, 8.0);
+  const punkte = [
+    ["26 Seiten", "Inhalt, Verkauf, Kontobereich, Vertrauen und sechs Rechtsseiten"],
+    ["Kein Framework", "Fertige HTML-Dateien, per Doppelklick zu öffnen, kein Server nötig"],
+    ["Eine Quelle", "Kopf, Fußzeile und Inhalte kommen aus Bausteinen — nicht 26-mal kopiert"],
+  ];
+  punkte.forEach((p, i) => {
+    const y = 2.15 + i * 1.5;
+    dot(s, 9.1, y, i + 1);
+    s.addText(p[0], { x: 9.7, y: y - 0.04, w: 3.0, h: 0.4, margin: 0,
+      fontFace: HEAD, fontSize: 19, bold: true, color: PETROL, valign: "middle" });
+    s.addText(p[1], { x: 9.1, y: y + 0.5, w: 3.6, h: 0.85, margin: 0,
+      fontFace: BODY, fontSize: 13, color: INK, lineSpacing: 18 });
+  });
+  foot(s, "Bildwelt vollständig als Vektorgrafik — keine externen Bilddateien, in heller wie dunkler Darstellung scharf.");
+  s.addNotes("Hier live die Seite zeigen: website/index.html im Browser öffnen. Der Umschalter für die dunkle Darstellung sitzt ganz unten in der Fußzeile.");
+}
+
+// ============ 17c · Website: Themenseite ============
+{
+  const s = light();
+  kicker(s, "DIE SEITE, AUF DIE ES ANKOMMT");
+  title(s, "Die Themenseite ist das Produkt");
+  schirm(s, "thema-gewerbe-anmelden", M, 1.95, 7.4);
+  const bloecke = [
+    ["Stand-Leiste ganz oben", "Über dem Video, nicht im Kleingedruckten. Wer prüft, ob eine Quelle aktuell ist, soll nicht scrollen müssen"],
+    ["Kapitel offen sichtbar", "Auch gesperrt. Man sieht, was man noch nicht weiß — die Liste verkauft"],
+    ["Eine nächste Handlung", "Farblich abgesetzt. Genau eine Aufgabe, nicht „informiere dich weiter“"],
+    ["Disclaimer sichtbar", "Orientierung, keine Beratung — offen statt versteckt"],
+  ];
+  bloecke.forEach((b, i) => {
+    const y = 2.0 + i * 1.15;
+    dot(s, 8.5, y + 0.05, null, 0.2);
+    s.addText(b[0], { x: 8.85, y: y - 0.06, w: 3.8, h: 0.34, margin: 0,
+      fontFace: HEAD, fontSize: 16, bold: true, color: PETROL, valign: "middle" });
+    s.addText(b[1], { x: 8.5, y: y + 0.3, w: 4.2, h: 0.72, margin: 0,
+      fontFace: BODY, fontSize: 12, color: INK, lineSpacing: 16 });
+  });
+  foot(s, "Diese Seite ist zugleich die Landingpage für Suchanfragen wie „Gewerbe anmelden“ — deshalb muss sie server-gerendert ausgeliefert werden.");
+  s.addNotes("Der wichtigste Unterschied zu jedem YouTube-Ratgeber steht ganz oben: Stand, Prüfer, nächste Prüfung.");
+}
+
+// ============ 17d · Website: Kauf, Konto, Recht ============
+{
+  const s = light();
+  kicker(s, "AUCH DAS UNGLAMOURÖSE IST DA");
+  title(s, "Kauf, Konto und Rechtliches");
+  schirm(s, "produkt-starterpaket", M, 1.95, 5.9);
+  schirm(s, "konto", 7.05, 1.95, 5.55);
+  const zeilen = [
+    ["Einmalkauf im Vordergrund", "4,90 €, kein Abo. Widerrufshinweis vor dem Kauf, nicht danach"],
+    ["Anmeldung ohne Passwort", "Link per Mail. Wer einmal 4,90 € zahlt, legt kein Passwort an"],
+    ["Sechs Rechtsseiten angelegt", "Impressum, Datenschutz, AGB, Widerruf, Barrierefreiheit, Kündigung"],
+  ];
+  zeilen.forEach((z, i) => {
+    const x = M + i * (CW / 3);
+    const w = CW / 3 - 0.4;
+    dot(s, x, 5.75, null, 0.2);
+    s.addText(z[0], { x: x + 0.35, y: 5.68, w: w - 0.35, h: 0.34, margin: 0,
+      fontFace: HEAD, fontSize: 16, bold: true, color: PETROL, valign: "middle" });
+    s.addText(z[1], { x: x, y: 6.08, w: w, h: 0.7, margin: 0,
+      fontFace: BODY, fontSize: 12.5, color: INK, lineSpacing: 17 });
+  });
+  s.addShape(pres.ShapeType.roundRect, { x: M, y: 6.85, w: CW, h: 0.42, rectRadius: 0.05,
+    fill: { color: "F6E4D3" } });
+  s.addText("Die Rechtstexte sind gekennzeichnete Rohentwürfe. Vor dem Livegang gehören sie in die anwaltliche Prüfung.", {
+    x: M + 0.25, y: 6.85, w: CW - 0.5, h: 0.42, margin: 0,
+    fontFace: BODY, fontSize: 12, bold: true, color: ORANGE, valign: "middle" });
+  s.addNotes("Wichtig für die Runde: Struktur steht, Verantwortung nicht. Die Rechtstexte tragen auf jeder Seite einen sichtbaren Entwurfshinweis und alle einzusetzenden Angaben sind markiert.");
 }
 
 // ============ 18 · Vorlage ============
