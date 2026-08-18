@@ -1,0 +1,26 @@
+index.html  —  Erklärvideos für Erwachsene
+themen.html  —  Themenwelten
+reihe-gruenden.html  —  Gründen und Selbstständigkeit
+thema-gewerbe-anmelden.html  —  Gewerbe anmelden
+material.html  —  Material zum Ausdrucken
+produkt-starterpaket.html  —  Gründer-Starterpaket
+warenkorb.html  —  Kasse
+kaufbestaetigung.html  —  Kauf bestätigt
+login.html  —  Anmelden
+login-gesendet.html  —  Link geschickt
+konto.html  —  Mein Bereich
+konto-material.html  —  Meine Materialien
+konto-fristen.html  —  Meine Fristen
+konto-einstellungen.html  —  Einstellungen
+so-arbeiten-wir.html  —  So arbeiten wir
+ueber-uns.html  —  Über uns
+hilfe.html  —  Hilfe und Fragen
+newsletter.html  —  Newsletter
+kontakt.html  —  Kontakt
+404.html  —  Seite nicht gefunden
+impressum.html  —  Impressum
+datenschutz.html  —  Datenschutzerklärung
+agb.html  —  AGB
+widerruf.html  —  Widerrufsbelehrung
+barrierefreiheit.html  —  Erklärung zur Barrierefreiheit
+kuendigung.html  —  Vertrag kündigen

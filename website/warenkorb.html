@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kasse — Kuno</title>
+<meta name="description" content="Bestellung abschließen.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="assets/css/kuno.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23C25508'/%3E%3C/svg%3E">
+<script>
+  (function(){var t=localStorage.getItem("kuno-theme");if(t)document.documentElement.dataset.theme=t;})();
+</script>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf" id="kopf">
+  <div class="innen">
+    <a class="marke" href="index.html"><span class="pkt"></span>Kuno</a>
+    <button class="burger" aria-expanded="false" aria-controls="hnav" aria-label="Menü öffnen">☰</button>
+    <nav class="hnav" id="hnav">
+      <a href="themen.html">Themen</a><a href="material.html" aria-current="page">Material</a><a href="so-arbeiten-wir.html">So arbeiten wir</a>
+      <a class="ghost" href="login.html">Anmelden</a>
+      <a class="cta" href="produkt-starterpaket.html">Starterpaket · 4,90 €</a>
+    </nav>
+  </div>
+</header>
+<main id="inhalt">
+
+<div class="wrap schmal">
+  <nav class="krume" aria-label="Pfad"><a href="index.html">Start</a> ›
+    <a href="produkt-starterpaket.html">Starterpaket</a> › <span>Kasse</span></nav>
+  <section class="eng" style="padding-top:8px">
+    <div class="balken" aria-hidden="true"><div class="an"></div><div></div><div></div></div>
+    <h1>Kasse</h1>
+
+    <div class="karte hell" style="margin:26px 0">
+      <div style="display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap">
+        <div>
+          <b>Gründer-Starterpaket</b>
+          <p class="mini" style="margin:4px 0 0">6 Blätter als PDF · Premiumvideo · Einmalkauf</p>
+        </div>
+        <div class="preis" style="font-size:26px">4,90 €</div>
+      </div>
+      <hr style="border:0;border-top:1px solid var(--linie);margin:18px 0">
+      <div style="display:flex;justify-content:space-between;font-size:14.5px;color:var(--grau)">
+        <span>enthaltene Umsatzsteuer (19 %)</span><span>0,78 €</span>
+      </div>
+      <div style="display:flex;justify-content:space-between;font-weight:700;margin-top:8px">
+        <span>Gesamt</span><span>4,90 €</span>
+      </div>
+    </div>
+
+    <form data-attrappe>
+      <h2 style="font-size:22px">Deine Angaben</h2>
+      <div class="feld">
+        <label for="mail">E-Mail-Adresse</label>
+        <input id="mail" type="email" autocomplete="email" placeholder="du@beispiel.de" required>
+        <span class="hilf">An diese Adresse geht der Download-Link. Ein Konto brauchst du nicht.</span>
+      </div>
+      <div class="feld">
+        <label for="land">Land</label>
+        <select id="land"><option>Deutschland</option><option>Österreich</option><option>Schweiz</option></select>
+      </div>
+
+      <h2 style="font-size:22px;margin-top:32px">Zahlung</h2>
+      <div class="gitter g3" style="gap:12px;margin-bottom:20px">
+        <label class="karte rand" style="padding:16px;cursor:pointer;display:flex;gap:11px;align-items:center">
+          <input type="radio" name="zahl" checked style="accent-color:var(--petrol)"> PayPal</label>
+        <label class="karte rand" style="padding:16px;cursor:pointer;display:flex;gap:11px;align-items:center">
+          <input type="radio" name="zahl" style="accent-color:var(--petrol)"> Kreditkarte</label>
+        <label class="karte rand" style="padding:16px;cursor:pointer;display:flex;gap:11px;align-items:center">
+          <input type="radio" name="zahl" style="accent-color:var(--petrol)"> Lastschrift</label>
+      </div>
+
+      <div class="zustimmung">
+        <input id="wr" type="checkbox" required>
+        <label for="wr">Ich verlange ausdrücklich, dass ihr mit der Ausführung vor Ablauf der
+          Widerrufsfrist beginnt. Mir ist bekannt, dass mein Widerrufsrecht mit dem Beginn des
+          Downloads erlischt.</label>
+      </div>
+      <div class="zustimmung">
+        <input id="agb" type="checkbox" required>
+        <label for="agb">Ich habe die <a href="agb.html">AGB</a> und die
+          <a href="datenschutz.html">Datenschutzerklärung</a> gelesen.</label>
+      </div>
+
+      <button class="btn btn-p btn-voll" type="submit">Kaufen und herunterladen · 4,90 €</button>
+      <div class="meldung" data-meldung hidden tabindex="-1">
+        <strong>Prototyp.</strong> Hier würde die Zahlung starten. Zur Ansicht der Bestätigungsseite:
+        <a href="kaufbestaetigung.html">Bestätigung öffnen</a>.
+      </div>
+      <p class="mini" style="margin-top:16px">Die Angabe zum Widerruf ist Pflicht und muss vor dem
+        Kauf abgefragt werden — nicht danach.</p>
+    </form>
+  </section>
+</div>
+</main>
+<footer class="fuss">
+  <div class="wrap">
+    <div class="sp">
+      <div>
+        <a class="marke" href="index.html" style="margin-bottom:14px"><span class="pkt"></span>Kuno</a>
+        <p class="klein" style="max-width:34ch">Wir erklären, wie etwas funktioniert — nicht, was
+          jemand denken soll. Geprüft, mit Datum, ohne Werbung.</p>
+        <a class="btn btn-g" href="newsletter.html" style="font-size:14.5px;padding:10px 20px">Newsletter abonnieren</a>
+      </div>
+      <div>
+      <h4>Inhalte</h4>
+      <ul><li><a href="themen.html">Themenwelten</a></li><li><a href="reihe-gruenden.html">Gründen und Selbstständigkeit</a></li><li><a href="material.html">Material zum Ausdrucken</a></li><li><a href="newsletter.html">Newsletter</a></li></ul>
+    </div><div>
+      <h4>Unternehmen</h4>
+      <ul><li><a href="so-arbeiten-wir.html">So arbeiten wir</a></li><li><a href="ueber-uns.html">Über uns</a></li><li><a href="hilfe.html">Hilfe und Fragen</a></li><li><a href="kontakt.html">Kontakt</a></li></ul>
+    </div><div>
+      <h4>Rechtliches</h4>
+      <ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="agb.html">AGB</a></li><li><a href="widerruf.html">Widerrufsbelehrung</a></li><li><a href="barrierefreiheit.html">Barrierefreiheit</a></li><li><a href="kuendigung.html">Kündigung</a></li></ul>
+    </div>
+    </div>
+    <div class="unten">
+      <span>© 2026 MA Lionsgroup Service GmbH</span>
+      <span>Orientierung, keine Rechts- oder Steuerberatung im Einzelfall.</span>
+      <button class="themawahl" id="themawahl" type="button">Darstellung wechseln</button>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/kuno.js"></script>
+</body>
+</html>
