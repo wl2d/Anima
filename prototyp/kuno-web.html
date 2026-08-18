@@ -1,0 +1,532 @@
+<title>Kuno Webprototyp</title>
+<style>
+  :root{
+    --grund:#F5F2EC; --papier:#FFFFFF; --karte:#EFEBE1; --karte2:#E3EDEA;
+    --petrol:#2E5A54; --petrol-d:#1E3835; --orange:#C25508; --orange-w:#FBEEE2;
+    --tinte:#1F2422; --grau:#6E756F; --linie:#DED8CC;
+    --f-head:"Cambria","Iowan Old Style",Georgia,serif;
+    --f-body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --schatten:0 1px 0 rgba(31,36,34,.05),0 10px 26px -20px rgba(31,36,34,.5);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--grund);color:var(--tinte);font-family:var(--f-body);
+       font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  button{font:inherit}
+
+  /* ---------- Prototyp-Leiste ---------- */
+  .proto{position:sticky;top:0;z-index:50;background:var(--petrol-d);color:#DCE8E5;
+         padding:8px 18px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:12.5px}
+  .proto b{color:#fff;letter-spacing:.04em;text-transform:uppercase;font-size:11px}
+  .proto nav{display:flex;flex-wrap:wrap;gap:4px}
+  .proto button{background:transparent;border:1px solid #3E5F5A;color:#DCE8E5;
+                border-radius:99px;padding:3px 11px;font-size:12px;cursor:pointer}
+  .proto button:hover{border-color:var(--orange);color:#fff}
+  .proto button[aria-current="page"]{background:var(--orange);border-color:var(--orange);color:#fff}
+  .proto button:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+
+  /* ---------- Seitenrahmen ---------- */
+  .site{max-width:1120px;margin:0 auto;padding:0 24px 90px}
+  header.top{display:flex;align-items:center;justify-content:space-between;gap:20px;
+             padding:22px 0;border-bottom:1px solid var(--linie);flex-wrap:wrap}
+  .wortmarke{font-family:var(--f-head);font-size:27px;font-weight:700;letter-spacing:-.01em;
+             cursor:pointer;background:none;border:0;padding:0;color:var(--tinte);display:flex;align-items:center;gap:9px}
+  .wortmarke .pkt{width:11px;height:11px;border-radius:99px;background:var(--orange);display:inline-block}
+  header.top nav{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+  header.top nav button{background:none;border:0;padding:0;cursor:pointer;font-size:15px;color:var(--tinte)}
+  header.top nav button:hover{color:var(--orange)}
+  .kaufknopf{background:var(--petrol);color:#fff;border:0;border-radius:6px;
+             padding:9px 17px;font-size:14.5px;cursor:pointer}
+  .kaufknopf:hover{background:var(--petrol-d)}
+
+  h1{font-family:var(--f-head);font-size:clamp(30px,4.4vw,46px);line-height:1.12;margin:0 0 14px;
+     letter-spacing:-.015em;text-wrap:balance}
+  h2{font-family:var(--f-head);font-size:clamp(22px,2.6vw,29px);line-height:1.2;margin:0 0 12px}
+  h3{font-family:var(--f-head);font-size:19px;margin:0 0 7px}
+  p{margin:0 0 14px;max-width:66ch}
+  .gross{font-size:18.5px;color:var(--grau);line-height:1.62}
+  .eyebrow{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);
+           font-weight:700;margin-bottom:9px}
+  .krume{font-size:13px;color:var(--grau);padding:20px 0 4px}
+  .krume button{background:none;border:0;padding:0;cursor:pointer;color:var(--grau);text-decoration:underline}
+  section{padding:44px 0;border-top:1px solid var(--linie)}
+  section:first-of-type{border-top:0}
+
+  .gitter{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .karte{background:var(--karte);border-radius:10px;padding:22px}
+  .karte.hell{background:var(--papier)}
+  .karte.gruen{background:var(--karte2)}
+  .karte.klick{cursor:pointer;border:0;text-align:left;width:100%;font:inherit;color:inherit;display:block}
+  .karte.klick:hover{box-shadow:var(--schatten);transform:translateY(-2px)}
+  .karte.klick{transition:box-shadow .18s,transform .18s}
+  @media (prefers-reduced-motion:reduce){.karte.klick{transition:none}}
+
+  .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center;padding:52px 0 44px}
+  @media(max-width:820px){.hero{grid-template-columns:1fr}}
+  .knopfreihe{display:flex;gap:11px;flex-wrap:wrap;margin-top:22px}
+  .primaer{background:var(--orange);color:#fff;border:0;border-radius:6px;padding:13px 22px;font-size:16px;cursor:pointer}
+  .primaer:hover{background:#A44907}
+  .sekundaer{background:transparent;color:var(--petrol);border:1.5px solid var(--petrol);
+             border-radius:6px;padding:11.5px 20px;font-size:16px;cursor:pointer}
+  .sekundaer:hover{background:var(--karte2)}
+
+  .buehne{background:var(--karte2);border-radius:12px;aspect-ratio:9/16;max-height:400px;
+          display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+          color:var(--petrol);text-align:center;padding:22px;margin-left:auto}
+  .buehne .play{width:56px;height:56px;border-radius:99px;background:var(--orange);color:#fff;
+                display:flex;align-items:center;justify-content:center;font-size:20px}
+  .buehne small{color:var(--grau);font-size:12.5px}
+
+  .standleiste{display:flex;flex-wrap:wrap;gap:8px 26px;background:var(--karte2);
+               border-radius:8px;padding:13px 18px;font-size:13.5px;margin:0 0 26px}
+  .standleiste span b{color:var(--petrol)}
+
+  .schritte{counter-reset:s;display:grid;gap:12px;margin:0;padding:0;list-style:none}
+  .schritte li{display:grid;grid-template-columns:34px 1fr;gap:14px;align-items:start;
+               background:var(--papier);border-radius:8px;padding:15px 18px}
+  .schritte li::before{counter-increment:s;content:counter(s);width:26px;height:26px;border-radius:99px;
+        background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;
+        font-size:13px;font-weight:700}
+  .schritte li b{display:block;font-family:var(--f-head);font-size:17px;margin-bottom:2px}
+  .schritte li span{color:var(--grau);font-size:14.5px}
+
+  .kapitel{display:grid;gap:1px;background:var(--linie);border-radius:8px;overflow:hidden}
+  .kapitel div{background:var(--papier);padding:13px 18px;display:flex;gap:14px;align-items:center;font-size:15px}
+  .kapitel div .nr{color:var(--orange);font-weight:700;min-width:20px}
+  .kapitel div .zeit{margin-left:auto;color:var(--grau);font-size:13px;font-variant-numeric:tabular-nums}
+
+  .schloss{background:var(--karte);border-radius:10px;padding:26px;display:grid;
+           grid-template-columns:1fr auto;gap:22px;align-items:center}
+  @media(max-width:700px){.schloss{grid-template-columns:1fr}}
+
+  .handlung{background:var(--petrol);color:#fff;border-radius:10px;padding:28px}
+  .handlung .eyebrow{color:#F0902F}
+  .handlung h2{color:#fff}
+  .handlung p{color:#C6DAD5;max-width:60ch}
+
+  .preisbox{background:var(--papier);border-radius:10px;padding:26px;box-shadow:var(--schatten)}
+  .preis{font-family:var(--f-head);font-size:40px;font-weight:700;color:var(--petrol);line-height:1}
+  .blaetter{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:9px}
+  .blaetter li{display:grid;grid-template-columns:26px 1fr;gap:11px;font-size:14.5px;align-items:start}
+  .blaetter li i{width:19px;height:19px;border-radius:99px;background:var(--orange-w);color:var(--orange);
+      font-style:normal;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:3px}
+
+  .hinweis{background:var(--orange-w);border-radius:8px;padding:16px 19px;font-size:14px;color:#7A3706}
+  .hinweis b{color:#7A3706}
+  .fussnote{font-size:13px;color:var(--grau);max-width:70ch}
+
+  table{width:100%;border-collapse:collapse;font-size:14.5px}
+  th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--linie);vertical-align:top}
+  th{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--grau)}
+  .tw{overflow-x:auto}
+
+  footer.fuss{border-top:1px solid var(--linie);margin-top:50px;padding:26px 0;
+              display:flex;flex-wrap:wrap;gap:12px 28px;font-size:13.5px;color:var(--grau)}
+  footer.fuss button{background:none;border:0;padding:0;cursor:pointer;color:var(--grau);font-size:13.5px}
+  footer.fuss button:hover{color:var(--orange)}
+
+  [data-page]{display:none}
+  [data-page].an{display:block}
+  button:focus-visible,a:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+</style>
+
+<div class="proto">
+  <b>Prototyp</b>
+  <span>Klickbarer Struktur-Dummy — Inhalte aus Pilot 01, Videos und Kauf sind Platzhalter.</span>
+  <nav id="protonav"></nav>
+</div>
+
+<div class="site">
+  <header class="top">
+    <button class="wortmarke" data-goto="start"><span class="pkt"></span>Kuno</button>
+    <nav>
+      <button data-goto="themen">Themen</button>
+      <button data-goto="material">Material</button>
+      <button data-goto="arbeit">So arbeiten wir</button>
+      <button class="kaufknopf" data-goto="produkt">Starterpaket · 4,90 €</button>
+    </nav>
+  </header>
+
+  <!-- ==================== START ==================== -->
+  <main data-page="start" class="an">
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Erklärt für Erwachsene</div>
+        <h1>Der Papierkram erklärt sich nicht von selbst.</h1>
+        <p class="gross">Behörden, Steuern, Verträge, Versicherung. Kuno geht mit dir Schritt für
+          Schritt durch — vollständig, geprüft, mit Datum. Und am Ende steht genau eine Sache, die
+          du als Nächstes tust.</p>
+        <div class="knopfreihe">
+          <button class="primaer" data-goto="thema">Gewerbe anmelden ansehen</button>
+          <button class="sekundaer" data-goto="themen">Alle Themen</button>
+        </div>
+      </div>
+      <div class="buehne">
+        <div class="play">▶</div>
+        <div><b>Kurzvideo, 60 Sekunden</b></div>
+        <small>Kostenlos · 9:16 · Platzhalter im Prototyp</small>
+      </div>
+    </div>
+
+    <section>
+      <div class="eyebrow">So läuft das hier</div>
+      <h2>Drei Schritte, kein Abo-Zwang</h2>
+      <div class="gitter g3" style="margin-top:22px">
+        <div class="karte hell"><h3>1 · Kurz ansehen</h3><p style="margin:0">Das 60-Sekunden-Video
+          beantwortet die Grundfrage. Kostenlos und vollständig — kein abgeschnittener Teaser.</p></div>
+        <div class="karte hell"><h3>2 · Tief einsteigen</h3><p style="margin:0">Die vollständige
+          Anleitung mit allen Sonderfällen und den typischen Fehlern.</p></div>
+        <div class="karte gruen"><h3>3 · Material mitnehmen</h3><p style="margin:0">Checklisten und
+          Vorlagen zum Ausdrucken. Einmal 4,90 €, kein Abo nötig.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">Zuletzt veröffentlicht</div>
+      <h2>Aktuelle Themen</h2>
+      <div class="gitter g3" style="margin-top:22px">
+        <button class="karte klick" data-goto="thema">
+          <div class="eyebrow" style="margin-bottom:6px">Gründen und Selbstständigkeit</div>
+          <h3>Gewerbe anmelden</h3>
+          <p style="margin:0;font-size:14.5px;color:var(--grau)">Gewerbe oder freier Beruf, welches
+            Amt, welche Unterlagen — und was danach kommt.</p>
+        </button>
+        <div class="karte">
+          <div class="eyebrow" style="margin-bottom:6px">Gründen und Selbstständigkeit</div>
+          <h3>Fragebogen zur steuerlichen Erfassung</h3>
+          <p style="margin:0;font-size:14.5px;color:var(--grau)">In Arbeit — erscheint als Nächstes.</p>
+        </div>
+        <div class="karte">
+          <div class="eyebrow" style="margin-bottom:6px">Geld und Steuern</div>
+          <h3>Kleinunternehmerregelung</h3>
+          <p style="margin:0;font-size:14.5px;color:var(--grau)">In Arbeit.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">Sechs Lebenslagen</div>
+      <h2>Themenwelten</h2>
+      <div class="gitter g3" style="margin-top:22px" id="weltenStart"></div>
+    </section>
+
+    <section>
+      <div class="karte gruen" style="padding:30px">
+        <div class="eyebrow">Warum du uns glauben kannst</div>
+        <h2>Jedes Thema trägt ein Datum und einen Namen</h2>
+        <p>Vor der Veröffentlichung prüft eine Fachperson den Inhalt. Auf jeder Seite steht, wann das
+          war, wer geprüft hat und wann erneut geprüft wird. Ändert sich die Rechtslage, ändern wir
+          das Thema — statt es stehen zu lassen.</p>
+        <button class="sekundaer" data-goto="arbeit">So arbeiten wir</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== THEMENWELTEN ==================== -->
+  <main data-page="themen">
+    <div class="krume"><button data-goto="start">Start</button> › Themen</div>
+    <h1>Themenwelten</h1>
+    <p class="gross">Sechs Lebenslagen. Die Namen sind absichtlich schlicht — sie sagen, was drin ist.</p>
+    <div class="gitter g2" style="margin-top:30px" id="weltenAlle"></div>
+  </main>
+
+  <!-- ==================== REIHE ==================== -->
+  <main data-page="reihe">
+    <div class="krume"><button data-goto="start">Start</button> ›
+      <button data-goto="themen">Themen</button> › Gründen und Selbstständigkeit</div>
+    <h1>Gründen und Selbstständigkeit</h1>
+    <p class="gross">Von der ersten Prüffrage bis ins zweite Geschäftsjahr. Die Reihenfolge ist die
+      echte Prozessreihenfolge — du kannst von oben nach unten durchgehen.</p>
+    <div class="kapitel" style="margin-top:30px" id="reiheListe"></div>
+    <p class="fussnote" style="margin-top:20px">Themen ohne Datum sind in Arbeit. Neue Themen kündigen
+      wir im Newsletter an, nicht auf Verdacht.</p>
+  </main>
+
+  <!-- ==================== THEMENSEITE ==================== -->
+  <main data-page="thema">
+    <div class="krume"><button data-goto="start">Start</button> ›
+      <button data-goto="themen">Themen</button> ›
+      <button data-goto="reihe">Gründen und Selbstständigkeit</button> › Gewerbe anmelden</div>
+    <h1>Gewerbe anmelden — einfach erklärt</h1>
+    <p class="gross" style="margin-bottom:22px">Die Anmeldung selbst ist schnell erledigt. Der
+      Unterschied liegt darin, was du vorher klärst und was du danach nicht vergisst.</p>
+
+    <div class="standleiste">
+      <span><b>Stand:</b> offen — vor Fachprüfung</span>
+      <span><b>Geprüft von:</b> —</span>
+      <span><b>Nächste Prüfung:</b> —</span>
+      <span><b>Reihe:</b> Gründen, Thema 1 von 10</span>
+    </div>
+
+    <section style="border-top:0;padding-top:0">
+      <div class="gitter g2" style="align-items:center">
+        <div>
+          <div class="eyebrow">Kostenlos</div>
+          <h2>Die kurze Antwort in 60 Sekunden</h2>
+          <ol class="schritte" style="margin-top:18px">
+            <li><b>Gewerbe oder freier Beruf?</b><span>Manche selbstständigen Tätigkeiten zählen zu den freien Berufen.</span></li>
+            <li><b>Zuständiges Amt finden</b><span>Zuständig ist die Gemeinde, in der dein Betrieb sitzt.</span></li>
+            <li><b>Unterlagen vorbereiten</b><span>Ausweis und eine genaue Beschreibung deiner Tätigkeit.</span></li>
+            <li><b>Anmelden und Gebühr zahlen</b><span>Danach bekommst du deine Anmeldebestätigung.</span></li>
+            <li><b>Wer erfährt sonst noch davon?</b><span>Mit dieser einen Anmeldung werden weitere Stellen informiert.</span></li>
+          </ol>
+        </div>
+        <div class="buehne">
+          <div class="play">▶</div>
+          <div><b>Kurzvideo</b></div>
+          <small>60 s · kostenlos · Platzhalter</small>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">Die vollständige Anleitung</div>
+      <h2>Premiumvideo · 7 Kapitel · 5:56</h2>
+      <div class="kapitel" style="margin-top:18px">
+        <div><span class="nr">1</span> Brauchst du überhaupt ein Gewerbe? <span class="zeit">0:27</span></div>
+        <div><span class="nr">2</span> Haupt- oder Nebengewerbe? <span class="zeit">1:13</span></div>
+        <div><span class="nr">3</span> Das zuständige Gewerbeamt finden <span class="zeit">1:48</span></div>
+        <div><span class="nr">4</span> Die Tätigkeit richtig beschreiben <span class="zeit">2:22</span></div>
+        <div><span class="nr">5</span> Die Anmeldung durchführen <span class="zeit">3:03</span></div>
+        <div><span class="nr">6</span> Was danach passiert <span class="zeit">3:57</span></div>
+        <div><span class="nr">7</span> Die sieben häufigsten Fehler <span class="zeit">4:54</span></div>
+      </div>
+      <div class="schloss" style="margin-top:20px">
+        <div>
+          <h3 style="margin-bottom:4px">Im Starterpaket enthalten</h3>
+          <p style="margin:0;color:var(--grau);font-size:14.5px">Das vollständige Video, alle sechs
+            Blätter zum Ausdrucken und der Selbstcheck. Einmal 4,90 €, kein Abo.</p>
+        </div>
+        <button class="primaer" data-goto="produkt">Für 4,90 € freischalten</button>
+      </div>
+    </section>
+
+    <section>
+      <div class="handlung">
+        <div class="eyebrow">Deine nächste Handlung</div>
+        <h2>Eine Sache, jetzt</h2>
+        <p>Such online nach dem Namen deiner Stadt und dem Wort <b>Gewerbeanmeldung</b>. Auf der
+          Seite deiner Gemeinde steht, welche Unterlagen dort verlangt werden — und genau die Liste
+          zählt für dich, nicht die aus dem Nachbarort.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">Bevor du hingehst</div>
+      <h2>Die häufigsten Fehler</h2>
+      <div class="gitter g2" style="margin-top:18px">
+        <div class="karte hell"><h3>Tätigkeit zu ungenau beschrieben</h3><p style="margin:0;font-size:14.5px;color:var(--grau)">
+          „Dienstleistungen aller Art" sagt niemandem etwas und kommt oft zurück.</p></div>
+        <div class="karte hell"><h3>Steuerliche Erfassung liegen gelassen</h3><p style="margin:0;font-size:14.5px;color:var(--grau)">
+          Nach der Anmeldung folgt der Fragebogen. Der ist kein Nachspiel.</p></div>
+        <div class="karte hell"><h3>Erlaubnis übersehen</h3><p style="margin:0;font-size:14.5px;color:var(--grau)">
+          Manche Tätigkeiten brauchen eine Erlaubnis, bevor du starten darfst.</p></div>
+        <div class="karte hell"><h3>Auf Post hereingefallen</h3><p style="margin:0;font-size:14.5px;color:var(--grau)">
+          Kurz nach der Anmeldung kommen Schreiben, die aussehen wie Rechnungen. Sind sie oft nicht.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="hinweis"><b>Orientierung, keine Beratung.</b> Diese Seite und das Material geben
+        allgemeine Information und ersetzen keine Rechts- oder Steuerberatung im Einzelfall.
+        Verfahren, Unterlagen und Gebühren unterscheiden sich je nach Gemeinde.</div>
+      <p class="fussnote" style="margin-top:18px">Nächstes Thema der Reihe:
+        <b>Fragebogen zur steuerlichen Erfassung</b> — darin steht die vielleicht teuerste Zahl,
+        die du in deinem ersten Jahr einträgst.</p>
+    </section>
+  </main>
+
+  <!-- ==================== MATERIAL-ÜBERSICHT ==================== -->
+  <main data-page="material">
+    <div class="krume"><button data-goto="start">Start</button> › Material</div>
+    <h1>Material zum Ausdrucken</h1>
+    <p class="gross">Checklisten, Vorlagen und Ausfüllhilfen. Einmal kaufen, dauerhaft behalten —
+      kein Abo, keine Verlängerung.</p>
+    <div class="gitter g3" style="margin-top:30px">
+      <button class="karte klick gruen" data-goto="produkt">
+        <div class="eyebrow" style="margin-bottom:6px">Verfügbar</div>
+        <h3>Gründer-Starterpaket</h3>
+        <p style="margin:0 0 12px;font-size:14.5px;color:var(--grau)">6 Blätter zur Gewerbeanmeldung,
+          inklusive Fristenkalender und Selbstcheck.</p>
+        <div class="preis" style="font-size:26px">4,90 €</div>
+      </button>
+      <div class="karte"><div class="eyebrow" style="margin-bottom:6px">In Arbeit</div>
+        <h3>ELSTER-Ausfüllhilfe</h3>
+        <p style="margin:0;font-size:14.5px;color:var(--grau)">Fragebogen zur steuerlichen Erfassung,
+          Feld für Feld.</p></div>
+      <div class="karte"><div class="eyebrow" style="margin-bottom:6px">In Arbeit</div>
+        <h3>Rechnungsvorlage</h3>
+        <p style="margin:0;font-size:14.5px;color:var(--grau)">Mit allen Pflichtangaben und einem
+          Prüfblatt für ausgehende Rechnungen.</p></div>
+    </div>
+  </main>
+
+  <!-- ==================== PRODUKTSEITE ==================== -->
+  <main data-page="produkt">
+    <div class="krume"><button data-goto="start">Start</button> ›
+      <button data-goto="material">Material</button> › Gründer-Starterpaket</div>
+    <div class="gitter g2" style="margin-top:8px;align-items:start;gap:38px">
+      <div>
+        <div class="eyebrow">Gründen und Selbstständigkeit</div>
+        <h1>Gründer-Starterpaket</h1>
+        <p class="gross">Sechs Blätter, die du ausdruckst, abhakst und zum Amt mitnimmst. Aus dem
+          gleichen geprüften Stand wie das Video.</p>
+        <h2 style="margin-top:30px">Was drin ist</h2>
+        <ul class="blaetter">
+          <li><i>1</i><span><b>Checkliste Gewerbeanmeldung</b> — vier Abschnitte zum Abhaken, von „vorher klären" bis „direkt danach".</span></li>
+          <li><i>2</i><span><b>Formulierungshilfe Tätigkeitsbeschreibung</b> — zu vage, zu eng, brauchbar. Mit Platz für deine Fassung.</span></li>
+          <li><i>3</i><span><b>Unterlagen-Übersicht</b> — eine Seite, die du zum Termin mitnimmst.</span></li>
+          <li><i>4</i><span><b>Was danach kommt</b> — Fristen- und Aufgabenkalender für die ersten zwölf Monate.</span></li>
+          <li><i>5</i><span><b>Selbstcheck</b> — fünf Fragen, Auflösung auf der Rückseite.</span></li>
+          <li><i>6</i><span><b>Angebot oder Rechnung?</b> — woran du die Schreiben erkennst, die kurz nach der Anmeldung kommen.</span></li>
+        </ul>
+      </div>
+      <div>
+        <div class="preisbox">
+          <div class="eyebrow">Einmalkauf</div>
+          <div class="preis">4,90 €</div>
+          <p style="font-size:13.5px;color:var(--grau);margin:8px 0 18px">inkl. USt. · PDF-Download ·
+            kein Abo, keine Verlängerung</p>
+          <button class="primaer" style="width:100%">Jetzt kaufen</button>
+          <p style="font-size:12.5px;color:var(--grau);margin:14px 0 0">Im Prototyp ohne Funktion.
+            Später über Gumroad beziehungsweise den eigenen Shop.</p>
+        </div>
+        <div class="karte" style="margin-top:16px">
+          <h3 style="font-size:16px">Enthält außerdem</h3>
+          <p style="margin:0;font-size:14.5px;color:var(--grau)">Zugang zum vollständigen
+            Premiumvideo mit allen sieben Kapiteln.</p>
+        </div>
+        <div class="hinweis" style="margin-top:16px;font-size:13px">
+          <b>Widerrufsrecht.</b> Bei digitalen Inhalten erlischt es, sobald du dem sofortigen Beginn
+          des Downloads ausdrücklich zustimmst. Der Hinweis erscheint vor dem Kauf.</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== SO ARBEITEN WIR ==================== -->
+  <main data-page="arbeit">
+    <div class="krume"><button data-goto="start">Start</button> › So arbeiten wir</div>
+    <h1>So arbeiten wir</h1>
+    <p class="gross">Wir erklären, wie etwas funktioniert — nicht, was jemand denken soll.</p>
+    <div class="gitter g2" style="margin-top:30px">
+      <div class="karte gruen"><h3>Fachlich geprüft</h3><p style="margin:0">Jedes Thema zu Steuer-
+        und Rechtsfragen wird vor der Veröffentlichung von einer Fachperson geprüft. Name und Datum
+        stehen auf der Seite.</p></div>
+      <div class="karte gruen"><h3>Mit Datum und Wiedervorlage</h3><p style="margin:0">Jede Seite
+        trägt ein Stand-Datum und ein Datum für die nächste Prüfung. Ändert sich die Rechtslage,
+        ändern wir das Thema.</p></div>
+      <div class="karte hell"><h3>Keine Werbung</h3><p style="margin:0">Wir erklären unter anderem,
+        wie man unseriöse Angebote erkennt. Bannerwerbung daneben wäre absurd. Empfehlungen von
+        Partnern kennzeichnen wir und legen die Kriterien offen.</p></div>
+      <div class="karte hell"><h3>Keine Einzelfallberatung</h3><p style="margin:0">Wir geben
+        allgemeine Information. Beratung im Einzelfall dürfen und wollen wir nicht leisten — dafür
+        verweisen wir an Fachleute.</p></div>
+    </div>
+    <section>
+      <h2>Was hinter jedem Thema steht</h2>
+      <div class="tw"><table>
+        <tr><th>Schritt</th><th>Wer</th><th>Ergebnis</th></tr>
+        <tr><td>Recherche und Skript</td><td>Redaktion</td><td>Entwurf mit offenen Prüfpunkten</td></tr>
+        <tr><td>Fachprüfung</td><td>Berufsträger</td><td>Belege oder Streichung — nichts wird geraten</td></tr>
+        <tr><td>Produktion</td><td>Redaktion</td><td>Video, Material, Portalseite</td></tr>
+        <tr><td>Endkontrolle</td><td>Redaktion</td><td>Freigabe, Stand-Datum wird gesetzt</td></tr>
+        <tr><td>Wiedervorlage</td><td>Redaktion</td><td>Erneute Prüfung zum hinterlegten Datum</td></tr>
+      </table></div>
+    </section>
+  </main>
+
+  <!-- ==================== RECHTLICHES ==================== -->
+  <main data-page="recht">
+    <div class="krume"><button data-goto="start">Start</button> › Rechtliches</div>
+    <h1>Rechtliches</h1>
+    <p class="gross">Im Prototyp als Struktur angelegt. Die Inhalte kommen vor dem Start aus der
+      anwaltlichen Prüfung.</p>
+    <div class="gitter g2" style="margin-top:30px">
+      <div class="karte"><h3>Impressum</h3><p style="margin:0;font-size:14.5px;color:var(--grau)">
+        Anbieterkennzeichnung der MA Lionsgroup Service GmbH.</p></div>
+      <div class="karte"><h3>Datenschutzerklärung</h3><p style="margin:0;font-size:14.5px;color:var(--grau)">
+        Muss Hosting, Video-Auslieferung, Zahlung und Newsletter als Auftragsverarbeiter benennen.</p></div>
+      <div class="karte"><h3>AGB</h3><p style="margin:0;font-size:14.5px;color:var(--grau)">
+        Für den Verkauf digitaler Inhalte, Einzelkauf und Abo getrennt.</p></div>
+      <div class="karte"><h3>Widerrufsbelehrung</h3><p style="margin:0;font-size:14.5px;color:var(--grau)">
+        Mit korrekter Zustimmung zum sofortigen Beginn und dem daraus folgenden Erlöschen.</p></div>
+      <div class="karte"><h3>Barrierefreiheit</h3><p style="margin:0;font-size:14.5px;color:var(--grau)">
+        Untertitel, Kontraste, Tastaturbedienbarkeit. Erklärung zur Barrierefreiheit gehört auf die Seite.</p></div>
+      <div class="karte"><h3>Kündigung</h3><p style="margin:0;font-size:14.5px;color:var(--grau)">
+        Nur beim Abo relevant: Kündigungsmöglichkeit genauso sichtbar wie der Abschluss.</p></div>
+    </div>
+  </main>
+
+  <footer class="fuss">
+    <span>Kuno · MA Lionsgroup Service GmbH</span>
+    <button data-goto="arbeit">So arbeiten wir</button>
+    <button data-goto="recht">Rechtliches</button>
+    <button data-goto="material">Material</button>
+    <span>Orientierung, keine Rechts- oder Steuerberatung.</span>
+  </footer>
+</div>
+
+<script>
+  const WELTEN = [
+    ["Gründen und Selbstständigkeit","Gewerbe, Rechtsform, erste Rechnung, erstes Jahr","10 Themen geplant","reihe"],
+    ["Geld und Steuern","Steuererklärung, Buchhaltung, Rücklagen, Vorsorge","8 Themen geplant",null],
+    ["Wohnen und Verträge","Miete, Nebenkosten, Kündigung, Kleingedrucktes","8 Themen geplant",null],
+    ["Gesundheit und Versicherung","Kasse, Krankengeld, Reha, Pflegegrad","7 Themen geplant",null],
+    ["Digitales und Sicherheit","Datenschutz, Betrugsmaschen, Konten, Identität","6 Themen geplant",null],
+    ["Vorsorge und Erbe","Vollmacht, Verfügung, Testament, Todesfall","6 Themen geplant",null],
+  ];
+  const REIHE = [
+    ["Brauche ich das überhaupt?","verfügbar"],["Wer bin ich auf dem Papier","in Arbeit"],
+    ["Der Gang zum Amt","verfügbar"],["Der Brief, der wirklich zählt","in Arbeit"],
+    ["Kleinunternehmer — Segen oder Falle","in Arbeit"],["Die Post, mit der niemand rechnet","geplant"],
+    ["Krank sein können","geplant"],["Belege sind Geld","geplant"],
+    ["Die erste Rechnung","geplant"],["Das böse zweite Jahr","geplant"],
+  ];
+  const SEITEN = [["start","Start"],["themen","Themenwelten"],["reihe","Reihe"],
+    ["thema","Themenseite"],["material","Material"],["produkt","Produktseite"],
+    ["arbeit","So arbeiten wir"],["recht","Rechtliches"]];
+
+  function weltKarte(w, klickbar){
+    const el = document.createElement(klickbar ? "button" : "div");
+    el.className = "karte" + (klickbar ? " klick gruen" : "");
+    el.innerHTML = '<h3>'+w[0]+'</h3><p style="margin:0 0 10px;font-size:14.5px;color:var(--grau)">'
+      + w[1] + '</p><div class="eyebrow" style="margin:0">' + w[2] + '</div>';
+    if (klickbar) el.dataset.goto = w[3];
+    return el;
+  }
+  WELTEN.forEach(w => {
+    document.getElementById("weltenStart").appendChild(weltKarte(w, !!w[3]));
+    document.getElementById("weltenAlle").appendChild(weltKarte(w, !!w[3]));
+  });
+  const rl = document.getElementById("reiheListe");
+  REIHE.forEach((t,i) => {
+    const d = document.createElement("div");
+    const frei = t[1] === "verfügbar";
+    d.innerHTML = '<span class="nr">'+(i+1)+'</span><span>'+t[0]+'</span>'
+      + '<span class="zeit">'+t[1]+'</span>';
+    if (frei) { d.style.cursor = "pointer"; d.dataset.goto = "thema"; }
+    else d.style.color = "var(--grau)";
+    rl.appendChild(d);
+  });
+
+  const pn = document.getElementById("protonav");
+  SEITEN.forEach(([id,label]) => {
+    const b = document.createElement("button");
+    b.textContent = label; b.dataset.goto = id; pn.appendChild(b);
+  });
+
+  function zeige(id){
+    document.querySelectorAll("[data-page]").forEach(p =>
+      p.classList.toggle("an", p.dataset.page === id));
+    pn.querySelectorAll("button").forEach(b =>
+      b.setAttribute("aria-current", b.dataset.goto === id ? "page" : "false"));
+    window.scrollTo({top:0,behavior:"instant"});
+  }
+  document.addEventListener("click", e => {
+    const t = e.target.closest("[data-goto]");
+    if (t) { e.preventDefault(); zeige(t.dataset.goto); }
+  });
+  zeige("start");
+</script>
