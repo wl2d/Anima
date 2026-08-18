@@ -1,2 +1,5 @@
+# Erzeugte Bilder zur Sichtpruefung — mit `node screenshots.js` jederzeit neu
+screenshots/
+seite-*.png
 qa-*.png
 node_modules/

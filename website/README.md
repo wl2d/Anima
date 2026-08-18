@@ -42,6 +42,16 @@ Danach:
 node build.js
 ```
 
+## Sichtprüfung
+
+```bash
+node screenshots.js                    # alle Seiten, Desktop und Mobil
+node screenshots.js index warenkorb    # nur einzelne
+```
+
+Legt die Bilder in `screenshots/` ab und meldet Seiten, die horizontal scrollen oder
+Skriptfehler werfen. Die Bilder selbst gehören nicht ins Repo — sie sind jederzeit neu erzeugbar.
+
 Neue Seite anlegen: Baustein in einer `pages-*.js` ergänzen und in `build.js` in die Liste `SEITEN`
 eintragen. Mehr ist nicht nötig — Kopf, Fußzeile und Titel entstehen automatisch.
 
